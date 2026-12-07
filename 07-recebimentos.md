@@ -1,0 +1,62 @@
+# 7. Recebimentos
+
+[Voltar ao índice](README.md)
+
+Aqui se recebe o que foi vendido **a prazo**. Venda paga na hora (dinheiro ou Pix) não aparece como parcela a receber.
+
+![Menu Receber](img/03-menu-receber.png)
+
+## Receber parcelas
+
+Menu **Financeiro > Receber > Recebimento de Nota/Duplicata** (atalho `F8`).
+
+### 1. Localizar
+
+Informe o **cliente** (ou o documento, o vencimento, ou marque **Só vencidas**) e clique na **lupa**.
+
+![Parcelas do cliente](img/30-receber-pesquisa.png)
+
+O documento é o número da venda seguido da parcela: `0115345-02` é a 2ª parcela da venda 115345.
+
+### 2. Marcar, informar o pagamento e confirmar
+
+![Recebimento preenchido](img/31-receber-formas.png)
+
+1. **Marque** as parcelas que o cliente vai pagar.
+2. Clique em **+ Forma**, escolha como ele pagou e o valor. **Preencher com o saldo** completa o que falta.
+3. Clique no **✓ verde** (ou `F1`).
+
+Antes de confirmar, confira:
+
+- **Data do pagamento**;
+- **Juros** das parcelas atrasadas;
+- **Rateio**: mostra o que será quitado e o que ficará parcial;
+- **Troco**: só existe para dinheiro.
+
+Se o cliente pagar **menos** que o total marcado, o sistema quita o que der e deixa o resto em aberto (**parcial**).
+
+![Confirmação](img/32-receber-confirma.png)
+
+### 3. Recibo
+
+Responda **Sim** para imprimir o recibo, que abre no navegador.
+
+![Recibo](img/33-recibo.png)
+
+## Consultar o que há para receber
+
+**Financeiro > Receber > Consulta de receber.** É somente leitura: filtre por cliente, vencimento, vendedor ou situação e clique na lupa. No rodapé aparecem quantidade, valor, recebido e saldo.
+
+![Consulta de receber](img/34-consulta-receber.png)
+
+## Estornar um recebimento
+
+Lançou errado? **Financeiro > Receber > Estorno de Recebimento.**
+
+![Estorno de recebimento](img/35-estorno-recebimento.png)
+
+1. Pesquise pelo número do recebimento (está no recibo), cliente ou data.
+2. Selecione o recebimento e confira as baixas mostradas embaixo.
+3. Clique na **seta vermelha** (estornar) e informe o motivo.
+
+O estorno desfaz **todas as parcelas daquele recebimento**, que voltam a ficar em aberto. Depois, receba novamente do jeito certo. Para estornar uma única baixa, use **Cancelamento de Nota/Duplicata**.

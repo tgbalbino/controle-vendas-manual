@@ -1,0 +1,29 @@
+# 5. Parcelamentos e outros cadastros
+
+[Voltar ao índice](README.md)
+
+## Parcelamento
+
+Menu **Cadastros > Parcelamento**. É a **condição da venda a prazo**: quantas parcelas e em quantos dias vence cada uma.
+
+![Cadastro de parcelamento](img/19-parcelamento.png)
+
+1. Clique em **Novo** e dê um nome claro, que diga os prazos: "30/60/90" ou "ENTRADA + 2".
+2. Informe o **número de parcelas** e como os prazos são contados.
+3. Preencha os dias de cada parcela (o botão **Preencher prazos** ajuda).
+4. Confira com **Simular parcelas** antes de salvar.
+5. Salve.
+
+Precisa de outra condição? **Crie outra.** Não mude os prazos de uma que já foi usada: coloque a antiga como **Inativo**.
+
+## Outros cadastros
+
+| Cadastro | Menu | Observação |
+|---|---|---|
+| Categoria de pessoa | Cadastros > Pessoa > Categoria | Agrupa clientes (varejo, atacado...) |
+| Região e Rota | Cadastros | Para quem entrega ou visita por área |
+| Tabela de preço | Cadastros > Produto > Tabela de Preço | Preços diferentes por tipo de cliente |
+| Motivos de estorno e liberação | Cadastros | Motivos pedidos ao cancelar ou liberar (administrador) |
+| Cadastros financeiros | Financeiro > Cadastros financeiros | Categorias de receita e despesa, centros de custo e contas |
+
+Vale a mesma regra: corrigir pode; **trocar o significado não**; excluir só o que nunca foi usado.
