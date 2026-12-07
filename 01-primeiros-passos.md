@@ -29,7 +29,8 @@ Cada pessoa deve usar **o próprio usuário**. É por ele que o sistema registra
 
 ![Tela principal](img/02-tela-principal.png)
 
-- **Menu no topo:** Cadastros, Operações, Financeiro, Relatórios e análises, Administração.
+- **Menu no topo:** Cadastros, Operações, Financeiro, Relatórios e análises, Administração e Ajuda.
+- **Ajuda > Manual do usuário:** abre este manual no navegador (precisa de internet).
 - **Pesquisar menus** (ou `Ctrl+Shift+K`): digite o nome da tela para abri-la.
 - **Visão geral:** o que está vencido e o que vence hoje e na semana, a receber e a pagar.
 - **Abas:** cada tela aberta vira uma aba. Feche no **x** da aba.
