@@ -4,7 +4,72 @@ Manual para quem está começando a usar o sistema. Esta **primeira parte** cobr
 
 > Os nomes, produtos e valores que aparecem nas telas são **inventados**, só para exemplo.
 
-## Comece por aqui
+## Como faço para...
+
+**Achar um assunto:** nesta página, tecle `Ctrl+F` e digite uma palavra, como *cancelar*, *recibo* ou *senha*. No celular, use **Localizar na página** do navegador.
+
+### Vendas
+
+| Assunto | Onde está |
+|---|---|
+| Fazer venda (vender) | [Vendas: passo a passo](06-vendas.md#passo-1-cliente-e-vendedor) |
+| Cancelar venda (excluir venda, apagar venda, desfazer, estornar venda) | [Cancelar uma venda](06-vendas.md#cancelar-uma-venda) |
+| Não consigo cancelar venda (cancelamento bloqueado) | [Quando o sistema não deixa cancelar](06-vendas.md#quando-o-sistema-não-deixa-cancelar) |
+| Alterar venda (corrigir venda, venda errada) | [Alterar ou corrigir](06-vendas.md#alterar-ou-corrigir-uma-venda) |
+| Devolução de venda, devolver ou trocar mercadoria | [Venda finalizada há mais de 5 dias](06-vendas.md#quando-o-sistema-não-deixa-cancelar) (fale com o suporte) |
+| Dar desconto | [Produtos e descontos](06-vendas.md#passo-2-produtos-e-descontos) |
+| Forma de pagamento: dinheiro, cartão, Pix, cheque, troco | [Acertos](06-vendas.md#passo-4-acertos-pagamento) |
+| Venda a prazo (fiado, parcelar, duplicata) | [Venda a prazo](06-vendas.md#venda-a-prazo-duplicata) |
+| Imprimir venda, reimprimir venda, promissória | [Impressão](06-vendas.md#impressão) |
+| Consultar venda (localizar venda, copiar venda) | [Consultar vendas](06-vendas.md#consultar-vendas) |
+| Venda para cliente bloqueado | [Cliente bloqueado](06-vendas.md#cliente-bloqueado) |
+| Mensagem de erro na venda | [Mensagens comuns](06-vendas.md#mensagens-comuns) |
+
+### Receber e pagar
+
+| Assunto | Onde está |
+|---|---|
+| Receber parcela (baixar duplicata, receber fiado, pagamento parcial, juros) | [Receber parcelas](07-recebimentos.md#receber-parcelas) |
+| Imprimir recibo (segunda via do recibo, reimprimir recibo) | [Recibo](07-recebimentos.md#3-recibo) e [segunda via](07-recebimentos.md#segunda-via-do-recibo) |
+| Quem está devendo (contas a receber, cliente em atraso) | [Consulta de receber](07-recebimentos.md#consultar-o-que-há-para-receber) |
+| Estornar recebimento (cancelar recebimento) | [Estornar um recebimento](07-recebimentos.md#estornar-um-recebimento) |
+| Lançar conta a pagar (boleto, despesa) | [Lançar uma conta](08-contas-a-pagar.md#lançar-uma-conta) |
+| Pagar conta (baixar conta) | [Pagar](08-contas-a-pagar.md#pagar-baixar) |
+| Estornar pagamento (cancelar pagamento) | [Ver e estornar pagamentos](08-contas-a-pagar.md#ver-e-estornar-pagamentos) |
+| Excluir conta a pagar, alterar conta | [Alterar ou excluir um título](08-contas-a-pagar.md#alterar-ou-excluir-um-título) |
+| Conta recorrente (aluguel, internet, conta de todo mês) | [Contas que se repetem](08-contas-a-pagar.md#contas-que-se-repetem) |
+| Entrada ou saída avulsa de dinheiro (sangria, despesa miúda) | [Lançamentos avulsos](14-fechamento-do-dia.md#entradas-e-saídas-avulsas) |
+
+### Cadastros e estoque
+
+| Assunto | Onde está |
+|---|---|
+| Cadastrar cliente, cadastrar fornecedor, cadastrar vendedor | [Pessoas](03-pessoas.md#cadastrar) |
+| Bloquear cliente (cliente falecido, inadimplente) | [Desativar e bloquear](02-regras-dos-cadastros.md#cliente-falecido-ou-que-parou-de-comprar) |
+| Excluir cadastro, desativar cadastro, excluir cliente, excluir produto | [Excluir](02-regras-dos-cadastros.md#regra-3-excluir-só-o-que-nunca-foi-usado) ou [desativar](02-regras-dos-cadastros.md#regra-4-deixou-de-usar-desative) |
+| Cadastrar produto | [Produtos](04-produtos.md#cadastrar) |
+| Alterar preço (mudar preço) | [Preços](04-produtos.md#preços) |
+| Consultar preço, consultar estoque | [Consulta](12-estoque-e-precos.md#consultar-preço-e-estoque) |
+| Estoque errado, estoque inicial, acertar estoque | [Estoque inicial e acertos](12-estoque-e-precos.md#estoque-inicial-e-acertos) |
+| Parcelamento (condição de pagamento, prazos) | [Parcelamento](05-parcelamentos-e-outros.md#parcelamento) |
+| Categoria de despesa ou receita (plano de contas) | [Cadastros financeiros](11-cadastros-financeiros.md#criar-uma-categoria) |
+
+### Sistema e rotina
+
+| Assunto | Onde está |
+|---|---|
+| Cadastrar usuário, permissões, grupo de usuário | [Grupos](10-usuarios.md#1-grupos-o-que-cada-um-pode-usar) e [usuários](10-usuarios.md#2-cadastrar-um-usuário) |
+| Trocar senha | [Trocar a senha](10-usuarios.md#4-trocar-a-própria-senha-ou-e-mail) |
+| Esqueci a senha (resetar senha) | [Resetar a senha](10-usuarios.md#5-esqueceu-a-senha) |
+| Funcionário saiu da loja (desativar usuário) | [Desativar o usuário](10-usuarios.md#6-quando-alguém-sai-da-loja) |
+| Fechar caixa, fechamento do dia | [Fechamento do dia](14-fechamento-do-dia.md#roteiro) |
+| Relatório de vendas, relatório de contas a receber | [Vendas](14-fechamento-do-dia.md#relatórios-de-vendas) ou [contas a receber](14-fechamento-do-dia.md#relatórios-de-contas-a-receber) |
+| Backup (cópia de segurança) | [Backup](13-empresa-impressao-e-backup.md#backup-cópia-de-segurança) |
+| Dados da empresa, logotipo, impressora | [Empresa e impressão](13-empresa-impressao-e-backup.md) |
+| Somente consulta (licença) e outras dúvidas | [Dúvidas frequentes](09-rotina-e-duvidas.md#dúvidas-frequentes) |
+| Atalhos do teclado | [Folha rápida](15-folha-rapida.md) |
+
+## Capítulos
 
 | # | Capítulo | Para quem |
 |---|---|---|

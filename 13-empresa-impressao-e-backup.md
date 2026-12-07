@@ -21,7 +21,7 @@ Confira **razão social, nome fantasia, endereço, telefone e e-mail**: são os 
 
 ## Backup (cópia de segurança)
 
-O backup é a sua garantia se o computador estragar, for furtado ou pegar vírus. **Defina uma pessoa responsável.**
+O backup é a sua garantia se o computador estragar, for furtado ou pegar vírus. **Cuidar do backup é responsabilidade da própria empresa:** defina uma pessoa responsável por fazer e guardar as cópias.
 
 > **O backup não é automático.** A opção **Efetuar Backup ao Sair do Sistema** que aparece na tela ainda não faz a cópia: não conte com ela.
 
@@ -40,4 +40,4 @@ Somente no **computador principal** (onde ficam os dados). Nos outros computador
 - Faça **todos os dias**, de preferência no fechamento.
 - Cópia que fica só no mesmo computador não protege contra defeito ou furto.
 - Guarde os arquivos com cuidado: eles contêm os dados dos clientes.
-- Combine com o suporte um **teste de recuperação**. Não tente recuperar um backup por conta própria.
+- Para **recuperar** um backup, chame o suporte. Não tente por conta própria.

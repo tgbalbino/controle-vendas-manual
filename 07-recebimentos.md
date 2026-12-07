@@ -43,6 +43,10 @@ Responda **Sim** para imprimir o recibo, que abre no navegador.
 
 ![Recibo](img/33-recibo.png)
 
+### Segunda via do recibo
+
+**Financeiro > Receber > Estorno de Recebimento.** Clique na **lupa**, selecione o recebimento e clique na **impressora**. Imprimir não estorna nada. Não clique na seta vermelha, que é o estorno.
+
 ## Consultar o que há para receber
 
 **Financeiro > Receber > Consulta de receber.** É somente leitura: filtre por cliente, vencimento, vendedor ou situação e clique na lupa. No rodapé aparecem quantidade, valor, recebido e saldo.
