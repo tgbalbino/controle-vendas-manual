@@ -33,13 +33,17 @@ Menu **Operações > Saídas > Vendas** (atalho `F3`).
 
 Outros atalhos da venda: `F1` cliente, `F2` vendedor, `F9` alterar a observação e `Shift+F1` ver os **vencimentos do cliente** (o que ele ainda deve). O rodapé da tela mostra os atalhos disponíveis no momento.
 
-## Passo 1: cliente e vendedor
+## Incluir uma venda
+
+A inclusão é feita em cinco passos: cliente e vendedor, produtos, salvar, pagamento e finalizar.
+
+### Passo 1: cliente e vendedor
 
 Clique em **Novo** (+). Informe o **cliente** e o **vendedor**: digite parte do nome e tecle `Enter`, ou use o botão `...`. Se aparecer uma lista, escolha a linha e clique em **OK**.
 
 Confira os nomes. Os campos com `*` vermelho são obrigatórios. A **data da venda** já vem preenchida.
 
-### Cliente bloqueado
+#### Cliente bloqueado
 
 Ao escolher um cliente bloqueado, o sistema pede autorização:
 
@@ -47,7 +51,7 @@ Ao escolher um cliente bloqueado, o sistema pede autorização:
 
 Escolha o **motivo**, escreva a observação se pedida e use `F1` para informar a senha de liberação. A liberação fica registrada. `Esc` cancela.
 
-## Passo 2: produtos e descontos
+### Passo 2: produtos e descontos
 
 Clique no **+** ao lado da lista de itens.
 
@@ -60,7 +64,7 @@ Clique no **+** ao lado da lista de itens.
 
 Ao lado da lista de itens ficam os botões **incluir**, **alterar**, **excluir**, **ver** o item e **sugestões** de produtos para o cliente.
 
-### Desconto no total e observação
+#### Desconto no total e observação
 
 ![Venda com desconto no total e observação](img/23-venda-itens.png)
 
@@ -68,7 +72,7 @@ Ao lado da lista de itens ficam os botões **incluir**, **alterar**, **excluir**
 - **Total descontos** e **Valor Venda:** confira antes de seguir.
 - **Observação:** recado que sai na impressão, por exemplo "Entregar no sábado".
 
-## Passo 3: salvar
+### Passo 3: salvar
 
 Clique no **✓**. A venda fica **Aberta** e ganha um número.
 
@@ -76,7 +80,7 @@ Clique no **✓**. A venda fica **Aberta** e ganha um número.
 
 Uma venda aberta pode ficar guardada para depois. Enquanto não for finalizada, o estoque não baixa e nada vai para o financeiro.
 
-## Passo 4: acertos (pagamento)
+### Passo 4: acertos (pagamento)
 
 Com a venda salva, clique no **lápis** (Alterar) e depois no botão **$**. (Em uma venda nova, o **$** já pode ser usado antes de salvar.)
 
@@ -108,7 +112,7 @@ Com a venda salva, clique no **lápis** (Alterar) e depois no botão **$**. (Em 
 - Troco só existe para dinheiro.
 - Clique em **Confirmar** para guardar os acertos e depois no **✓** para salvar a venda.
 
-### Venda a prazo (duplicata)
+#### Venda a prazo (duplicata)
 
 1. Preencha o campo **Duplicata** (a seta coloca o restante).
 2. Clique no ícone de **lista** ao lado.
@@ -119,7 +123,7 @@ Com a venda salva, clique no **lápis** (Alterar) e depois no botão **$**. (Em 
 
 A **data-base** é o dia a partir do qual os prazos são contados. Toda duplicata precisa ter as parcelas informadas, e a soma delas deve ser igual ao valor do campo.
 
-## Passo 5: finalizar
+### Passo 5: finalizar
 
 Confira cliente, itens, valores e acertos. Clique na **bandeira** (`F5`).
 
@@ -206,7 +210,7 @@ Marcado, mantém os preços e descontos antigos como sugestão. **Desmarcado, us
 
 ## Cancelar uma venda
 
-Na lista, clique na **lixeira** da linha (ou selecione e use o botão de cancelar). Escolha o motivo:
+Venda **não se exclui**: para desfazer uma venda existe o **cancelamento**. Na lista, clique na **lixeira** da linha (ou selecione e use o botão de cancelar). Escolha o motivo:
 
 ![Motivo do cancelamento](img/28-venda-cancelar.png)
 

@@ -1,5 +1,7 @@
 # Controle de Vendas: Manual do Usuário
 
+**[Abrir o manual com pesquisa e menu por assunto](https://tgbalbino.github.io/controle-vendas-manual/)**
+
 Manual para quem está começando a usar o sistema. Esta **primeira parte** cobre o que se usa no início: **cadastros, vendas (sem nota fiscal), recebimentos e contas a pagar**.
 
 > Os nomes, produtos e valores que aparecem nas telas são **inventados**, só para exemplo.
