@@ -63,4 +63,9 @@ Lançou errado? **Financeiro > Receber > Estorno de Recebimento.**
 2. Selecione o recebimento e confira as baixas mostradas embaixo.
 3. Clique na **seta vermelha** (estornar) e informe o motivo.
 
-O estorno desfaz **todas as parcelas daquele recebimento**, que voltam a ficar em aberto. Depois, receba novamente do jeito certo. Para estornar uma única baixa, use **Cancelamento de Nota/Duplicata**.
+O estorno desfaz **todas as parcelas daquele recebimento**, que voltam a ficar em aberto. Depois, receba novamente do jeito certo. **O que foi recebido junto é estornado junto.** Se várias parcelas, ou várias formas de pagamento, entraram no mesmo recebimento, não dá para estornar só uma delas:
+
+- no **Cancelamento de Nota/Duplicata**, ao estornar uma dessas baixas o sistema mostra o recebimento completo e pergunta se deseja estornar tudo;
+- para **cancelar uma duplicata** que foi recebida junto com outras, estorne primeiro o recebimento e depois cancele.
+
+Uma baixa que foi recebida sozinha continua podendo ser estornada no **Cancelamento de Nota/Duplicata**.
