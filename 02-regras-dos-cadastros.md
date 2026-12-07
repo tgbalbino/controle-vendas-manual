@@ -26,6 +26,7 @@ O mesmo vale para os outros cadastros:
 | **Produto** | Transformar "Café 500g" em "Açúcar 5kg" porque o café saiu de linha | Desativar o café e cadastrar o açúcar |
 | **Produto** que mudou de embalagem | Trocar "500g" por "400g" no mesmo código | Cadastrar o produto de 400g e desativar o de 500g |
 | **Vendedor** que saiu | Colocar o nome do substituto no mesmo cadastro | Desativar o antigo e criar o novo |
+| **Usuário** de quem saiu | Trocar o nome para o do substituto | [Desativar e criar outro](10-usuarios.md) |
 | **Fornecedor** | Trocar nome e CNPJ por outra empresa | Criar outro fornecedor |
 | **Parcelamento** | Mudar "30 dias" para "3 vezes" | Criar outro e inativar o antigo |
 | **Categoria** | Renomear "Mercearia" para "Limpeza" | Criar a categoria nova |

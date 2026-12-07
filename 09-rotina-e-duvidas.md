@@ -22,7 +22,7 @@
 
 ## Antes do primeiro dia
 
-- [ ] Um **usuário para cada pessoa**, com senha própria.
+- [ ] Um [**usuário para cada pessoa**](10-usuarios.md), com grupo e senha própria.
 - [ ] Dados e logotipo da empresa conferidos (saem nas impressões).
 - [ ] Impressora instalada e testada com uma venda de exemplo.
 - [ ] Produtos com preço e estoque inicial combinado.

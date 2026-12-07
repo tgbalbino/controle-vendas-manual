@@ -1,0 +1,92 @@
+# 10. Usuários e permissões
+
+[Voltar ao índice](README.md)
+
+**Usuário** é quem entra no sistema, com login e senha. Não confunda com **vendedor**, que é um [cadastro de pessoa](03-pessoas.md) escolhido na venda. Quem vende e também usa o computador precisa dos dois.
+
+Cadastre **um usuário para cada pessoa**. Senha compartilhada impede saber quem fez cada coisa.
+
+## Onde fica
+
+Menu **Administração**. A tela de usuários só abre para o **administrador**; os grupos também devem ser mexidos somente por ele.
+
+![Menu Administração](img/50-menu-administracao.png)
+
+## 1. Grupos: o que cada um pode usar
+
+O **grupo** reúne as permissões. Crie os grupos antes dos usuários, por exemplo "Vendedor" e "Financeiro".
+
+![Grupos de usuário](img/54-grupo-lista.png)
+
+Em **Administração > Grupos de Usuário**, clique em **Novo** (+), escreva a descrição, marque o que o grupo pode usar e clique no **✓**.
+
+![Cadastro do grupo](img/55-grupo-cadastro.png)
+
+| Opção | Libera |
+|---|---|
+| Administrador | Tudo |
+| Acesso ao menu Financeiro | Menu **Financeiro**: receber, pagar |
+| Acesso ao menu Cadastro | Menu **Cadastros** |
+| Acesso ao menu Lançamentos | Menu **Operações**: vendas e demais movimentos |
+| Acesso ao menu Relatórios | Menu **Relatórios e análises** |
+| Acesso ao Dashboard de Faturamento/Estoque | Indicadores de vendas e estoque na tela inicial |
+| Consultar liberações de cliente bloqueado | Consulta de quem liberou cliente bloqueado |
+
+As opções de nota fiscal não são usadas nesta primeira fase.
+
+Os quadradinhos **Grupo Ativo** e **Administrador** podem aparecer com um traço (–) ao alterar. Confira o valor real nas colunas **Ativa** e **Administrador** da lista.
+
+> ⚠️ **Não desative nem exclua um grupo que ainda tem usuários.** As restrições dele deixam de valer. Primeiro troque essas pessoas de grupo.
+
+## 2. Cadastrar um usuário
+
+Em **Administração > Usuários Sistema**, clique em **Novo** (+).
+
+![Usuários do sistema](img/51-usuario-lista.png)
+
+![Novo usuário](img/52-usuario-novo.png)
+
+| Campo | O que informar |
+|---|---|
+| Nome e Sobrenome | Nome da pessoa |
+| Email | Obrigatório. Use o e-mail da própria pessoa |
+| Login | O que ela digita para entrar. **Não pode ser mudado depois** |
+| Grupo | **Sempre escolha um.** Sem grupo, o usuário vê todos os menus |
+
+Para o dono ou gerente, escolha o grupo **Administrador**.
+
+Clique no **✓**. O sistema abre a janela de nova senha:
+
+![Janela de senha](img/53-usuario-senha.png)
+
+Pode clicar em **Cancelar**: **quem cria a senha é a própria pessoa, no primeiro acesso**. Mesmo que se digite uma senha aqui, o usuário novo ainda terá de criar a dele.
+
+## 3. Primeiro acesso
+
+1. A pessoa digita o **login** e clica em entrar.
+2. O sistema pede para **criar a senha** (até 9 caracteres) e confirmar.
+3. Depois, ela entra com o login e a senha criada.
+
+> Faça o primeiro acesso **logo depois do cadastro**, com a pessoa presente. Até lá, o usuário está sem senha.
+
+## 4. Trocar a própria senha ou e-mail
+
+Menu **Cadastros > Meu perfil** (para quem tem acesso ao menu Cadastros).
+
+![Meu perfil](img/56-meu-perfil.png)
+
+Informe a senha atual, a nova duas vezes e clique em **Salvar nova senha**.
+
+## 5. Esqueceu a senha
+
+O administrador seleciona o usuário na lista e clica em **Resetar senha**. O sistema gera um **código temporário**, válido por **1 hora**, mostrado na tela ou enviado ao e-mail já confirmado. A pessoa entra com o código e cria a nova senha.
+
+## 6. Quando alguém sai da loja
+
+Abra o usuário e **desmarque Usuário Ativo**. Ele não consegue mais entrar e o que fez continua registrado.
+
+- ❌ **Não troque o nome** para o do substituto: o histórico passaria a apontar para a pessoa errada.
+- ❌ **Não exclua** quem já usou o sistema.
+- ✅ Crie um usuário novo para o substituto.
+
+Não altere nem desative o usuário **SUPORTE**.

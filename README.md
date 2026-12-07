@@ -17,15 +17,17 @@ Manual para quem está começando a usar o sistema. Esta **primeira parte** cobr
 | 7 | [Recebimentos](07-recebimentos.md) | Caixa e financeiro |
 | 8 | [Contas a pagar](08-contas-a-pagar.md) | Financeiro |
 | 9 | [Rotina do dia, implantação e dúvidas](09-rotina-e-duvidas.md) | Gerente |
+| 10 | [Usuários e permissões](10-usuarios.md): quem entra no sistema e o que pode usar | Administrador |
 
 ## Ordem para colocar a loja para funcionar
 
-1. Cadastrar **categorias de produto** e **produtos** com preço.
-2. Cadastrar **vendedores**, **clientes** e **fornecedores**.
-3. Conferir os **parcelamentos** (condições de venda a prazo).
-4. Fazer a primeira **venda** e conferir a impressão.
-5. Fazer o primeiro **recebimento** de uma parcela.
-6. Lançar as **contas a pagar** do mês.
+1. Criar os **grupos** e os [**usuários**](10-usuarios.md).
+2. Cadastrar **categorias de produto** e **produtos** com preço.
+3. Cadastrar **vendedores**, **clientes** e **fornecedores**.
+4. Conferir os **parcelamentos** (condições de venda a prazo).
+5. Fazer a primeira **venda** e conferir a impressão.
+6. Fazer o primeiro **recebimento** de uma parcela.
+7. Lançar as **contas a pagar** do mês.
 
 ## Fora desta primeira parte
 
