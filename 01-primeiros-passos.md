@@ -2,6 +2,20 @@
 
 [Voltar ao índice](README.md)
 
+## O caminho do sistema
+
+O trabalho segue sempre a mesma ordem:
+
+**Cadastros → Lançamentos → Financeiro → Baixas → Relatórios**
+
+| Etapa | O que é | Onde ver |
+|---|---|---|
+| **1. Cadastros** | Clientes, fornecedores, vendedores, produtos e parcelamentos. Faz-se antes e atualiza-se quando muda | [Pessoas](03-pessoas.md) e [produtos](04-produtos.md) |
+| **2. Lançamentos** | O que acontece no dia: a **venda** e a **conta a pagar**. A venda finalizada baixa o estoque | [Vendas](06-vendas.md) e [contas a pagar](08-contas-a-pagar.md) |
+| **3. Financeiro** | A venda a prazo cria as **parcelas a receber**; a conta lançada fica **a pagar**. O que foi pago na hora já fica registrado | [Consulta de receber](07-recebimentos.md#consultar-o-que-há-para-receber) |
+| **4. Baixas** | O cliente paga a parcela, ou a loja paga a conta: dá-se a **baixa** | [Receber](07-recebimentos.md#receber-parcelas) e [pagar](08-contas-a-pagar.md#pagar-baixar) |
+| **5. Relatórios** | Conferir o que vendeu, o que entrou, o que saiu e o que falta | [Fechamento do dia](14-fechamento-do-dia.md) |
+
 ## Entrar no sistema
 
 ![Tela de login](img/01-login.png)

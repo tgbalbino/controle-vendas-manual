@@ -10,6 +10,20 @@ Manual para quem está começando a usar o sistema. Esta **primeira parte** cobr
 
 **Achar um assunto:** nesta página, tecle `Ctrl+F` e digite uma palavra, como *cancelar*, *recibo* ou *senha*. No celular, use **Localizar na página** do navegador.
 
+### Cadastros e estoque
+
+| Assunto | Onde está |
+|---|---|
+| Cadastrar cliente, cadastrar fornecedor, cadastrar vendedor | [Pessoas](03-pessoas.md#cadastrar) |
+| Bloquear cliente (cliente falecido, inadimplente) | [Desativar e bloquear](02-regras-dos-cadastros.md#cliente-falecido-ou-que-parou-de-comprar) |
+| Excluir cadastro, desativar cadastro, excluir cliente, excluir produto | [Excluir](02-regras-dos-cadastros.md#regra-3-excluir-só-o-que-nunca-foi-usado) ou [desativar](02-regras-dos-cadastros.md#regra-4-deixou-de-usar-desative) |
+| Cadastrar produto | [Produtos](04-produtos.md#cadastrar) |
+| Alterar preço (mudar preço) | [Preços](04-produtos.md#preços) |
+| Consultar preço, consultar estoque | [Consulta](12-estoque-e-precos.md#consultar-preço-e-estoque) |
+| Estoque errado, estoque inicial, acertar estoque | [Estoque inicial e acertos](12-estoque-e-precos.md#estoque-inicial-e-acertos) |
+| Parcelamento (condição de pagamento, prazos) | [Parcelamento](05-parcelamentos-e-outros.md#parcelamento) |
+| Categoria de despesa ou receita (plano de contas) | [Cadastros financeiros](11-cadastros-financeiros.md#criar-uma-categoria) |
+
 ### Vendas
 
 | Assunto | Onde está |
@@ -41,20 +55,6 @@ Manual para quem está começando a usar o sistema. Esta **primeira parte** cobr
 | Excluir conta a pagar, alterar conta | [Alterar ou excluir um título](08-contas-a-pagar.md#alterar-ou-excluir-um-título) |
 | Conta recorrente (aluguel, internet, conta de todo mês) | [Contas que se repetem](08-contas-a-pagar.md#contas-que-se-repetem) |
 | Entrada ou saída avulsa de dinheiro (sangria, despesa miúda) | [Lançamentos avulsos](14-fechamento-do-dia.md#entradas-e-saídas-avulsas) |
-
-### Cadastros e estoque
-
-| Assunto | Onde está |
-|---|---|
-| Cadastrar cliente, cadastrar fornecedor, cadastrar vendedor | [Pessoas](03-pessoas.md#cadastrar) |
-| Bloquear cliente (cliente falecido, inadimplente) | [Desativar e bloquear](02-regras-dos-cadastros.md#cliente-falecido-ou-que-parou-de-comprar) |
-| Excluir cadastro, desativar cadastro, excluir cliente, excluir produto | [Excluir](02-regras-dos-cadastros.md#regra-3-excluir-só-o-que-nunca-foi-usado) ou [desativar](02-regras-dos-cadastros.md#regra-4-deixou-de-usar-desative) |
-| Cadastrar produto | [Produtos](04-produtos.md#cadastrar) |
-| Alterar preço (mudar preço) | [Preços](04-produtos.md#preços) |
-| Consultar preço, consultar estoque | [Consulta](12-estoque-e-precos.md#consultar-preço-e-estoque) |
-| Estoque errado, estoque inicial, acertar estoque | [Estoque inicial e acertos](12-estoque-e-precos.md#estoque-inicial-e-acertos) |
-| Parcelamento (condição de pagamento, prazos) | [Parcelamento](05-parcelamentos-e-outros.md#parcelamento) |
-| Categoria de despesa ou receita (plano de contas) | [Cadastros financeiros](11-cadastros-financeiros.md#criar-uma-categoria) |
 
 ### Sistema e rotina
 
