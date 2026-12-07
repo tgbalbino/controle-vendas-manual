@@ -48,6 +48,7 @@ Manual para quem está começando a usar o sistema. Esta **primeira parte** cobr
 | Receber parcela (baixar duplicata, receber fiado, pagamento parcial, juros) | [Receber parcelas](07-recebimentos.md#receber-parcelas) |
 | Imprimir recibo (segunda via do recibo, reimprimir recibo) | [Recibo](07-recebimentos.md#3-recibo) e [segunda via](07-recebimentos.md#segunda-via-do-recibo) |
 | Quem está devendo (contas a receber, cliente em atraso) | [Consulta de receber](07-recebimentos.md#consultar-o-que-há-para-receber) |
+| Ver o que já foi recebido (recebimentos, baixas, parcelas pagas juntas) | [Consulta de recebimentos](07-recebimentos.md#consultar-o-que-já-foi-recebido) |
 | Estornar recebimento (cancelar recebimento) | [Estornar um recebimento](07-recebimentos.md#estornar-um-recebimento) |
 | Lançar conta a pagar (boleto, despesa) | [Lançar uma conta](08-contas-a-pagar.md#lançar-uma-conta) |
 | Pagar conta (baixar conta) | [Pagar](08-contas-a-pagar.md#pagar-baixar) |

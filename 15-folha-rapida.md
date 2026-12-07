@@ -42,6 +42,7 @@ Dentro da venda: `F1` cliente · `F2` vendedor · `F7` salvar · `F5` **finaliza
 | Venda finalizada errada (até 5 dias) | Cancelar e refazer |
 | Cancelamento bloqueado por parcela recebida | Estornar o recebimento antes |
 | Recebimento errado | **Financeiro > Receber > Estorno de Recebimento** |
+| Conferir o que já foi recebido | **Financeiro > Receber > Consulta de recebimentos** |
 
 ## Nunca
 

@@ -45,7 +45,7 @@ Responda **Sim** para imprimir o recibo, que abre no navegador.
 
 ### Segunda via do recibo
 
-**Financeiro > Receber > Estorno de Recebimento.** Clique na **lupa**, selecione o recebimento e clique na **impressora**. Imprimir não estorna nada. Não clique na seta vermelha, que é o estorno.
+**Financeiro > Receber > Consulta de recebimentos.** Clique na **lupa**, selecione o recebimento e clique na **impressora**. Essa tela não estorna nada.
 
 ## Consultar o que há para receber
 
@@ -53,14 +53,26 @@ Responda **Sim** para imprimir o recibo, que abre no navegador.
 
 ![Consulta de receber](img/34-consulta-receber.png)
 
+## Consultar o que já foi recebido
+
+**Financeiro > Receber > Consulta de recebimentos.** Cada linha é um recebimento (um recibo). Clique no **+** para ver as duplicatas e as formas de pagamento que entraram juntas. **Expandir tudo** abre todas de uma vez.
+
+![Consulta de recebimentos](img/36-consulta-recebimentos.png)
+
+- **Duplicata:** digite o número, ou número e parcela (por exemplo, 115345-2). Aparece o recibo inteiro que pagou aquela parcela, já aberto.
+- **Filtrar por:** *Data do recebimento* é a data informada na hora de receber; *Data do lançamento* é o dia em que foi registrado no sistema. Marque as caixas **de** e **até** para usar o período.
+- **Situação:** troque para *Todos* ou *Estornados* para ver os estornos, com quem estornou, quando e o motivo (nas últimas colunas).
+
+Uma duplicata paga com duas formas aparece em duas linhas.
+
 ## Estornar um recebimento
 
 Lançou errado? **Financeiro > Receber > Estorno de Recebimento.**
 
 ![Estorno de recebimento](img/35-estorno-recebimento.png)
 
-1. Pesquise pelo número do recebimento (está no recibo), cliente ou data.
-2. Selecione o recebimento e confira as baixas mostradas embaixo.
+1. Pesquise pelo número do recebimento (está no recibo), cliente, duplicata ou data.
+2. Clique no **+** e confira o que entrou naquele recebimento.
 3. Clique na **seta vermelha** (estornar) e informe o motivo.
 
 O estorno desfaz **todas as parcelas daquele recebimento**, que voltam a ficar em aberto. Depois, receba novamente do jeito certo. **O que foi recebido junto é estornado junto.** Se várias parcelas, ou várias formas de pagamento, entraram no mesmo recebimento, não dá para estornar só uma delas:
