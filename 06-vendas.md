@@ -4,76 +4,42 @@
 
 Menu **Operações > Saídas > Vendas** (atalho `F3`).
 
+**Neste capítulo:** [a tela](#a-tela-de-venda) · [cliente e vendedor](#passo-1-cliente-e-vendedor) · [produtos e descontos](#passo-2-produtos-e-descontos) · [salvar](#passo-3-salvar) · [acertos](#passo-4-acertos-pagamento) · [finalizar](#passo-5-finalizar) · [impressão](#impressão) · [consultar](#consultar-vendas) · [corrigir](#alterar-ou-corrigir-uma-venda) · [cancelar](#cancelar-uma-venda) · [mensagens](#mensagens-comuns)
+
 ## Situações da venda
 
-| Situação | Significado |
-|---|---|
-| **Digitação** | Está sendo preenchida e ainda não foi salva |
-| **Aberta** | Salva, mas **não finalizada**: ainda pode ser alterada |
-| **Faturada** | Finalizada: baixou estoque e gerou o financeiro. **Não se altera** |
-| **Cancelada** | Desfeita, mas continua registrada |
+| Situação | Significado | Pode alterar? |
+|---|---|---|
+| **Digitação** | Está sendo preenchida e ainda não foi salva | Sim |
+| **Aberta** | Salva, mas não finalizada: **não** baixou estoque nem gerou financeiro | Sim |
+| **Faturada** | Finalizada: baixou o estoque e gerou o financeiro | **Não** |
+| **Cancelada** | Desfeita, mas continua registrada | **Não** |
 
-## Passo 1: cliente e vendedor
-
-Na lista de vendas, clique em **Novo** (+).
+## A tela de venda
 
 ![Nova venda](img/21-venda-nova.png)
 
-Informe o **cliente** e o **vendedor**: digite parte do nome e tecle `Enter`, ou use o botão `...`. Confira o nome escolhido.
+| Botão | Para quê | Atalho |
+|---|---|---|
+| **+** | Nova venda | `F3` |
+| **Lápis** | Alterar uma venda aberta | |
+| **✓** | Salvar sem finalizar | `F7` |
+| **✗** | Desistir do que está sendo digitado | `F4` |
+| **Bandeira** | Finalizar a venda | `F5` |
+| **Lupa** | Consultar vendas | `F6` |
+| **Porta** | Sair da tela | |
+| **Impressora** | Imprimir a venda | |
+| **$** | Acertos e pagamentos | |
 
-## Passo 2: produtos
+Outros atalhos da venda: `F1` cliente, `F2` vendedor, `F9` alterar a observação e `Shift+F1` ver os **vencimentos do cliente** (o que ele ainda deve). O rodapé da tela mostra os atalhos disponíveis no momento.
 
-Clique no **+** ao lado da lista de itens, escolha o produto, informe a **quantidade** e, se for o caso, o desconto. Clique em **Salvar**. Repita para cada produto.
+## Passo 1: cliente e vendedor
 
-![Item da venda](img/22-venda-item.png)
+Clique em **Novo** (+). Informe o **cliente** e o **vendedor**: digite parte do nome e tecle `Enter`, ou use o botão `...`. Se aparecer uma lista, escolha a linha e clique em **OK**.
 
-![Venda com itens](img/23-venda-itens.png)
+Confira os nomes. Os campos com `*` vermelho são obrigatórios. A **data da venda** já vem preenchida.
 
-## Passo 3: salvar
-
-Clique no **✓**. A venda fica **Aberta** e ganha um número.
-
-## Passo 4: informar o pagamento
-
-Com a venda aberta, clique no **lápis** (Alterar) e depois no botão **$** (Acertos e pagamentos).
-
-![Acertos](img/24-venda-acerto.png)
-
-- Informe quanto foi pago em **Dinheiro**, **Cartão**, **Cheque** ou **Pix**. A seta ao lado do campo preenche com o que falta.
-- Pode combinar formas: parte em dinheiro e parte a prazo.
-- **Troco** é calculado quando o valor em dinheiro passa do total.
-- O quadro **Restante** precisa chegar a zero.
-
-### Venda a prazo (duplicata)
-
-1. Preencha o campo **Duplicata** (a seta coloca o valor restante).
-2. Clique no ícone de **lista** ao lado.
-3. Escolha o **Parcelamento** e clique em **Processar**.
-4. Confira vencimentos e valores e clique em **Confirmar**.
-
-![Parcelas](img/25-venda-parcelas.png)
-
-Clique em **Confirmar** nos acertos e no **✓** para salvar.
-
-## Passo 5: finalizar
-
-Clique na **bandeira**. O sistema finaliza a venda e oferece a impressão.
-
-![Venda faturada e escolha da impressora](img/26-venda-faturada.png)
-
-![Impressão da venda](img/27-venda-impressao.png)
-
-Na venda a prazo, se a loja usar **promissórias**, escolha o tipo de impressora, imprima e peça a assinatura do cliente.
-
-> Se aparecer "O total acertado é menor que o valor da venda", volte aos acertos e complete o pagamento.
-
-## Consultar vendas
-
-![Lista de vendas](img/20-venda-lista.png)
-
-Na lista, use a **lupa** para filtrar (número, cliente, data) e clique em **Aplicar**. Se a lista vier vazia, informe um critério. A coluna **Imprimir** reimprime a venda.
-
-## Cliente bloqueado
+### Cliente bloqueado
 
 Ao escolher um cliente bloqueado, o sistema pede autorização:
 
@@ -81,16 +47,200 @@ Ao escolher um cliente bloqueado, o sistema pede autorização:
 
 Escolha o **motivo**, escreva a observação se pedida e use `F1` para informar a senha de liberação. A liberação fica registrada. `Esc` cancela.
 
+## Passo 2: produtos e descontos
+
+Clique no **+** ao lado da lista de itens.
+
+![Incluir produto](img/22-venda-item.png)
+
+1. Digite parte do nome (ou o código) e tecle `Enter`.
+2. Informe a **quantidade** e confira o **valor unitário**.
+3. Se houver desconto **neste produto**, informe o percentual ou o valor. O percentual pode aparecer com pequena diferença por causa do arredondamento de centavos.
+4. Clique em **Salvar**. A janela continua aberta para o próximo produto; para fechar, clique em **Cancelar** (os itens já salvos ficam).
+
+Ao lado da lista de itens ficam os botões **incluir**, **alterar**, **excluir**, **ver** o item e **sugestões** de produtos para o cliente.
+
+### Desconto no total e observação
+
+![Venda com desconto no total e observação](img/23-venda-itens.png)
+
+- **Vlr. Desconto:** desconto sobre a venda inteira. O sistema divide o valor entre os itens (coluna **Desc. do total**).
+- **Total descontos** e **Valor Venda:** confira antes de seguir.
+- **Observação:** recado que sai na impressão, por exemplo "Entregar no sábado".
+
+## Passo 3: salvar
+
+Clique no **✓**. A venda fica **Aberta** e ganha um número.
+
+![Venda aberta](img/26-venda-aberta.png)
+
+Uma venda aberta pode ficar guardada para depois. Enquanto não for finalizada, o estoque não baixa e nada vai para o financeiro.
+
+## Passo 4: acertos (pagamento)
+
+Com a venda salva, clique no **lápis** (Alterar) e depois no botão **$**. (Em uma venda nova, o **$** já pode ser usado antes de salvar.)
+
+![Acertos com várias formas](img/24-venda-acerto.png)
+
+**Resumo do acerto**
+
+| Quadro | Significado |
+|---|---|
+| **A pagar** | Valor da venda |
+| **Informado** | Soma do que foi digitado |
+| **Restante** | O que falta. Precisa ficar em zero (verde) |
+| **Troco** | Quanto devolver ao cliente |
+
+**Formas de pagamento** (podem ser combinadas)
+
+| Forma | Como usar |
+|---|---|
+| **Dinheiro** | Digite o valor **recebido**. Se for maior que o total, o troco aparece |
+| **Cartão** | Digite o valor passado na maquininha |
+| **Cheque** | Digite o valor. Depois de finalizar, cadastre o cheque em **cheques a receber** |
+| **Pix** | Digite o valor. O botão de **QR Code** só funciona com a venda já salva |
+| **Duplicata** | Venda a prazo: veja abaixo |
+
+![Pagamento em dinheiro com troco](img/24a-venda-troco.png)
+
+- A **seta verde** ao lado de cada campo (ou `F1` com o cursor nele) preenche com o que falta.
+- A **lixeira** apaga a linha selecionada; **Limpar** (`F2`) apaga tudo.
+- Troco só existe para dinheiro.
+- Clique em **Confirmar** para guardar os acertos e depois no **✓** para salvar a venda.
+
+### Venda a prazo (duplicata)
+
+1. Preencha o campo **Duplicata** (a seta coloca o restante).
+2. Clique no ícone de **lista** ao lado.
+3. Escolha o **Parcelamento** e clique em **Processar**.
+4. Confira **vencimentos e valores** e clique em **Confirmar**.
+
+![Parcelas](img/25-venda-parcelas.png)
+
+A **data-base** é o dia a partir do qual os prazos são contados. Toda duplicata precisa ter as parcelas informadas, e a soma delas deve ser igual ao valor do campo.
+
+## Passo 5: finalizar
+
+Confira cliente, itens, valores e acertos. Clique na **bandeira** (`F5`).
+
+A venda passa a **Faturada**: baixa o estoque, registra o que foi pago na hora e cria as parcelas a receber. **Depois disso ela não pode mais ser alterada**, só cancelada.
+
+Conforme a configuração da loja, produto sem saldo suficiente pode bloquear a venda ou pedir confirmação. A mensagem mostra o produto, o saldo e a quantidade.
+
+## Impressão
+
+### Ao finalizar
+
+Se a loja estiver configurada para imprimir, a venda abre na tela:
+
+![Impressão da venda](img/27-venda-impressao.png)
+
+Clique no ícone da **impressora** (no alto, à esquerda) para imprimir e em **Close** para fechar sem imprimir. A folha mostra os acertos, os produtos, os descontos e a observação.
+
+Na venda a prazo, em seguida vêm as **promissórias**. Escolha o tipo de impressora:
+
+![Tipo de impressora](img/27a-impressora.png)
+
+![Promissórias, uma por parcela](img/27b-promissoria.png)
+
+Imprima pelo ícone da impressora e peça a assinatura do cliente. Também é possível salvar o arquivo ou gerar PDF pelos ícones ao lado.
+
+> Se a aba da venda ficar **em branco** depois da impressão, a venda foi gravada normalmente. Feche a aba no **✕** e abra a venda de novo pela lista. Não faça a venda outra vez.
+
+### Reimprimir
+
+Na lista de vendas, localize a venda e clique no ícone de impressora da linha:
+
+![Escolher o que imprimir](img/65-escolher-impressao.png)
+
+- **Lançamento:** a folha da venda.
+- **Duplicatas:** as promissórias.
+- **Etiqueta postagem:** etiqueta para envio.
+
+Com a venda aberta na tela, o botão **Impressora** imprime a folha da venda.
+
+## Consultar vendas
+
+![Lista de vendas](img/60-lista-vendas.png)
+
+A lista abre pedindo um filtro. Escolha o campo, a condição, o valor e clique em **Aplicar**:
+
+![Filtros](img/61-filtro-vendas.png)
+
+- Dá para filtrar por número, data, cliente, condição de pagamento, desconto e outros.
+- **Adicionar critério** combina filtros. No alto, escolha se a venda deve atender **todos** (E) ou **qualquer um** (OU).
+- **Limpar** apaga os critérios.
+
+Botões da lista: nova venda, ver a venda selecionada, **copiar**, **cancelar**, imprimir, filtrar e sair. Role a lista para a direita para ver forma de pagamento, observação, vendedor e usuário.
+
+### Ver uma venda faturada
+
+Selecione a venda e clique no **lápis**. Os dados aparecem somente para consulta.
+
+![Venda faturada](img/62-venda-faturada.png)
+
+O botão **$** mostra como ela foi paga e o ícone de lista mostra as parcelas:
+
+![Consulta dos acertos](img/63-acerto-consulta.png)
+
+Se aparecer "Já há um lançamento aberto", feche a aba da outra venda antes.
+
+Para saber se as parcelas já foram pagas, use a [consulta de receber](07-recebimentos.md#consultar-o-que-há-para-receber).
+
+### Copiar uma venda
+
+Útil quando o cliente pede "o mesmo da última vez". Selecione a venda e clique em **copiar**:
+
+![Copiar venda](img/64-copiar-venda.png)
+
+Marcado, mantém os preços e descontos antigos como sugestão. **Desmarcado, usa os preços atuais.** Confira tudo antes de salvar a nova venda.
+
+## Alterar ou corrigir uma venda
+
+| Situação | O que fazer |
+|---|---|
+| Ainda em digitação | Corrija normalmente, ou use **✗** para desistir |
+| **Aberta** | Abra, clique no **lápis**, corrija e salve com **✓** |
+| **Faturada** há até 5 dias | [Cancele](#cancelar-uma-venda) e faça de novo (a cópia ajuda) |
+| **Faturada** há mais de 5 dias | Só por devolução: fale com o suporte |
+
 ## Cancelar uma venda
 
-Na lista, clique na **lixeira** da linha, escolha o motivo e confirme.
+Na lista, clique na **lixeira** da linha (ou selecione e use o botão de cancelar). Escolha o motivo:
 
-![Cancelamento](img/28-venda-cancelar.png)
+![Motivo do cancelamento](img/28-venda-cancelar.png)
 
-Regras:
+Confirme. O sistema cancela a venda e as duplicatas dela, devolve os produtos ao estoque e estorna no financeiro o que foi pago na hora.
 
-- venda faturada há **mais de 5 dias** não pode ser cancelada (só por devolução: fale com o suporte);
-- venda a prazo com parcela **já recebida** exige antes o [estorno do recebimento](07-recebimentos.md#estornar-um-recebimento);
-- a venda cancelada **não desaparece**: fica registrada com o motivo.
+![Venda cancelada](img/28c-venda-cancelada.png)
 
-Por isso, **confira cliente, itens e pagamento antes de clicar na bandeira**.
+A venda **não desaparece**: fica como **Cancelada**, com o motivo registrado. Se o cliente pagou em dinheiro, cartão ou Pix, **a devolução do dinheiro é feita por você**: o sistema só registra.
+
+### Quando o sistema não deixa cancelar
+
+**1. Já houve recebimento de parcela** (mesmo parcial):
+
+![Cancelamento bloqueado](img/28a-cancelar-bloqueado.png)
+
+Faça nesta ordem:
+
+1. **Financeiro > Receber > Estorno de Recebimento.**
+2. Clique na lupa, selecione o recebimento e clique na **seta vermelha**.
+3. Confirme e escreva o motivo (**no mínimo 15 letras**).
+4. Volte à lista de vendas e cancele.
+
+![Confirmação do estorno](img/28b-estorno-confirma.png)
+
+**2. A venda foi finalizada há mais de 5 dias.** Não há como cancelar, nem pelo administrador. O caminho é a **devolução de venda**.
+
+## Mensagens comuns
+
+| Mensagem | O que fazer |
+|---|---|
+| "O total acertado é menor que o valor da venda" | Abra os acertos e complete o pagamento |
+| "O valor do troco mudou" | A venda foi alterada: abra os acertos e confirme de novo |
+| "Informe as parcelas antes de confirmar" | Clique no ícone de lista da duplicata e processe |
+| "O total das duplicatas não bate..." | Processe as parcelas de novo |
+| "Salve a saída antes de gerar o QR code Pix" | Salve a venda e abra os acertos |
+| "Existem notas que já foram baixadas..." | [Estorne o recebimento](#quando-o-sistema-não-deixa-cancelar) |
+| "Já há um lançamento aberto" | Feche a aba da outra venda |

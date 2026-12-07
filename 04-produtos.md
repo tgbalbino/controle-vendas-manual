@@ -44,7 +44,7 @@ Mudar o preço é normal: altere no próprio produto. As vendas já feitas **con
 
 ### Estoque
 
-Cada venda finalizada **baixa o estoque**. Como a entrada de mercadoria não faz parte desta primeira etapa, combine com o suporte como será feito o estoque inicial.
+Cada venda finalizada **baixa o estoque**. Como a entrada de mercadoria não faz parte desta primeira etapa, combine com o suporte como será feito o estoque inicial. Veja [Estoque e consulta de preço](12-estoque-e-precos.md).
 
 ### Produto que saiu de linha
 

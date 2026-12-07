@@ -14,11 +14,11 @@
 - [ ] Conferir cliente, itens e pagamento **antes** de finalizar cada venda.
 - [ ] Registrar o recebimento **na hora** em que o cliente paga.
 
-**Ao fechar**
+**Ao fechar** (roteiro completo em [Fechamento do dia](14-fechamento-do-dia.md))
 
 - [ ] Verificar se ficou venda **Aberta** (não finalizada).
 - [ ] Conferir o dinheiro com os recebimentos e vendas do dia.
-- [ ] Confirmar com quem cuida do computador que o **backup** está sendo feito.
+- [ ] Fazer o [**backup**](13-empresa-impressao-e-backup.md#backup-cópia-de-segurança): ele não é automático.
 
 ## Antes do primeiro dia
 

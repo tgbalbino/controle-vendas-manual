@@ -1,0 +1,71 @@
+# 14. Fechamento do dia
+
+[Voltar ao índice](README.md)
+
+## Roteiro
+
+1. [ ] **Vendas em aberto:** nada deve ficar sem finalizar por esquecimento.
+2. [ ] **Vendas do dia** por forma de pagamento.
+3. [ ] **Recebimentos do dia.**
+4. [ ] **Despesas pagas** no dia, lançadas.
+5. [ ] **Conferir o dinheiro** da gaveta.
+6. [ ] [**Backup**](13-empresa-impressao-e-backup.md#backup-cópia-de-segurança).
+
+## Relatórios de vendas
+
+Menu **Relatórios e análises > Vendas**.
+
+![Relatório de vendas](img/76-relatorio-vendas.png)
+
+Escolha o relatório à esquerda, informe o período (para o fechamento, a data de hoje nos dois campos) e clique na **impressora**.
+
+| Para saber | Use |
+|---|---|
+| O que ficou sem finalizar | **Vendas em Aberto** |
+| Quanto vendeu | **Listagem das Vendas** |
+| Quanto foi em dinheiro, cartão, Pix e a prazo | **Vendas - Pagamento** |
+| O que mais saiu | **Vendas - Produto** |
+
+Dá para filtrar por vendedor e por cliente.
+
+## Relatórios de contas a receber
+
+Menu **Relatórios e análises > Duplicatas (Recebidas / Receber)**.
+
+![Relatório de contas a receber](img/75-relatorio-receber.png)
+
+| Para saber | Use |
+|---|---|
+| O que vence ou está vencido | **Em aberto p/ data vencimento** |
+| Quanto cada cliente deve | **Em aberto p/ Cliente** |
+| O que foi recebido no período | **Recebimento p/ Data** |
+| Movimento do caixa | **Caixa Resumo** ou **Caixa Detalhado** |
+
+Para entregar a um cliente a situação dele: **Relatórios e análises > Cliente > Extrato Cliente**.
+
+## Entradas e saídas avulsas
+
+Dinheiro que entra ou sai **sem ser venda, recebimento ou conta a pagar** (uma despesa miúda paga na hora, por exemplo): **Financeiro > Movimentação financeira avulsa**.
+
+![Lançamento avulso](img/77-lancamento-avulso.png)
+
+Informe data, valor, **Receita** ou **Despesa**, categoria, conta financeira e um **histórico** que explique ("Troco comprado no mercado"). Clique em **Salvar**.
+
+> Não lance aqui o que já está no sistema. Venda, recebimento de parcela e pagamento de conta já geram o seu registro: lançar de novo **conta o dinheiro duas vezes**.
+
+## Conferir o que movimentou
+
+**Financeiro > Consulta de Lançamentos Financeiros.**
+
+![Consulta de lançamentos](img/78-consulta-lancamentos.png)
+
+Informe as datas e clique na **lupa**. O rodapé dos filtros mostra **Entradas, Saídas e Saldo** do período. Dá para filtrar por categoria, conta financeira e origem.
+
+O saldo considera tudo o que está nos filtros, inclusive o que não é dinheiro vivo. Para conferir a gaveta, separe o que foi em dinheiro.
+
+## Se o dinheiro não bater
+
+1. Procure venda ainda **aberta** ou finalizada com a forma de pagamento errada.
+2. Procure recebimento não registrado.
+3. Confira troco e despesas pagas sem lançamento.
+4. **Não invente um lançamento para fechar a conta.** Anote a diferença e avise o responsável.

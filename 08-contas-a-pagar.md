@@ -17,7 +17,7 @@ Clique em **Novo** (+).
 | Campo | O que informar |
 |---|---|
 | Fornecedor | Para quem você deve |
-| Categoria | Tipo de despesa (obrigatória): aluguel, energia, mercadorias... |
+| Categoria | Tipo de despesa (obrigatória): aluguel, energia, mercadorias... Veja [cadastros financeiros](11-cadastros-financeiros.md) |
 | Centro de custo | Setor, se a loja separar |
 | Conta financeira | De onde sairá o dinheiro (por exemplo, Conta Caixa) |
 | Documento | Número da nota ou do boleto |
@@ -55,8 +55,12 @@ Para aluguel, internet, contador e outras contas mensais: **Financeiro > Contas 
 
 ![Conta recorrente](img/44-recorrente.png)
 
-1. Clique em **Novo** e informe descrição, categoria, valor, **dia do vencimento** e o intervalo em meses.
+1. Clique em **Novo** e informe descrição, categoria, valor, **dia do vencimento** e o intervalo em meses. Escolha a categoria pelo botão `...`.
 2. Salve.
 3. Para criar os títulos no contas a pagar, clique na **bandeira** (gerar) e confirme.
+
+![Confirmação da geração](img/45-recorrente-gerar.png)
+
+O sistema informa quantos títulos foram gerados. Confira-os em **Contas a Pagar**.
 
 Faça a geração no começo de cada mês. Conta que acabou: desmarque **Ativo**.

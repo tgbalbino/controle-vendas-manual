@@ -8,7 +8,7 @@ Cadastre **um usuário para cada pessoa**. Senha compartilhada impede saber quem
 
 ## Onde fica
 
-Menu **Administração**. A tela de usuários só abre para o **administrador**; os grupos também devem ser mexidos somente por ele.
+Menu **Administração**. As telas de usuários e de grupos são somente do **administrador**.
 
 ![Menu Administração](img/50-menu-administracao.png)
 
@@ -80,6 +80,8 @@ Informe a senha atual, a nova duas vezes e clique em **Salvar nova senha**.
 ## 5. Esqueceu a senha
 
 O administrador seleciona o usuário na lista e clica em **Resetar senha**. O sistema gera um **código temporário**, válido por **1 hora**, mostrado na tela ou enviado ao e-mail já confirmado. A pessoa entra com o código e cria a nova senha.
+
+![Código temporário](img/57-reset-senha.png)
 
 ## 6. Quando alguém sai da loja
 

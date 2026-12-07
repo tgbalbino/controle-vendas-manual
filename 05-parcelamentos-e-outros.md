@@ -24,6 +24,6 @@ Precisa de outra condição? **Crie outra.** Não mude os prazos de uma que já 
 | Região e Rota | Cadastros | Para quem entrega ou visita por área |
 | Tabela de preço | Cadastros > Produto > Tabela de Preço | Preços diferentes por tipo de cliente |
 | Motivos de estorno e liberação | Cadastros | Motivos pedidos ao cancelar ou liberar (administrador) |
-| Cadastros financeiros | Financeiro > Cadastros financeiros | Categorias de receita e despesa, centros de custo e contas |
+| Cadastros financeiros | Financeiro > Cadastros financeiros | [Categorias de receita e despesa, centros de custo e contas](11-cadastros-financeiros.md) |
 
 Vale a mesma regra: corrigir pode; **trocar o significado não**; excluir só o que nunca foi usado.
