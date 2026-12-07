@@ -48,4 +48,4 @@ Cada venda finalizada **baixa o estoque**. Como a entrada de mercadoria não faz
 
 ### Produto que saiu de linha
 
-Desmarque **Ativo**. Não transforme o cadastro em outro produto. Veja o aviso nas [regras dos cadastros](02-regras-dos-cadastros.md): o produto desativado ainda pode ser escolhido na venda.
+Desmarque **Ativo**. Não transforme o cadastro em outro produto. O produto desativado não pode mais ser incluído em uma venda.

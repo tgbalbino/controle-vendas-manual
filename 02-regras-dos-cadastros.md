@@ -65,7 +65,7 @@ Isso não é defeito: é a proteção do histórico. Não peça para "apagar pel
 | Cliente | Desmarcar **Ativo** | Fica marcado como fora de uso (veja o aviso abaixo) |
 | Produto | Desmarcar **Ativo** | Fica marcado como fora de uso (veja o aviso abaixo) |
 
-> ⚠️ **Atenção com cliente e produto desativados:** na versão atual a tela de venda **ainda permite escolhê-los**. Confira o nome antes de confirmar. Para impedir que um cliente compre sem autorização, marque também **Bloqueado**.
+> ℹ️ **Cliente e produto desativados não entram na venda:** o sistema avisa e não deixa continuar. Um rascunho que já os tinha só pode ser salvo depois de reativar o cadastro ou trocar o cliente e o produto. Para exigir autorização de um cliente que continua ativo, use **Bloqueado**.
 
 ![Situação de crédito e Ativo no cadastro da pessoa](img/13-pessoa-ativo-bloqueado.png)
 
