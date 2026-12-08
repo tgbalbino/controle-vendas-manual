@@ -21,23 +21,28 @@ Confira **razão social, nome fantasia, endereço, telefone e e-mail**: são os 
 
 ## Backup (cópia de segurança)
 
-O backup é a sua garantia se o computador estragar, for furtado ou pegar vírus. **Cuidar do backup é responsabilidade da própria empresa:** defina uma pessoa responsável por fazer e guardar as cópias.
+O backup é a sua garantia se o computador estragar, for furtado ou pegar vírus. **Cuidar do backup é responsabilidade da própria empresa:** defina uma pessoa responsável por conferir e guardar as cópias.
 
-> **O backup não é automático.** A opção **Efetuar Backup ao Sair do Sistema** que aparece na tela ainda não faz a cópia: não conte com ela.
+### Backup automático
 
-### Fazer o backup
+O **computador principal** (onde ficam os dados) faz o backup sozinho **todos os dias, às 12h e às 18h**. Se ele estiver desligado nesse horário, o backup é feito quando ligar. As cópias ficam na pasta **Backup** da instalação (normalmente `C:\ControleVendas\Backup`), e o sistema mantém as 30 mais recentes.
 
-Somente no **computador principal** (onde ficam os dados). Nos outros computadores o menu não aparece.
+Para conferir, abra **Administração > Backup**: a tela mostra a data do **último backup conferido** e avisa em vermelho se a última tentativa falhou. Confira ao menos uma vez por semana. Se a data estiver velha ou nunca aparecer, chame o suporte.
 
-1. **Feche o sistema nos outros computadores**, para ninguém gravar durante a cópia.
-2. Abra **Administração > Backup**.
-3. Confira o **Destino de Backup** (a pasta onde o arquivo será salvo). O programa 7-Zip precisa estar instalado.
-4. Clique em **Backup** e aguarde a mensagem de sucesso.
-5. **Copie o arquivo** (nome começando com `Backup_`) para fora desse computador: pendrive, HD externo ou nuvem.
+### Fazer um backup agora
+
+Somente no computador principal. Nos outros computadores o menu não aparece.
+
+1. Abra **Administração > Backup**.
+2. Confira a **Pasta do backup feito agora**.
+3. Clique em **Fazer backup agora** e aguarde a mensagem de sucesso. Os outros computadores podem continuar usando o sistema.
+
+### Leve uma cópia para fora
+
+O backup automático fica **no mesmo computador**. Copie o arquivo mais recente (termina em `.zip`) para um pendrive, HD externo ou nuvem, ao menos uma vez por semana. O suporte pode configurar a cópia automática para um segundo disco.
 
 ### Cuidados
 
-- Faça **todos os dias**, de preferência no fechamento.
 - Cópia que fica só no mesmo computador não protege contra defeito ou furto.
 - Guarde os arquivos com cuidado: eles contêm os dados dos clientes.
 - Para **recuperar** um backup, chame o suporte. Não tente por conta própria.
