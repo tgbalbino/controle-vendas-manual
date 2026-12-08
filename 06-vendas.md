@@ -129,7 +129,7 @@ Confira cliente, itens, valores e acertos. Clique na **bandeira** (`F5`).
 
 A venda passa a **Faturada**: baixa o estoque, registra o que foi pago na hora e cria as parcelas a receber. **Depois disso ela não pode mais ser alterada**, só cancelada.
 
-Conforme a configuração da loja, produto sem saldo suficiente pode bloquear a venda ou pedir confirmação. A mensagem mostra o produto, o saldo e a quantidade.
+Conforme a configuração da loja, produto sem saldo suficiente pode bloquear a venda ou pedir confirmação. A mensagem mostra o produto, o saldo e a quantidade. Quando a loja não permite estoque negativo, a mesma regra vale para as outras saídas (como transferência e devolução de compra) e para o faturamento de pedidos: o pedido não é faturado e a mensagem diz quais produtos faltam.
 
 ## Impressão
 
