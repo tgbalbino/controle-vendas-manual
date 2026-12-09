@@ -13,6 +13,8 @@ Para imprimir e deixar ao lado do computador.
 | `F3` | Vendas (dentro da venda: nova venda) |
 | `F8` | Receber parcelas |
 | `Ctrl+Shift+K` | Pesquisar menus |
+| `Ctrl+Shift+B` | Bloquear a tela |
+| `Ctrl+Shift+U` | Logout (trocar de usuário) |
 
 Dentro da venda: `F1` cliente · `F2` vendedor · `F7` salvar · `F5` **finalizar** · `F4` desistir · `F6` consultar · `F9` observação
 

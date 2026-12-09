@@ -44,10 +44,26 @@ Cada pessoa deve usar **o próprio usuário**. É por ele que o sistema registra
 | `F2` | Produtos |
 | `F3` | Vendas |
 | `F8` | Recebimento de Nota/Duplicata |
+| `Ctrl+Shift+B` | Bloquear a tela |
+| `Ctrl+Shift+U` | Logout (trocar de usuário) |
 
 Dentro de algumas telas essas teclas têm outra função, indicada na própria tela.
 
 A tecla `Esc` não descarta o que você está digitando sem antes perguntar.
+
+## Bloquear a tela e trocar de usuário
+
+Vai se afastar do computador? Tecle `Ctrl+Shift+B` (ou menu **Administração > Bloquear agora**). O sistema também **bloqueia sozinho depois de 15 minutos** sem ninguém usar o teclado ou o mouse.
+
+![Tela de sistema bloqueado](img/05-sistema-bloqueado.png)
+
+- **Nada é fechado:** digite a sua senha, tecle `Enter` e tudo continua como estava, inclusive o que ainda não foi salvo.
+- **Só a sua senha desbloqueia.** Se a pessoa que bloqueou não está e é preciso usar o computador, um administrador usa **Encerrar (administrador)**. O que não foi salvo se perde.
+- O administrador muda o tempo em **Administração > Configuração**, aba **Administrador**. Com `0`, o bloqueio automático fica desligado.
+
+Para **outra pessoa usar o sistema**, faça o logout: `Ctrl+Shift+U` (ou menu **Administração > Logout**). O sistema pergunta antes, avisa se há algo sem salvar, e volta para a tela de login.
+
+Os dois atalhos também aparecem no rodapé da tela principal.
 
 ## Botões das telas de cadastro
 

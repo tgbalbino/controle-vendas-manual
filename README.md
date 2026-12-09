@@ -70,6 +70,7 @@ Manual para quem está começando a usar o sistema. Esta **primeira parte** cobr
 | Backup (cópia de segurança) | [Backup](13-empresa-impressao-e-backup.md#backup-cópia-de-segurança) |
 | Dados da empresa, logotipo, impressora | [Empresa e impressão](13-empresa-impressao-e-backup.md) |
 | Somente consulta (licença) e outras dúvidas | [Dúvidas frequentes](09-rotina-e-duvidas.md#dúvidas-frequentes) |
+| Bloquear a tela, sistema bloqueado, logout (trocar de usuário) | [Bloquear e trocar de usuário](01-primeiros-passos.md#bloquear-a-tela-e-trocar-de-usuário) |
 | Atalhos do teclado | [Folha rápida](15-folha-rapida.md) |
 
 ## Capítulos
