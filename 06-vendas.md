@@ -123,6 +123,8 @@ Com a venda salva, clique no **lápis** (Alterar) e depois no botão **$**. (Em 
 
 A **data-base** é o dia a partir do qual os prazos são contados. Toda duplicata precisa ter as parcelas informadas, e a soma delas deve ser igual ao valor do campo.
 
+Na lista de acertos, cada parcela aparece numerada com o total, por exemplo **Duplicata 1/3**, **Duplicata 2/3** e **Duplicata 3/3**.
+
 ### Passo 5: finalizar
 
 Confira cliente, itens, valores e acertos. Clique na **bandeira** (`F5`).
@@ -163,6 +165,8 @@ Na lista de vendas, localize a venda e clique no ícone de impressora da linha:
 
 Com a venda aberta na tela, o botão **Impressora** imprime a folha da venda.
 
+Quando a venda tem duplicata, a folha mostra as parcelas logo abaixo do quadro **Acertos**: parcela (por exemplo 1/3), vencimento e valor, em ordem de vencimento e três parcelas por linha. Venda sem duplicata não traz essa tabela.
+
 ## Consultar vendas
 
 ![Lista de vendas](img/60-lista-vendas.png)
@@ -186,6 +190,8 @@ Selecione a venda e clique no **lápis**. Os dados aparecem somente para consult
 O botão **$** mostra como ela foi paga e o ícone de lista mostra as parcelas:
 
 ![Consulta dos acertos](img/63-acerto-consulta.png)
+
+Essa janela é só de **visualização**: uma faixa no alto da lista avisa que os pagamentos não podem ser alterados.
 
 Se aparecer "Já há um lançamento aberto", feche a aba da outra venda antes.
 
