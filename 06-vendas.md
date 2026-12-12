@@ -113,6 +113,10 @@ No acerto da venda, selecione **Frete e seguro** para informar quem contratou o 
 
 Em uma venda **CIF**, o remetente contrata ou assume o transporte. Se cobrar frete ou seguro à parte, esses valores aparecem no total a pagar e são distribuídos entre os itens da NF-e. Em uma venda **FOB**, o destinatário contrata o transporte. Se o valor pago à transportadora for conhecido, informe-o como **Pago a terceiro**. A NF-e informa o frete, e o acerto registra apenas o que o cliente paga ao vendedor. Se o valor for desconhecido, selecione FOB e deixe o valor do frete em zero.
 
+Na lista de **Notas fiscais**, a coluna **Valor (R$)** e os cartões mostram o total da NF-e. Quando há XML autorizado, o e-mail usa esse mesmo valor. Em uma venda FOB, o total fiscal pode incluir o frete pago à transportadora, mesmo que esse valor não faça parte do acerto com o vendedor.
+
+![Total fiscal na grade e nos cartoes de Notas fiscais](img/24e-nfe-total-fiscal.png)
+
 Ao gerar a NF-e de devolução de venda, o sistema recupera os encargos cobrados da nota original autorizada e usa a proporção dos itens devolvidos. O acerto da devolução segue as regras de abatimento e crédito da operação.
 
 Para emitir uma NF-e de **devolução ao fornecedor**, informe a chave de cada compra na janela **NF-e do fornecedor**. Se o XML autorizado estiver guardado na compra, o sistema usa esse arquivo automaticamente. Se tiver o XML em outro local, cole o caminho completo do arquivo no campo opcional. Para relacionar os itens, confira no cadastro o código do produto usado pelo fornecedor e a unidade e quantidade registradas na compra. O rascunho considera a parte do frete e do seguro cobrada pelo fornecedor, proporcional à quantidade devolvida.
