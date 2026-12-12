@@ -41,6 +41,7 @@ Manual para quem está começando a usar o sistema. Esta **primeira parte** cobr
 | Consultar venda (localizar venda, copiar venda) | [Consultar vendas](06-vendas.md#consultar-vendas) |
 | Venda para cliente bloqueado | [Cliente bloqueado](06-vendas.md#cliente-bloqueado) |
 | Mensagem de erro na venda | [Mensagens comuns](06-vendas.md#mensagens-comuns) |
+| MDF-e para entrega própria (manifesto da carga) | [MDF-e](16-mdfe-entrega-propria.md) |
 
 ### Receber e pagar
 
@@ -92,7 +93,8 @@ Manual para quem está começando a usar o sistema. Esta **primeira parte** cobr
 | 12 | [Estoque e consulta de preço](12-estoque-e-precos.md) | Todos |
 | 13 | [Dados da empresa, impressão e backup](13-empresa-impressao-e-backup.md) | Gerente |
 | 14 | [Fechamento do dia](14-fechamento-do-dia.md): relatórios e lançamentos avulsos | Caixa e gerente |
-| | [**Folha rápida do balcão**](15-folha-rapida.md), para imprimir | Vendedor e caixa |
+| 15 | [**Folha rápida do balcão**](15-folha-rapida.md), para imprimir | Vendedor e caixa |
+| 16 | [MDF-e para entrega própria](16-mdfe-entrega-propria.md): romaneio, NF-e, envio, retorno e eventos fiscais | Fiscal e expedição |
 
 ## Ordem para colocar a loja para funcionar
 
