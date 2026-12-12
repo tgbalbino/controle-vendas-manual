@@ -1,4 +1,4 @@
-# 6. Vendas (sem nota fiscal)
+﻿# 6. Vendas (sem nota fiscal)
 
 [Voltar ao índice](README.md)
 
@@ -104,6 +104,20 @@ Com a venda salva, clique no **lápis** (Alterar) e depois no botão **$**. (Em 
 | **Cheque** | Digite o valor. Depois de finalizar, cadastre o cheque em **cheques a receber** |
 | **Pix** | Digite o valor. O botão de **QR Code** só funciona com a venda já salva |
 | **Duplicata** | Venda a prazo: veja abaixo |
+
+Ao confirmar um acerto com **Cartão**, escolha débito ou crédito e, se houver, a maquininha. Para emitir NF-e, informe o tipo de integração e os dados da transação solicitados. No pagamento integrado, preencha o CNPJ da instituição e a autorização. Sem o tipo de integração, o sistema avisa que a NF-e não poderá ser gerada após a finalização da venda.
+
+![Dados do pagamento com cartão](img/24b-venda-cartao-fiscal.png)
+
+No acerto da venda, selecione **Frete e seguro** para informar quem contratou o transporte e como cada valor será tratado. Use **Cobrado pelo vendedor** para acrescentar o valor ao acerto e ao total da venda. Use **Incluído no preço** quando o custo já estiver nos produtos. Use **Pago a terceiro** quando o pagamento for feito diretamente ao prestador.
+
+Em uma venda **CIF**, o remetente contrata ou assume o transporte. Se cobrar frete ou seguro à parte, esses valores aparecem no total a pagar e são distribuídos entre os itens da NF-e. Em uma venda **FOB**, o destinatário contrata o transporte. Se o valor pago à transportadora for conhecido, informe-o como **Pago a terceiro**. A NF-e informa o frete, e o acerto registra apenas o que o cliente paga ao vendedor. Se o valor for desconhecido, selecione FOB e deixe o valor do frete em zero.
+
+Ao gerar a NF-e de devolução de venda, o sistema recupera os encargos cobrados da nota original autorizada e usa a proporção dos itens devolvidos. O acerto da devolução segue as regras de abatimento e crédito da operação.
+
+![Frete e seguro da venda](img/24c-venda-frete-seguro.png)
+
+
 
 ![Pagamento em dinheiro com troco](img/24a-venda-troco.png)
 
