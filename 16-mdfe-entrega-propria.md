@@ -25,3 +25,7 @@ O cadastro da empresa precisa ter CNPJ, inscrição estadual e endereço fiscal 
 Depois de finalizar o retorno do romaneio, se houver um MDF-e autorizado para aquela viagem, o sistema oferece enfileirar o encerramento. Confira o município de retorno antes de confirmar. A contagem de mercadorias devolvidas continua sendo informada na rotina de retorno do romaneio.
 
 Situações como **transmitindo**, **retorno pendente** ou **rejeitado** ficam visíveis na lista. Para uma rejeição, confira o motivo, use **Reabrir rejeitado**, corrija placa, UFs ou ambiente e prepare o envio novamente. Os dados de motorista, veículo, carga e seguro são solicitados de novo ao emitir. Não crie outro manifesto enquanto uma transmissão estiver com retorno pendente.
+
+## Imprimir o DAMDFE
+
+Selecione um MDF-e autorizado, encerrado ou cancelado e escolha **Imprimir DAMDFE**. O sistema gera e abre o documento auxiliar em PDF usando o XML autorizado gravado no manifesto. O botão fica ativo somente para esses estados; rascunho, rejeição ou XML sem protocolo não gera o documento.

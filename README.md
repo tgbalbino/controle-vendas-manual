@@ -94,7 +94,7 @@ Manual para quem está começando a usar o sistema. Esta **primeira parte** cobr
 | 13 | [Dados da empresa, impressão e backup](13-empresa-impressao-e-backup.md) | Gerente |
 | 14 | [Fechamento do dia](14-fechamento-do-dia.md): relatórios e lançamentos avulsos | Caixa e gerente |
 | 15 | [**Folha rápida do balcão**](15-folha-rapida.md), para imprimir | Vendedor e caixa |
-| 16 | [MDF-e para entrega própria](16-mdfe-entrega-propria.md): romaneio, NF-e, envio, retorno e eventos fiscais | Fiscal e expedição |
+| 16 | [MDF-e para entrega própria](16-mdfe-entrega-propria.md): romaneio, NF-e, envio, DAMDFE, retorno e eventos fiscais | Fiscal e expedição |
 
 ## Ordem para colocar a loja para funcionar
 
