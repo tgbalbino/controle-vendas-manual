@@ -26,7 +26,7 @@ A tela também mostra o **custo** do produto. Cuidado ao consultar perto do clie
 
 ## Consultar saldo mensal de estoque
 
-Em **Operações > Estoque > Saldo mensal de estoque**, informe o código do produto, selecione o depósito, escolha o mês e o ano e clique em **Consultar**.
+Em **Operações > Estoque > Saldo mensal de estoque**, selecione o **Produto** pelo código, pela descrição, pela referência ou pelo botão **…**. Depois, escolha o depósito, o mês e o ano e clique em **Consultar**. A tela mostra a unidade do produto abaixo da grade. As quantidades seguem a precisão da unidade. Por exemplo, **UN** aparece sem casas decimais e **KG** aparece com três.
 
 ![Consulta de saldo mensal com produto de demonstração](img/80-saldo-mensal-estoque.png)
 
