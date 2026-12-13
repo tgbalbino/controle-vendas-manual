@@ -49,6 +49,20 @@ Na aba **Histórico de Baixas**, selecione o pagamento errado e clique em **Esto
 - Título **com pagamento**: estorne a baixa antes de excluir.
 - A exclusão pede um **motivo**. O título não é apagado: fica como **cancelado**.
 
+## Comissão de vendedor
+
+A comissão dos vendedores é calculada e gerada em **Relatórios > Comissões**, aba **Fechamentos**, no botão **Processar comissão**:
+
+1. Escolha o período, o vendedor (um, vários em **Vários...** ou todos) e o **vencimento**.
+2. Com **Gerar título** marcado, o sistema cria **um título a pagar por vendedor**, com o vendedor como credor e o documento `COM-<número do fechamento>`.
+3. Só entram vendas com mais de 5 dias de finalizadas, porque depois disso a venda não pode mais ser cancelada. As mais recentes ficam para o próximo processamento.
+
+O valor e o percentual de cada venda ficam gravados no dia do processamento; mudar o percentual do vendedor depois não altera o que já foi processado.
+
+**Pagar:** o título aparece neste Contas a Pagar como qualquer outro e é pago pela baixa normal. Quando o título é quitado, o fechamento da comissão recebe a **data do pagamento** e o **valor pago**. Valor, vendedor e documento do título de comissão não podem ser alterados aqui.
+
+**Desfazer:** em **Relatórios > Comissões > Fechamentos**, **Desfazer fechamento** cancela o título e libera as vendas para novo processamento; o histórico fica gravado. Se o título já tem pagamento, estorne primeiro a baixa (**Histórico de Baixas**). **Reprocessar** desfaz e refaz o período com os percentuais de hoje, para todos ou só para os vendedores escolhidos; quem já foi pago é pulado e listado no aviso.
+
 ## Contas que se repetem
 
 Para aluguel, internet, contador e outras contas mensais: **Financeiro > Contas Recorrentes**.

@@ -58,6 +58,8 @@ Manual para quem está começando a usar o sistema. Esta **primeira parte** cobr
 | Estornar pagamento (cancelar pagamento) | [Ver e estornar pagamentos](08-contas-a-pagar.md#ver-e-estornar-pagamentos) |
 | Excluir conta a pagar, alterar conta | [Alterar ou excluir um título](08-contas-a-pagar.md#alterar-ou-excluir-um-título) |
 | Conta recorrente (aluguel, internet, conta de todo mês) | [Contas que se repetem](08-contas-a-pagar.md#contas-que-se-repetem) |
+| Processar comissão, pagar comissão do vendedor, desfazer ou reprocessar comissão | [Comissão de vendedor](08-contas-a-pagar.md#comissão-de-vendedor) |
+| Ver comissões e pagamentos de um vendedor | [Comissões do vendedor](03-pessoas.md#comissões-do-vendedor) |
 | Entrada ou saída avulsa de dinheiro (sangria, despesa miúda) | [Lançamentos avulsos](14-fechamento-do-dia.md#entradas-e-saídas-avulsas) |
 
 ### Sistema e rotina
