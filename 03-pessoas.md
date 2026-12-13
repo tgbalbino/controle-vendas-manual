@@ -37,6 +37,8 @@ Se faltar algo, o sistema mostra a lista completa:
 
 Na pessoa que é **vendedor** (e já está gravada), a aba **Comissões** mostra, no período escolhido, cada fechamento de comissão: período, data em que foi gerado, valor das vendas e da comissão, título a pagar, vencimento, situação do título, valor pago e data do pagamento. Dê dois cliques em uma linha para ver as vendas e produtos daquele fechamento.
 
+![Aba Comissões do vendedor](img/47-pessoa-comissoes.png)
+
 Acima da grade ficam três totais: **comissão fechada no período**, **pago no período** (pela data do pagamento) e **a pagar** (saldo dos títulos abertos). No rodapé da grade ficam os totais das colunas. Fechamentos desfeitos não aparecem aqui nem entram nos totais. A aba é só de consulta; a comissão é processada em **Relatórios > Comissões**.
 
 ## Alterar, excluir, desativar

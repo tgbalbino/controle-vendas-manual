@@ -51,15 +51,33 @@ Na aba **Histórico de Baixas**, selecione o pagamento errado e clique em **Esto
 
 ## Comissão de vendedor
 
-A comissão dos vendedores é calculada e gerada em **Relatórios > Comissões**, aba **Fechamentos**, no botão **Processar comissão**:
+A comissão dos vendedores é calculada em **Relatórios > Comissões** (abas **Resumo por vendedor** e **Detalhado por produto**, depois de **Gerar**) e processada no botão **Processar comissão**:
+
+![Relatório de comissão](img/46-comissao-relatorio.png)
 
 1. Escolha o período, o vendedor (um, vários em **Vários...** ou todos) e o **vencimento**.
 2. Com **Gerar título** marcado, o sistema cria **um título a pagar por vendedor**, com o vendedor como credor e o documento `COM-<número do fechamento>`.
 3. Só entram vendas com mais de 5 dias de finalizadas, porque depois disso a venda não pode mais ser cancelada. As mais recentes ficam para o próximo processamento.
 
+O sistema pergunta antes de processar e mostra o período, o vencimento e a regra dos 5 dias:
+
+![Confirmar o processamento](img/46a-comissao-processar.png)
+
+O resultado fica na aba **Fechamentos**, com o título gerado, o vencimento e, depois da baixa, a situação do título, o valor pago e a data do pagamento (na figura, o título já está pago). Dê dois cliques em um fechamento para ver as vendas e os produtos que entraram nele:
+
+![Fechamentos de comissão](img/46b-comissao-fechamentos.png)
+
+![Itens do fechamento](img/46c-comissao-itens.png)
+
+A linha **Devolução** (valores negativos) é uma devolução de venda abatida neste fechamento, como explicado mais abaixo.
+
 O valor e o percentual de cada venda ficam gravados no dia do processamento; mudar o percentual do vendedor depois não altera o que já foi processado.
 
-**Pagar:** o título aparece neste Contas a Pagar como qualquer outro e é pago pela baixa normal. Quando o título é quitado, o fechamento da comissão recebe a **data do pagamento** e o **valor pago**. Valor, vendedor e documento do título de comissão não podem ser alterados aqui.
+**Pagar:** o título aparece neste Contas a Pagar como qualquer outro (documento `COM-<número>`, categoria **Comissões de vendedores**) e é pago pela baixa normal.
+
+![Título da comissão em Contas a Pagar](img/46d-comissao-titulo-pagar.png)
+
+Quando o título é quitado, o fechamento da comissão recebe a **data do pagamento** e o **valor pago**. Valor, vendedor e documento do título de comissão não podem ser alterados aqui.
 
 **Devolução de venda:** quando a venda já foi processada e depois há uma devolução (passado o prazo de estorno da devolução), o próximo **Processar comissão** abate a devolução como um item negativo, com o mesmo percentual que foi pago na venda; ela aparece nos itens do fechamento com o tipo **Devolução**. Se as devoluções forem maiores que as vendas do período, não se gera fechamento nem título: o abatimento fica para o próximo processamento do vendedor.
 
