@@ -117,6 +117,10 @@ Na lista de **Notas fiscais**, a coluna **Valor (R$)** e os cartões mostram o t
 
 ![Total fiscal na grade e nos cartoes de Notas fiscais](img/24e-nfe-total-fiscal.png)
 
+Para emitir NF-e por uma empresa **MEI (CRT 4)**, configure o CSOSN e o CFOP aplicáveis em **Cadastros > Impostos e regras fiscais**. Se aparecer um aviso de incompatibilidade, confira o código com a contabilidade. Corrija a regra e recalcule o rascunho da nota antes de tentar o envio novamente.
+
+![Exemplo recusado para MEI com CSOSN 103 informado](img/24f-regra-nfe-mei.png)
+
 Ao gerar a NF-e de devolução de venda, o sistema recupera os encargos cobrados da nota original autorizada e usa a proporção dos itens devolvidos. O acerto da devolução segue as regras de abatimento e crédito da operação.
 
 Para emitir uma NF-e de **devolução ao fornecedor**, informe a chave de cada compra na janela **NF-e do fornecedor**. Se o XML autorizado estiver guardado na compra, o sistema usa esse arquivo automaticamente. Se tiver o XML em outro local, cole o caminho completo do arquivo no campo opcional. Para relacionar os itens, confira no cadastro o código do produto usado pelo fornecedor e a unidade e quantidade registradas na compra. O rascunho considera a parte do frete e do seguro cobrada pelo fornecedor, proporcional à quantidade devolvida.
