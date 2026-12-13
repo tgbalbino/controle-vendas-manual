@@ -20,6 +20,7 @@ Manual para quem está começando a usar o sistema. Esta **primeira parte** cobr
 | Cadastrar produto | [Produtos](04-produtos.md#cadastrar) |
 | Alterar preço (mudar preço) | [Preços](04-produtos.md#preços) |
 | Consultar preço, consultar estoque | [Consulta](12-estoque-e-precos.md#consultar-preço-e-estoque) |
+| Consultar abertura, entradas, saídas e saldo do mês | [Saldo mensal](12-estoque-e-precos.md#consultar-saldo-mensal-de-estoque) |
 | Estoque errado, estoque inicial, acertar estoque | [Estoque inicial e acertos](12-estoque-e-precos.md#estoque-inicial-e-acertos) |
 | Saber por que o saldo de um produto está assim (administrador) | [Rastro do produto](12-estoque-e-precos.md#por-que-o-saldo-de-um-produto-está-assim-administrador) |
 | Parcelamento (condição de pagamento, prazos) | [Parcelamento](05-parcelamentos-e-outros.md#parcelamento) |

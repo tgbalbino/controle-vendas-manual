@@ -24,6 +24,25 @@ Teclas, mostradas no rodapé:
 
 A tela também mostra o **custo** do produto. Cuidado ao consultar perto do cliente.
 
+## Consultar saldo mensal de estoque
+
+Em **Operações > Estoque > Saldo mensal de estoque**, informe o código do produto, selecione o depósito, escolha o mês e o ano e clique em **Consultar**.
+
+![Consulta de saldo mensal com produto de demonstração](img/80-saldo-mensal-estoque.png)
+
+| Coluna | O que mostra |
+| --- | --- |
+| Saldo inicial | Quantidade que veio do mês anterior. No primeiro mês parcial, é a quantidade registrada quando o histórico começou. |
+| Entradas | Tudo que aumentou o estoque no período, inclusive devoluções e correções que aumentaram a quantidade. |
+| Saídas | Tudo que reduziu o estoque no período, inclusive estornos de compras e correções que reduziram a quantidade. |
+| Saldo final | Quantidade ao fim do mês. No mês atual, vale até o momento da consulta. |
+
+O sistema preenche essas quantidades automaticamente. Em mês sem alterações, saldo inicial e saldo final são iguais, com entradas e saídas em zero. Se uma venda de novembro for cancelada em dezembro, a quantidade volta ao estoque em dezembro. Para clientes que já usavam o ERP, os meses que puderam ser recuperados aparecem com o aviso **Histórico reconstruído e conciliado na migração**. A tela exibe **Sem histórico mensal** quando os registros disponíveis são insuficientes. O mês da migração aparece como **parcial** quando a coleta começa no meio dele.
+
+O servidor confere automaticamente os meses encerrados. Quando a auditoria termina, a consulta informa se o saldo daquele produto e depósito foi conferido ou se encontrou divergência. Administradores com alerta de estoque habilitado no Telegram recebem os avisos da competência.
+
+![Exemplo de mês reconstruído com a auditoria conferida](img/81-saldo-mensal-reconstruido.png)
+
 ## O que muda o estoque
 
 | Ação | Estoque |
