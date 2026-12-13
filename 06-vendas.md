@@ -1,4 +1,4 @@
-﻿# 6. Vendas (sem nota fiscal)
+# 6. Vendas (sem nota fiscal)
 
 [Voltar ao índice](README.md)
 
@@ -123,7 +123,7 @@ Para emitir NF-e por uma empresa **MEI (CRT 4)**, configure o CSOSN e o CFOP apl
 
 Ao gerar a NF-e de devolução de venda, o sistema recupera os encargos cobrados da nota original autorizada e usa a proporção dos itens devolvidos. O acerto da devolução segue as regras de abatimento e crédito da operação.
 
-Para emitir uma NF-e de **devolução ao fornecedor**, informe a chave de cada compra na janela **NF-e do fornecedor**. Se o XML autorizado estiver guardado na compra, o sistema usa esse arquivo automaticamente. Se tiver o XML em outro local, cole o caminho completo do arquivo no campo opcional. Para relacionar os itens, confira no cadastro o código do produto usado pelo fornecedor e a unidade e quantidade registradas na compra. O rascunho considera a parte do frete e do seguro cobrada pelo fornecedor, proporcional à quantidade devolvida.
+Para emitir uma NF-e de **devolução ao fornecedor**, informe a chave de cada compra na janela **NF-e do fornecedor**. Se o XML autorizado estiver guardado na compra ou vinculado a ela em Notas recebidas no ambiente de homologação, o sistema usa esse arquivo automaticamente. Se tiver o XML em outro local, cole o caminho completo do arquivo no campo opcional. Para relacionar os itens, confira no cadastro o código do produto usado pelo fornecedor e a unidade e quantidade registradas na compra. O rascunho considera a parte do frete e do seguro cobrada pelo fornecedor, proporcional à quantidade devolvida.
 
 ![Chave e XML da compra de origem](img/24d-devolucao-compra-xml.png)
 

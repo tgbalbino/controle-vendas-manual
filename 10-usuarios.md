@@ -32,7 +32,7 @@ Em **Administração > Grupos de Usuário**, clique em **Novo** (+), escreva a d
 | Acesso ao Dashboard de Faturamento/Estoque | Indicadores de vendas e estoque na tela inicial |
 | Consultar liberações de cliente bloqueado | Consulta de quem liberou cliente bloqueado |
 
-As opções de nota fiscal não são usadas nesta primeira fase.
+As opções fiscais são independentes: consultar e imprimir não autoriza emitir ou manifestar. **Manifestar NF-e recebida** permite registrar solicitações de manifestação, e **Retificar manifestação de NF-e** permite retificar uma conclusão dentro das condições admitidas. Veja [notas recebidas e manifestação](17-notas-recebidas-e-manifestacao.md). Administrador mantém acesso completo.
 
 Os quadradinhos **Grupo Ativo** e **Administrador** podem aparecer com um traço (–) ao alterar. Confira o valor real nas colunas **Ativa** e **Administrador** da lista.
 

@@ -42,6 +42,7 @@ Manual para quem está começando a usar o sistema. Esta **primeira parte** cobr
 | Consultar venda (localizar venda, copiar venda) | [Consultar vendas](06-vendas.md#consultar-vendas) |
 | Venda para cliente bloqueado | [Cliente bloqueado](06-vendas.md#cliente-bloqueado) |
 | Mensagem de erro na venda | [Mensagens comuns](06-vendas.md#mensagens-comuns) |
+| Consultar NF-e de fornecedor e manifestar uma operação | [Notas recebidas e manifestação](17-notas-recebidas-e-manifestacao.md) |
 | MDF-e para entrega própria (manifesto da carga) | [MDF-e](16-mdfe-entrega-propria.md) |
 
 ### Receber e pagar
@@ -98,6 +99,7 @@ Manual para quem está começando a usar o sistema. Esta **primeira parte** cobr
 | 14 | [Fechamento do dia](14-fechamento-do-dia.md): relatórios e lançamentos avulsos | Caixa e gerente |
 | 15 | [**Folha rápida do balcão**](15-folha-rapida.md), para imprimir | Vendedor e caixa |
 | 16 | [MDF-e para entrega própria](16-mdfe-entrega-propria.md): romaneio, NF-e, envio, DAMDFE, retorno e eventos fiscais | Fiscal e expedição |
+| 17 | [Notas recebidas e manifestação](17-notas-recebidas-e-manifestacao.md): consulta, pendências e decisões do destinatário | Fiscal |
 
 ## Ordem para colocar a loja para funcionar
 
@@ -111,4 +113,4 @@ Manual para quem está começando a usar o sistema. Esta **primeira parte** cobr
 
 ## Fora desta primeira parte
 
-Nota fiscal (NF-e/NFC-e), compras e entrada de mercadoria, orçamento, pedidos, devolução, cheques, cartões, boletos, cashback, ordem de serviço, romaneio e os demais relatórios serão tratados nas próximas partes, conforme a loja passar a usar.
+Emissão de NF-e/NFC-e, compras e entrada de mercadoria, orçamento, pedidos, devolução, cheques, cartões, boletos, cashback, ordem de serviço, romaneio e os demais relatórios serão tratados nas próximas partes, conforme a loja passar a usar.
