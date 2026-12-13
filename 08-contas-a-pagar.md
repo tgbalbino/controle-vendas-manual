@@ -61,6 +61,8 @@ O valor e o percentual de cada venda ficam gravados no dia do processamento; mud
 
 **Pagar:** o título aparece neste Contas a Pagar como qualquer outro e é pago pela baixa normal. Quando o título é quitado, o fechamento da comissão recebe a **data do pagamento** e o **valor pago**. Valor, vendedor e documento do título de comissão não podem ser alterados aqui.
 
+**Devolução de venda:** quando a venda já foi processada e depois há uma devolução (passado o prazo de estorno da devolução), o próximo **Processar comissão** abate a devolução como um item negativo, com o mesmo percentual que foi pago na venda; ela aparece nos itens do fechamento com o tipo **Devolução**. Se as devoluções forem maiores que as vendas do período, não se gera fechamento nem título: o abatimento fica para o próximo processamento do vendedor.
+
 **Desfazer:** em **Relatórios > Comissões > Fechamentos**, **Desfazer fechamento** cancela o título e libera as vendas para novo processamento; o histórico fica gravado. Se o título já tem pagamento, estorne primeiro a baixa (**Histórico de Baixas**). **Reprocessar** desfaz e refaz o período com os percentuais de hoje, para todos ou só para os vendedores escolhidos; quem já foi pago é pulado e listado no aviso.
 
 ## Contas que se repetem
