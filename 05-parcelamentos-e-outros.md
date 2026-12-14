@@ -22,7 +22,7 @@ Precisa de outra condição? **Crie outra.** Não mude os prazos de uma que já 
 |---|---|---|
 | Categoria de pessoa | Cadastros > Pessoa > Categoria | Agrupa clientes (varejo, atacado...) |
 | Região e Rota | Cadastros | Para quem entrega ou visita por área |
-| Tabela de preço | Cadastros > Produto > Tabela de Preço | Preços diferentes por tipo de cliente |
+| Tabela de preço | Cadastros > Preços > Tabelas de preço | Preços diferentes por tipo de cliente. Na mesma pasta: [preço por cidade](12-estoque-e-precos.md#preço-por-cidade-e-desconto-máximo), preço promocional e ajuste em lote |
 | Motivos de estorno e liberação | Cadastros | Motivos pedidos ao cancelar ou liberar (administrador) |
 | Cadastros financeiros | Financeiro > Cadastros financeiros | [Categorias de receita e despesa, centros de custo e contas](11-cadastros-financeiros.md) |
 
