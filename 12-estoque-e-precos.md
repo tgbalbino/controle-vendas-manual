@@ -43,6 +43,19 @@ O servidor confere automaticamente os meses encerrados. Quando a auditoria termi
 
 ![Exemplo de mês reconstruído com a auditoria conferida](img/81-saldo-mensal-reconstruido.png)
 
+## Preço por cidade e desconto máximo
+
+Em **Administração > Configuração**, aba **Pedido / Venda Mobile**:
+
+- **Preço por cidade do cliente:** o preço passa a vir da tabela da cidade do cliente. Sem tabela para a cidade, vale a do vendedor e depois a tabela padrão.
+- **Tabela de preço por cidade...:** escolha a tabela de cada cidade. Cidades próximas com o mesmo preço podem entrar em uma **região**, e a tabela é escolhida uma vez para a região. A tabela própria da cidade vale mais que a da região.
+- **Desconto máximo padrão (%):** maior desconto por item. Vazio significa sem limite. No cadastro do produto, **Desc. máx. (%)** vale no lugar do padrão; `0` não aceita desconto.
+- **Servidor recusa acima do máximo:** o pedido do aplicativo com item acima do limite não é aceito e continua pendente no celular até o preço ser corrigido. Marque somente quando todos os vendedores estiverem com o aplicativo atualizado. Desmarcado, o pedido entra e a importação avisa.
+
+Depois de mudar essas opções, envie os dados para o aplicativo e peça para os vendedores sincronizarem.
+
+Na venda e no orçamento, o sistema sugere o preço da tabela da cidade do cliente ao escolher o produto. A promoção vigente continua valendo. A liberação de um desconto acima do máximo está em [Vendas](06-vendas.md#desconto-acima-do-máximo).
+
 ## O que muda o estoque
 
 | Ação | Estoque |

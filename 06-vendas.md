@@ -159,6 +159,14 @@ A venda passa a **Faturada**: baixa o estoque, registra o que foi pago na hora e
 
 Conforme a configuração da loja, produto sem saldo suficiente pode bloquear a venda ou pedir confirmação. A mensagem mostra o produto, o saldo e a quantidade. Quando a loja não permite estoque negativo, a mesma regra vale para as outras saídas (como transferência e devolução de compra) e para o faturamento de pedidos: o pedido não é faturado e a mensagem diz quais produtos faltam.
 
+#### Desconto acima do máximo
+
+Quando a loja define um **desconto máximo**, a venda com algum item acima dele só finaliza com liberação. A janela mostra o produto, o desconto dado e o máximo permitido. Preço digitado abaixo do preço do produto (ou da tabela da cidade do cliente) também conta como desconto.
+
+Escolha o **motivo**, escreva a observação se pedida e use `F1` para informar a senha de liberação. `Esc` cancela: a venda não é finalizada. Para corrigir o preço, clique em **Salvar** (`F7`), altere o item e finalize de novo.
+
+A liberação fica registrada em **Relatórios e análises > Cliente > Liberações de cliente**.
+
 ## Impressão
 
 ### Ao finalizar

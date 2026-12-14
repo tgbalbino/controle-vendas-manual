@@ -36,6 +36,8 @@ Manual para quem está começando a usar o sistema. Esta **primeira parte** cobr
 | Alterar venda (corrigir venda, venda errada) | [Alterar ou corrigir](06-vendas.md#alterar-ou-corrigir-uma-venda) |
 | Devolução de venda, devolver ou trocar mercadoria | [Venda finalizada há mais de 5 dias](06-vendas.md#quando-o-sistema-não-deixa-cancelar) (fale com o suporte) |
 | Dar desconto | [Produtos e descontos](06-vendas.md#passo-2-produtos-e-descontos) |
+| Desconto acima do máximo (liberar desconto, limite de desconto) | [Desconto acima do máximo](06-vendas.md#desconto-acima-do-máximo) |
+| Preço diferente por cidade ou região (tabela por cidade) | [Preço por cidade](12-estoque-e-precos.md#preço-por-cidade-e-desconto-máximo) |
 | Forma de pagamento: dinheiro, cartão, Pix, cheque, troco | [Acertos](06-vendas.md#passo-4-acertos-pagamento) |
 | Venda a prazo (fiado, parcelar, duplicata) | [Venda a prazo](06-vendas.md#venda-a-prazo-duplicata) |
 | Imprimir venda, reimprimir venda, promissória | [Impressão](06-vendas.md#impressão) |
