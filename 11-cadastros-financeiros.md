@@ -45,7 +45,7 @@ Lançamentos feitos antes de a loja configurar os padrões podem estar sem **pla
 2. Clique em **Preencher lançamentos antigos**.
 3. Leia o resumo, que mostra quantos registros serão alterados, e confirme. Se responder **Não**, nada muda.
 
-- Só os campos **vazios** são preenchidos. O que já estava informado não muda.
+- Só os campos **vazios** são preenchidos. O que já estava informado não muda. Lançamento sem histórico recebe o texto **Registro antigo**.
 - O **saldo das contas financeiras** passa a incluir os lançamentos que receberem a conta. Faça com o dono ou o gerente.
 - Alguns registros podem ficar como estão, por não haver padrão configurado ou por estarem incompletos. O resumo informa quantos.
 
