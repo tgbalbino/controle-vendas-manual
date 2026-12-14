@@ -39,7 +39,11 @@ Em **Cadastros > Preços > Tabelas de preço**, clique em **Novo** (`+`), dê um
 
 ![Lista de tabelas de preço](img/91-tabela-preco-lista.png)
 
-A tabela nova nasce **vazia**: os produtos entram nela um a um, pelo cadastro de cada produto. ### Mudar preços na própria tabela
+A coluna **Usada em** mostra onde cada tabela vale: se é a padrão, quais regiões e cidades a usam e quantos vendedores.
+
+A tabela nova nasce **vazia**: os produtos entram nela um a um, pelo cadastro de cada produto.
+
+### Mudar preços na própria tabela
 
 1. Na lista de tabelas, marque a tabela e clique em **Editar** (lápis).
 2. Clique no preço (**Pr. a Vista** ou **Pr. a Prazo**) e digite o novo valor. Pode mudar vários.
@@ -48,6 +52,20 @@ A tabela nova nasce **vazia**: os produtos entram nela um a um, pelo cadastro de
 ![Preços da tabela](img/101-tabela-preco-grade.png)
 
 O administrador vê também o **Custo** (preço de compra) e a **Margem %** sobre o preço à vista, com o preço abaixo do custo em vermelho. Preço negativo não é aceito. Esta tela não inclui produto na tabela: isso é feito no cadastro do produto. Para reajustar muitos preços por percentual, use o [ajuste em lote](#ajuste-de-preço-em-lote).
+
+### Ver e mudar onde a tabela é usada
+
+1. Na lista de tabelas, marque a tabela e clique em **Editar** (lápis).
+2. Abra a aba **Onde é usada**. Ela lista as regiões e cidades ligadas à tabela e quantos clientes ativos há em cada uma.
+3. Use os botões:
+   - **Adicionar região** ou **Adicionar cidade**: escolha na lista (`Ctrl` ou `Shift` marcam várias). A lista de cidades mostra as que têm clientes; digite o começo do nome para achar outra. Se a escolhida já usa outra tabela, o sistema pergunta antes de passar para esta.
+   - **Trocar de tabela**: passa a linha marcada para outra tabela.
+   - **Remover**: a região ou cidade deixa de ter tabela.
+4. Clique em **Salvar** (`✓`). Até lá nada é gravado, e **Cancelar** (`X`) desiste.
+
+![Aba Onde é usada](img/102-tabela-preco-onde-usada.png)
+
+Uma tabela nova precisa ser salva antes de receber regiões e cidades. Elas só valem com o [preço por cidade](#preço-por-cidade-e-região) ligado; a tela avisa quando está desligado. Para colocar cidades dentro de uma região, continue usando a janela [Preço por cidade e região](#preço-por-cidade-e-região).
 
 ### Colocar um produto na tabela
 
@@ -77,7 +95,7 @@ No cadastro da pessoa, aba **Vendedor**, o campo **Tabela de preço** define a t
 
 Com o **preço por cidade** ligado nas [configurações](#configurações-de-preço), o preço passa a depender da cidade do cadastro do cliente. Sem tabela para a cidade, vale a regra de [qual preço vale](#qual-preço-vale).
 
-Antes de começar, crie as tabelas, coloque os produtos nelas e confira a cidade dos clientes. Abra **Cadastros > Preços > Preço por cidade e região**.
+Antes de começar, crie as tabelas, coloque os produtos nelas e confira a cidade dos clientes. Abra **Cadastros > Preços > Preço por cidade e região**. Para mexer nas cidades e regiões de **uma** tabela só, também dá pela aba [Onde é usada](#ver-e-mudar-onde-a-tabela-é-usada).
 
 ### Tabela própria de uma cidade
 
