@@ -57,6 +57,8 @@ Tabelas de preço, promoção, preço por cidade e desconto máximo estão em [P
 
 ## Peças da ordem de serviço
 
+A OS pode ser concluída só com peças, sem serviço.
+
 Por padrão, a peça lançada na ordem de serviço (OS) só sai do estoque quando a OS é concluída. A loja pode pedir para a peça sair **no momento em que é lançada**: **Administração > Configuração**, aba **Outras**, opção **Baixar estoque ao aplicar a peça na OS**.
 
 Antes de ligar, faça um inventário e conclua ou cancele as OS abertas que têm peças. O sistema não deixa ligar enquanto houver alguma.
