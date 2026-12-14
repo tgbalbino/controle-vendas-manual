@@ -53,6 +53,23 @@ Tabelas de preço, promoção, preço por cidade e desconto máximo estão em [P
 | Venda **cancelada** | Volta |
 | Venda apenas **aberta** | Não muda |
 | Lançamento financeiro avulso | Não muda |
+| Peça lançada em ordem de serviço | Não muda até a OS ser concluída. Com a [baixa pela OS](#peças-da-ordem-de-serviço) ligada, baixa na hora |
+
+## Peças da ordem de serviço
+
+Por padrão, a peça lançada na ordem de serviço (OS) só sai do estoque quando a OS é concluída. A loja pode pedir para a peça sair **no momento em que é lançada**: **Administração > Configuração**, aba **Outras**, opção **Baixar estoque ao aplicar a peça na OS**.
+
+Antes de ligar, faça um inventário e conclua ou cancele as OS abertas que têm peças. O sistema não deixa ligar enquanto houver alguma.
+
+Com a opção ligada:
+
+- Ao incluir a peça, deixe marcado **Peça aplicada (sai do estoque)** quando ela já foi usada. Desmarque quando ela ainda vai ser usada ou está aguardando: a peça fica **reservada** e o saldo não muda. A grade de peças mostra a situação na coluna **Estoque**.
+- Alterar a quantidade ou excluir a peça acerta o estoque.
+- A OS não é concluída com peça reservada: marque como aplicada ou exclua.
+- O botão **Cancelar OS** mostra as peças que já saíram. Deixe marcadas as que voltaram para a prateleira; as desmarcadas ficam como perda.
+- Cancelar a venda gerada por uma OS **reabre a OS**: as peças continuam fora do estoque e a OS pode ser corrigida e concluída de novo, ou cancelada.
+
+O histórico do produto (`F1` na consulta) e o **Rastro do produto** mostram as peças que saíram por OS.
 
 ## Estoque inicial e acertos
 

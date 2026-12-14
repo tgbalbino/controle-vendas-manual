@@ -27,6 +27,7 @@ Manual para quem está começando a usar o sistema. Esta **primeira parte** cobr
 | Consultar preço, consultar estoque | [Consulta](12-estoque-e-precos.md#consultar-preço-e-estoque) |
 | Consultar abertura, entradas, saídas e saldo do mês | [Saldo mensal](12-estoque-e-precos.md#consultar-saldo-mensal-de-estoque) |
 | Estoque errado, estoque inicial, acertar estoque | [Estoque inicial e acertos](12-estoque-e-precos.md#estoque-inicial-e-acertos) |
+| Peça usada em ordem de serviço, peça reservada, cancelar OS | [Peças da OS](12-estoque-e-precos.md#peças-da-ordem-de-serviço) |
 | Saber por que o saldo de um produto está assim (administrador) | [Rastro do produto](12-estoque-e-precos.md#por-que-o-saldo-de-um-produto-está-assim-administrador) |
 | Parcelamento (condição de pagamento, prazos) | [Parcelamento](05-parcelamentos-e-outros.md#parcelamento) |
 | Categoria de despesa ou receita (plano de contas) | [Cadastros financeiros](11-cadastros-financeiros.md#criar-uma-categoria) |
