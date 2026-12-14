@@ -65,7 +65,9 @@ Para mudar o preço, digite o novo valor na linha e salve. A lixeira tira o prod
 
 A **tabela padrão** é escolhida nas [configurações](#configurações-de-preço). Um produto **novo** entra nela sozinho, com os preços do cadastro.
 
-> **Atenção:** depois disso, mudar o preço no cadastro do produto **não muda** o preço dele na tabela padrão nem em outra tabela. Ao reajustar um produto, abra também a aba **Tabela de Preços** e acerte os valores. Isso vale principalmente para quem usa o aplicativo.
+Quando você muda o preço no cadastro do produto ou pelo [ajuste em lote](#ajuste-de-preço-em-lote) (aba **Preço Padrão**), a tabela padrão **muda junto** se o preço dela era igual ao preço anterior do produto. O à vista e o a prazo são conferidos separadamente.
+
+> **Atenção:** se o preço na tabela padrão for diferente do preço do produto, ele é mantido: acerte na aba **Tabela de Preços**. As outras tabelas não mudam sozinhas.
 
 ### Tabela do vendedor
 
@@ -151,7 +153,7 @@ Muda o preço de vários produtos de uma vez, por percentual. Abra **Cadastros >
 
 > Depois de confirmado, o ajuste **não pode ser desfeito**. A seta ao lado do raio só volta aos filtros **antes** de confirmar.
 
-O ajuste na aba **Preço Padrão** não muda as tabelas, nem a tabela padrão. Para reajustar uma tabela, repita na segunda aba.
+O ajuste na aba **Preço Padrão** leva o novo preço também à [tabela padrão](#a-tabela-padrão), quando ela estava igual ao produto. Para reajustar as outras tabelas, repita na segunda aba.
 
 ## Histórico de preço
 
