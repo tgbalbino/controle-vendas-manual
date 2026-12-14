@@ -19,6 +19,11 @@ Manual para quem está começando a usar o sistema. Esta **primeira parte** cobr
 | Excluir cadastro, desativar cadastro, excluir cliente, excluir produto | [Excluir](02-regras-dos-cadastros.md#regra-3-excluir-só-o-que-nunca-foi-usado) ou [desativar](02-regras-dos-cadastros.md#regra-4-deixou-de-usar-desative) |
 | Cadastrar produto | [Produtos](04-produtos.md#cadastrar) |
 | Alterar preço (mudar preço) | [Preços](04-produtos.md#preços) |
+| Tabela de preço (preço de atacado, outra lista de preços) | [Tabelas de preço](19-tabelas-de-preco.md#tabelas-de-preço) |
+| Promoção (preço promocional, oferta) | [Preço promocional](19-tabelas-de-preco.md#preço-promocional) |
+| Aumentar o preço de vários produtos (reajuste) | [Ajuste em lote](19-tabelas-de-preco.md#ajuste-de-preço-em-lote) |
+| Ver quando o preço mudou | [Histórico de preço](19-tabelas-de-preco.md#histórico-de-preço) |
+| Qual preço a venda usa | [Qual preço vale](19-tabelas-de-preco.md#qual-preço-vale) |
 | Consultar preço, consultar estoque | [Consulta](12-estoque-e-precos.md#consultar-preço-e-estoque) |
 | Consultar abertura, entradas, saídas e saldo do mês | [Saldo mensal](12-estoque-e-precos.md#consultar-saldo-mensal-de-estoque) |
 | Estoque errado, estoque inicial, acertar estoque | [Estoque inicial e acertos](12-estoque-e-precos.md#estoque-inicial-e-acertos) |
@@ -38,7 +43,7 @@ Manual para quem está começando a usar o sistema. Esta **primeira parte** cobr
 | Devolução de venda, devolver ou trocar mercadoria | [Venda finalizada há mais de 5 dias](06-vendas.md#quando-o-sistema-não-deixa-cancelar) (fale com o suporte) |
 | Dar desconto | [Produtos e descontos](06-vendas.md#passo-2-produtos-e-descontos) |
 | Desconto acima do máximo (liberar desconto, limite de desconto) | [Desconto acima do máximo](06-vendas.md#desconto-acima-do-máximo) |
-| Preço diferente por cidade ou região (tabela por cidade) | [Preço por cidade](12-estoque-e-precos.md#preço-por-cidade-e-desconto-máximo) |
+| Preço diferente por cidade ou região (tabela por cidade) | [Preço por cidade](19-tabelas-de-preco.md#preço-por-cidade-e-região) |
 | Forma de pagamento: dinheiro, cartão, Pix, cheque, troco | [Acertos](06-vendas.md#passo-4-acertos-pagamento) |
 | Venda a prazo (fiado, parcelar, duplicata) | [Venda a prazo](06-vendas.md#venda-a-prazo-duplicata) |
 | Imprimir venda, reimprimir venda, promissória | [Impressão](06-vendas.md#impressão) |
@@ -107,6 +112,7 @@ Manual para quem está começando a usar o sistema. Esta **primeira parte** cobr
 | 16 | [MDF-e para entrega própria](16-mdfe-entrega-propria.md): romaneio, NF-e, envio, DAMDFE, retorno e eventos fiscais | Fiscal e expedição |
 | 17 | [Notas recebidas e manifestação](17-notas-recebidas-e-manifestacao.md): consulta, pendências e decisões do destinatário | Fiscal |
 | 18 | [Orçamentos](18-orcamentos.md): proposta de preço, pagamento combinado e geração da venda | Vendedor e caixa |
+| 19 | [Preços](19-tabelas-de-preco.md): tabelas, promoção, preço por cidade e desconto máximo | Gerente |
 
 ## Ordem para colocar a loja para funcionar
 

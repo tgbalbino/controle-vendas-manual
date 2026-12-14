@@ -41,24 +41,9 @@ A grade mostra a unidade de cada produto. As quantidades seguem a precisão da u
 
 Em mês sem alterações, saldo inicial e saldo final são iguais. Uma venda cancelada em outro mês retorna ao estoque na data do cancelamento. A coluna **Cobertura** informa se o mês é parcial, reconstruído, coberto ou sem histórico. Quando a auditoria do servidor foi executada, a coluna **Auditoria** informa se houve divergência. Administradores com alerta de estoque habilitado no Telegram recebem os avisos da competência.
 
-## Preço por cidade e desconto máximo
+## Preços
 
-Em **Administração > Configuração**, aba **Pedido / Venda Mobile**:
-
-- **Preço por cidade do cliente:** o preço passa a vir da tabela da cidade do cliente. Sem tabela para a cidade, vale a do vendedor e depois a tabela padrão.
-- **Desconto máximo padrão (%):** maior desconto por item. Vazio significa sem limite. No cadastro do produto, **Desc. máx. (%)** vale no lugar do padrão; `0` não aceita desconto.
-- **Servidor recusa acima do máximo:** o pedido do aplicativo com item acima do limite não é aceito e continua pendente no celular até o preço ser corrigido. Marque somente quando todos os vendedores estiverem com o aplicativo atualizado. Desmarcado, o pedido entra e a importação avisa.
-
-A tabela de cada cidade é escolhida em **Cadastros > Preços > Preço por cidade e região**. Cidades próximas com o mesmo preço podem entrar em uma **região** (cadastrada em **Cadastros > Região**), e a tabela é escolhida uma vez para a região:
-
-1. Com **Por cidade** marcado, escolha a **Região**, marque as cidades na lista (Ctrl ou Shift para várias) e clique em **Vincular à região**.
-2. Marque **Por região (grupo de cidades)**, marque a região, escolha a **Tabela de preço** e clique em **Aplicar às marcadas**.
-
-Para uma cidade com preço próprio, deixe **Por cidade** marcado, marque a cidade, escolha a tabela e aplique. A tabela própria da cidade vale mais que a da região.
-
-Depois de mudar essas opções, envie os dados para o aplicativo e peça para os vendedores sincronizarem.
-
-Na venda e no orçamento, o sistema sugere o preço da tabela da cidade do cliente ao escolher o produto. A promoção vigente continua valendo. A liberação de um desconto acima do máximo está em [Vendas](06-vendas.md#desconto-acima-do-máximo).
+Tabelas de preço, promoção, preço por cidade e desconto máximo estão em [Preços](19-tabelas-de-preco.md).
 
 ## O que muda o estoque
 

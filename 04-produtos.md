@@ -42,6 +42,8 @@ Há um botão de **copiar** na tela de produtos, útil para cadastrar uma varia�
 
 Mudar o preço é normal: altere no próprio produto. As vendas já feitas **continuam com o preço antigo**, e a aba **Histórico de Preço** mostra as mudanças.
 
+Mudar o preço no produto **não muda** o preço dele nas tabelas de preço. Veja [Preços](19-tabelas-de-preco.md#a-tabela-padrão).
+
 ### Estoque
 
 Cada venda finalizada **baixa o estoque**. Como a entrada de mercadoria não faz parte desta primeira etapa, combine com o suporte como será feito o estoque inicial. Veja [Estoque e consulta de preço](12-estoque-e-precos.md).
