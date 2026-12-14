@@ -26,22 +26,20 @@ A tela também mostra o **custo** do produto. Cuidado ao consultar perto do clie
 
 ## Consultar saldo mensal de estoque
 
-Em **Operações > Estoque > Saldo mensal de estoque**, selecione o **Produto** pelo código, pela descrição, pela referência ou pelo botão **…**. Depois, escolha o depósito, o mês e o ano e clique em **Consultar**. A tela mostra a unidade do produto abaixo da grade. As quantidades seguem a precisão da unidade. Por exemplo, **UN** aparece sem casas decimais e **KG** aparece com três.
+Em **Operações > Estoque > Saldo mensal de estoque**, escolha o depósito e o intervalo de meses. Para restringir a consulta, selecione um produto, uma categoria ou digite parte do nome. Clique em **Consultar** e expanda um produto para ver os meses.
 
-![Consulta de saldo mensal com produto de demonstração](img/80-saldo-mensal-estoque.png)
+![Consulta de dois produtos com meses expandidos](img/80-saldo-mensal-estoque.png)
+
+A grade mostra a unidade de cada produto. As quantidades seguem a precisão da unidade, por exemplo **UN** sem casas decimais e **KG** com três.
 
 | Coluna | O que mostra |
 | --- | --- |
 | Saldo inicial | Quantidade que veio do mês anterior. No primeiro mês parcial, é a quantidade registrada quando o histórico começou. |
-| Entradas | Tudo que aumentou o estoque no período, inclusive devoluções e correções que aumentaram a quantidade. |
-| Saídas | Tudo que reduziu o estoque no período, inclusive estornos de compras e correções que reduziram a quantidade. |
-| Saldo final | Quantidade ao fim do mês. No mês atual, vale até o momento da consulta. |
+| Entradas | Tudo que aumentou o estoque no período, inclusive devoluções e correções. |
+| Saídas | Tudo que reduziu o estoque no período, inclusive estornos de compras e correções. |
+| Saldo final | Quantidade ao fim do mês. No mês atual, vale até a consulta. |
 
-O sistema preenche essas quantidades automaticamente. Em mês sem alterações, saldo inicial e saldo final são iguais, com entradas e saídas em zero. Se uma venda de novembro for cancelada em dezembro, a quantidade volta ao estoque em dezembro. Para clientes que já usavam o ERP, os meses que puderam ser recuperados aparecem com o aviso **Histórico reconstruído e conciliado na migração**. A tela exibe **Sem histórico mensal** quando os registros disponíveis são insuficientes. O mês da migração aparece como **parcial** quando a coleta começa no meio dele.
-
-O servidor confere automaticamente os meses encerrados. Quando a auditoria termina, a consulta informa se o saldo daquele produto e depósito foi conferido ou se encontrou divergência. Administradores com alerta de estoque habilitado no Telegram recebem os avisos da competência.
-
-![Exemplo de mês reconstruído com a auditoria conferida](img/81-saldo-mensal-reconstruido.png)
+Em mês sem alterações, saldo inicial e saldo final são iguais. Uma venda cancelada em outro mês retorna ao estoque na data do cancelamento. A coluna **Cobertura** informa se o mês é parcial, reconstruído, coberto ou sem histórico. Quando a auditoria do servidor foi executada, a coluna **Auditoria** informa se houve divergência. Administradores com alerta de estoque habilitado no Telegram recebem os avisos da competência.
 
 ## Preço por cidade e desconto máximo
 
