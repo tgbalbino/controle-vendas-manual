@@ -41,7 +41,7 @@ Em **Cadastros > Preços > Tabelas de preço**, clique em **Novo** (`+`), dê um
 
 A coluna **Usada em** mostra onde cada tabela vale: se é a padrão, quais regiões e cidades a usam e quantos vendedores.
 
-A tabela nova nasce **vazia**: os produtos entram nela um a um, pelo cadastro de cada produto.
+A tabela nova nasce **vazia**. Para colocar produtos nela, veja [Incluir e tirar produtos](#incluir-e-tirar-produtos).
 
 ### Mudar preços na própria tabela
 
@@ -51,7 +51,40 @@ A tabela nova nasce **vazia**: os produtos entram nela um a um, pelo cadastro de
 
 ![Preços da tabela](img/101-tabela-preco-grade.png)
 
-O administrador vê também o **Custo** (preço de compra) e a **Margem %** sobre o preço à vista, com o preço abaixo do custo em vermelho. Preço negativo não é aceito. Esta tela não inclui produto na tabela: isso é feito no cadastro do produto. Para reajustar muitos preços por percentual, use o [ajuste em lote](#ajuste-de-preço-em-lote).
+O administrador vê também o **Custo** (preço de compra) e a **Margem %** sobre o preço à vista, com o preço abaixo do custo em vermelho. Preço negativo não é aceito.
+
+Para achar um produto, digite parte do nome ou da referência em **Nome ou referência**, ou escolha a **categoria**.
+
+### Mudar vários preços de uma vez
+
+1. Na aba **Produtos**, se quiser mexer só em alguns, use a busca e a categoria, ou marque as linhas (`Ctrl` + clique, ou `Shift` + setas).
+2. Clique em **Alterar preços...**.
+3. Escolha:
+   - **Aplicar em:** todos os mostrados ou só os marcados.
+   - **Preço a mudar:** à vista, a prazo ou os dois.
+   - **Calcular a partir de:** o preço atual da tabela, o preço do cadastro do produto ou o custo (só o administrador).
+   - **Percentual (%):** `10` aumenta 10%; `-5` baixa 5%. Calculando pelo custo, é a margem sobre o custo.
+   - **Arredondamento:** ao centavo, para cima de 0,05 / 0,10 / 0,50 / 1,00, ou terminando em ,90 ou ,99.
+   - **A prazo = novo à vista mais (%):** calcula o preço a prazo a partir do novo preço à vista.
+4. Confira a lista, que mostra o preço de antes e o novo, e clique em **Aplicar**.
+5. Os preços vão para a grade. Clique em **Salvar** (`✓`) para gravar, ou em **Cancelar** (`X`) para desistir.
+
+![Janela Alterar preços](img/103-tabela-preco-alterar-precos.png)
+
+Produto sem custo (ou sem preço) no que foi escolhido em **Calcular a partir de** fica como está; a janela avisa quantos são.
+
+### Incluir e tirar produtos
+
+Na aba **Produtos**:
+
+- **Adicionar produto...**: escolha um ou vários (`Ctrl` ou `Shift`); entram com o preço do cadastro.
+- **Adicionar todos**: entram todos os produtos ativos que ainda não estão na tabela, com o preço do cadastro.
+- **Copiar de tabela...**: entram os produtos de outra tabela, com os preços dela. Os que já estavam não mudam. É o jeito de criar uma tabela parecida com outra: crie, salve, abra, copie e reajuste.
+- **Remover**: tira da tabela o produto da linha atual, ou os marcados.
+
+Nada é gravado antes do **Salvar** (`✓`). Uma tabela nova precisa ser salva antes de receber produtos.
+
+> **Atenção:** remover um produto da tabela **não** apaga o preço que o aplicativo dos vendedores já recebeu. Se esse preço não pode mais ser usado, altere o valor em vez de remover.
 
 ### Ver e mudar onde a tabela é usada
 
@@ -67,7 +100,7 @@ O administrador vê também o **Custo** (preço de compra) e a **Margem %** sobr
 
 Uma tabela nova precisa ser salva antes de receber regiões e cidades. Elas só valem com o [preço por cidade](#preço-por-cidade-e-região) ligado; a tela avisa quando está desligado. Para colocar cidades dentro de uma região, continue usando a janela [Preço por cidade e região](#preço-por-cidade-e-região).
 
-### Colocar um produto na tabela
+### Colocar um produto em tabelas pelo cadastro
 
 1. Abra o produto em **Cadastros > Produto** e clique na aba **Tabela de Preços**.
 2. Clique em `+`.

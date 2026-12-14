@@ -20,6 +20,7 @@ Manual para quem está começando a usar o sistema. Esta **primeira parte** cobr
 | Cadastrar produto | [Produtos](04-produtos.md#cadastrar) |
 | Alterar preço (mudar preço) | [Preços](04-produtos.md#preços) |
 | Tabela de preço (preço de atacado, outra lista de preços) | [Tabelas de preço](19-tabelas-de-preco.md#tabelas-de-preço) |
+| Mudar, incluir ou tirar vários preços de uma tabela | [Mudar vários preços de uma vez](19-tabelas-de-preco.md#mudar-vários-preços-de-uma-vez) |
 | Promoção (preço promocional, oferta) | [Preço promocional](19-tabelas-de-preco.md#preço-promocional) |
 | Aumentar o preço de vários produtos (reajuste) | [Ajuste em lote](19-tabelas-de-preco.md#ajuste-de-preço-em-lote) |
 | Ver quando o preço mudou | [Histórico de preço](19-tabelas-de-preco.md#histórico-de-preço) |
