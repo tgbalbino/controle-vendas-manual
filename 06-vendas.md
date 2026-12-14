@@ -2,7 +2,7 @@
 
 [Voltar ao índice](README.md)
 
-Menu **Operações > Saídas > Vendas** (atalho `F3`).
+Menu **Operações > Saídas > Vendas** (atalho `F3`). Para passar o preço ao cliente antes de vender, use o [orçamento](18-orcamentos.md).
 
 **Neste capítulo:** [a tela](#a-tela-de-venda) · [cliente e vendedor](#passo-1-cliente-e-vendedor) · [produtos e descontos](#passo-2-produtos-e-descontos) · [salvar](#passo-3-salvar) · [acertos](#passo-4-acertos-pagamento) · [finalizar](#passo-5-finalizar) · [impressão](#impressão) · [consultar](#consultar-vendas) · [corrigir](#alterar-ou-corrigir-uma-venda) · [cancelar](#cancelar-uma-venda) · [mensagens](#mensagens-comuns)
 
