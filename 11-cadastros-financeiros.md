@@ -37,6 +37,18 @@ O botão **Importar cadastro padrao** traz uma estrutura pronta. Use na implanta
 
 Cadastre uma conta para cada lugar onde o dinheiro entra ou sai. Poucas e claras.
 
+## Preencher lançamentos antigos
+
+Lançamentos feitos antes de a loja configurar os padrões podem estar sem **plano de contas**, **centro de custo** ou **conta financeira**. O botão **Preencher lançamentos antigos** completa esses campos usando os padrões da aba **Configuração das Rotinas**: primeiro o da própria rotina e, se não houver, o padrão geral de entradas ou de saídas.
+
+1. Confira os padrões na aba **Configuração das Rotinas**.
+2. Clique em **Preencher lançamentos antigos**.
+3. Leia o resumo, que mostra quantos registros serão alterados, e confirme. Se responder **Não**, nada muda.
+
+- Só os campos **vazios** são preenchidos. O que já estava informado não muda.
+- O **saldo das contas financeiras** passa a incluir os lançamentos que receberem a conta. Faça com o dono ou o gerente.
+- Alguns registros podem ficar como estão, por não haver padrão configurado ou por estarem incompletos. O resumo informa quantos.
+
 ## Regra
 
 Vale a regra dos [outros cadastros](02-regras-dos-cadastros.md): corrigir a escrita pode, **trocar o significado não** (não transforme "Aluguel" em "Energia": os lançamentos antigos mudariam de sentido). O que não será mais usado, desative.

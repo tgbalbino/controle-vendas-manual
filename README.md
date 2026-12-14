@@ -25,6 +25,7 @@ Manual para quem está começando a usar o sistema. Esta **primeira parte** cobr
 | Saber por que o saldo de um produto está assim (administrador) | [Rastro do produto](12-estoque-e-precos.md#por-que-o-saldo-de-um-produto-está-assim-administrador) |
 | Parcelamento (condição de pagamento, prazos) | [Parcelamento](05-parcelamentos-e-outros.md#parcelamento) |
 | Categoria de despesa ou receita (plano de contas) | [Cadastros financeiros](11-cadastros-financeiros.md#criar-uma-categoria) |
+| Completar plano de contas e conta em lançamentos antigos | [Cadastros financeiros](11-cadastros-financeiros.md#preencher-lançamentos-antigos) |
 
 ### Vendas
 
