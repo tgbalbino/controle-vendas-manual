@@ -118,7 +118,7 @@ Quando algo não vem do orçamento, ou precisa de atenção, o sistema avisa:
 
 ## Validade sugerida
 
-O administrador define em **Administração > Configuração**, aba **Outras**, quadro **Orçamento**:
+O administrador define em **Administração > Configuração** (só administrador abre, e o sistema pede a senha dele), aba **Outras**, quadro **Orçamento**:
 
 - **Validade padrão (dias):** quantos dias a validade recebe a partir da data.
 - **Validade pode cair no sábado:** desmarcado, passa para a segunda-feira. Validade que cai no domingo sempre passa para a segunda.
