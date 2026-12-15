@@ -16,7 +16,7 @@ Clientes, fornecedores, vendedores e transportadoras ficam **no mesmo cadastro**
 ![Nova pessoa](img/11-pessoa-nova.png)
 
 3. Preencha nome, CPF/CNPJ, telefones e endereço. No campo **CEP**, a tecla `F2` consulta o endereço. Sem número, use o botão **S/N**.
-4. Em **Papéis**, marque ao menos um: **É Cliente**, **É Fornecedor**, **É Vendedor** ou **É Transportadora**.
+4. Em **Papéis**, marque ao menos um: **É Cliente**, **É Fornecedor**, **É Vendedor**, **É Transportadora** ou **É Mecânico/Técnico** (quem executa o serviço da Ordem de Serviço sem vender).
 5. Para cliente, informe se quiser: **Categoria**, **Dia de pagamento** e **Limite** de crédito.
 6. Clique em **Salvar**.
 
