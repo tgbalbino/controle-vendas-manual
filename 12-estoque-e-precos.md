@@ -59,6 +59,10 @@ Tabelas de preço, promoção, preço por cidade e desconto máximo estão em [P
 
 A OS pode ser concluída só com peças, sem serviço.
 
+Na tela da OS, **Iniciar**, **Aguardar peça**, **Entregar** e **Cancelar OS** ficam na barra do alto. **Simular acerto** fica ao lado do **Valor a Pagar**, e o **Relatório de serviços** abre pela setinha do botão de imprimir.
+
+O **Valor a Pagar** da OS é a soma dos serviços e das peças, já com os descontos, e é o valor usado em **Simular acerto** e impresso na OS. Se você mudar serviços ou peças depois de simular, o sistema pede para refazer a simulação antes de concluir. Concluindo sem simular o acerto, a venda é gerada sem parcelas a receber.
+
 Por padrão, a peça lançada na ordem de serviço (OS) só sai do estoque quando a OS é concluída. A loja pode pedir para a peça sair **no momento em que é lançada**: **Administração > Configuração**, aba **Outras**, opção **Baixar estoque ao aplicar a peça na OS**.
 
 Antes de ligar, faça um inventário e conclua ou cancele as OS abertas que têm peças. O sistema não deixa ligar enquanto houver alguma.
