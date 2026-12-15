@@ -27,7 +27,7 @@ No computador, a tabela do vendedor e a tabela padrão **não** mudam o preço s
 3. a tabela do **vendedor**;
 4. a **tabela padrão**.
 
-As duas primeiras só valem com o preço por cidade ligado. A promoção aparece por cima, e o vendedor escolhe entre o preço promocional, o à vista e o a prazo.
+As duas primeiras e a tabela padrão só valem com o preço por cidade ligado. Com ele desligado, o aplicativo usa a tabela do vendedor e, sem ela, o preço do cadastro do produto. Produto que não está na tabela escolhida também usa o preço do cadastro. A promoção aparece por cima, e o vendedor escolhe entre o preço promocional, o à vista e o a prazo.
 
 ## Tabelas de preço
 
@@ -84,7 +84,7 @@ Na aba **Produtos**:
 
 Nada é gravado antes do **Salvar** (`✓`). Uma tabela nova precisa ser salva antes de receber produtos.
 
-> **Atenção:** remover um produto da tabela **não** apaga o preço que o aplicativo dos vendedores já recebeu. Se esse preço não pode mais ser usado, altere o valor em vez de remover.
+O produto removido também sai do aplicativo dos vendedores: depois de salvar, **envie os dados para o aplicativo** e peça que os vendedores sincronizem. O aplicativo desatualizado continua com o preço antigo.
 
 ### Ver e mudar onde a tabela é usada
 
@@ -122,7 +122,7 @@ Quando você muda o preço no cadastro do produto ou pelo [ajuste em lote](#ajus
 
 ### Tabela do vendedor
 
-No cadastro da pessoa, aba **Vendedor**, o campo **Tabela de preço** define a tabela que o aplicativo usa para aquele vendedor. Sem ela, o aplicativo usa a tabela padrão.
+No cadastro da pessoa, aba **Vendedor**, o campo **Tabela de preço** define a tabela que o aplicativo usa para aquele vendedor. Sem ela, o aplicativo usa o preço do cadastro do produto ou, com o [preço por cidade](#preço-por-cidade-e-região) ligado, a tabela padrão.
 
 ## Preço por cidade e região
 
@@ -166,7 +166,7 @@ Preço com **data para começar e terminar**. Em **Cadastros > Preços > Preço 
 2. Em **Aplicar em**, escolha **Produtos específicos** ou **Categoria inteira**.
 3. Informe a **Data Início** e a **Data Fim**.
 4. Escolha o tipo: **Percentual (%)** de desconto, ou **Valor Fixo (R$)**, que é o **preço que o produto passa a ter** (e não o valor a descontar). Categoria inteira só aceita percentual.
-5. Se quiser, informe a **Qtd. Mínima** para ter o preço e a **Qtd. Máx. Venda** (depois dessa quantidade vendida, a promoção para).
+5. Se quiser, informe a **Qtd. Mínima** para ter o preço e a **Qtd. Máx. Venda** (no aplicativo, é a quantidade máxima mostrada para o preço promocional).
 6. Em produtos específicos, clique em `+`, digite a referência do produto e tecle `Enter`.
 7. Salve (`✓`).
 
@@ -220,7 +220,7 @@ Em **Administração > Configuração** (pede a senha do administrador), aba **P
 
 | Opção | O que faz |
 |---|---|
-| **Tabela de preço padrão** | Recebe os produtos novos. O aplicativo a usa quando o vendedor não tem tabela |
+| **Tabela de preço padrão** | Recebe os produtos novos. Com o preço por cidade ligado, o aplicativo a usa quando o vendedor não tem tabela |
 | **Permite Alterar preço unitário** | Deixa o vendedor digitar outro preço no aplicativo |
 | **Permite desconto no pedido aplicativo** | Mostra o desconto no aplicativo |
 | **Preço por cidade do cliente** | Liga o [preço por cidade e região](#preço-por-cidade-e-região) |
