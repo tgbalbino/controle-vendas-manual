@@ -8,7 +8,7 @@ O MDF-e reúne as NF-e transportadas em uma viagem. Use esta rotina quando a emp
 
 ## Criar e emitir
 
-Abra **Lançamentos > Saídas > MDF-e: entregas próprias** e escolha **Novo rascunho**. Na tela que abre, informe o romaneio, a série, o ambiente, a placa, a UF da placa e a UF de descarregamento (a série vem com a última usada). A UF de descarregamento precisa ser a UF de entrega das NF-e: se houver NF-e entregue em outra UF, o sistema avisa e não cria o rascunho (cada UF pede um MDF-e próprio). Cada romaneio tem uma única viagem: se já existir, o sistema mostra o número e a situação. O sistema vincula as NF-e modelo 55 autorizadas do vendedor e da data do romaneio; confira a quantidade antes de continuar.
+Abra **Lançamentos > Saídas > MDF-e: entregas próprias** e escolha **Novo rascunho**. Na tela que abre, escolha o romaneio na lista, informe a série, a placa, a UF da placa e a UF de descarregamento (a série vem com a última usada). A lista mostra só os romaneios ainda sem MDF-e e com NF-e modelo 55 autorizada do mesmo vendedor e da mesma data, o mais recente primeiro, com a data, o vendedor e a quantidade de NF-e. O ambiente (homologação ou produção) não é pedido aqui: vem da **Administração > Configuração fiscal NF-e/NFC-e/MDF-e**, a mesma da NF-e, e o certificado A1 também. A UF de descarregamento precisa ser a UF de entrega das NF-e: se houver NF-e entregue em outra UF, o sistema avisa e não cria o rascunho (cada UF pede um MDF-e próprio). Cada romaneio tem uma única viagem: se já existir, o sistema mostra o número e a situação. O sistema vincula as NF-e modelo 55 autorizadas do vendedor e da data do romaneio; confira a quantidade antes de continuar.
 
 ![Novo MDF-e](img/81-mdfe-novo-rascunho.png)
 
@@ -32,7 +32,7 @@ O cadastro da empresa precisa ter CNPJ, inscrição estadual e endereço fiscal 
 
 Depois de finalizar o retorno do romaneio, se houver um MDF-e autorizado para aquela viagem, o sistema abre a tela de encerramento já com o município da empresa selecionado. Confira o município antes de confirmar. A contagem de mercadorias devolvidas continua sendo informada na rotina de retorno do romaneio.
 
-Situações como **transmitindo**, **retorno pendente** ou **rejeitado** ficam visíveis na lista. Para uma rejeição, confira o motivo, use **Reabrir rejeitado**, corrija placa, UFs ou ambiente na tela que abre (romaneio e série ficam bloqueados) e prepare o envio novamente. Os dados de motorista, veículo, carga e seguro são solicitados de novo ao emitir. Não crie outro manifesto enquanto uma transmissão estiver com retorno pendente.
+Situações como **transmitindo**, **retorno pendente** ou **rejeitado** ficam visíveis na lista. Para uma rejeição, confira o motivo, use **Reabrir rejeitado**, corrija placa ou UFs na tela que abre (romaneio e série ficam bloqueados) e prepare o envio novamente. Os dados de motorista, veículo, carga e seguro são solicitados de novo ao emitir. Não crie outro manifesto enquanto uma transmissão estiver com retorno pendente.
 
 ## Imprimir o DAMDFE
 
