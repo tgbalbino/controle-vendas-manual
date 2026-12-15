@@ -8,23 +8,31 @@ O MDF-e reúne as NF-e transportadas em uma viagem. Use esta rotina quando a emp
 
 ## Criar e emitir
 
-Abra **Lançamentos > Saídas > MDF-e: entregas próprias** e escolha **Novo rascunho**. Informe o romaneio, a placa e as UFs de carregamento e descarregamento. O sistema vincula as NF-e modelo 55 autorizadas do vendedor e da data do romaneio; confira a quantidade antes de continuar.
+Abra **Lançamentos > Saídas > MDF-e: entregas próprias** e escolha **Novo rascunho**. Na tela que abre, informe o romaneio, a série, o ambiente, a placa, a UF da placa e a UF de descarregamento (a série vem com a última usada). A UF de descarregamento precisa ser a UF de entrega das NF-e: se houver NF-e entregue em outra UF, o sistema avisa e não cria o rascunho (cada UF pede um MDF-e próprio). Cada romaneio tem uma única viagem: se já existir, o sistema mostra o número e a situação. O sistema vincula as NF-e modelo 55 autorizadas do vendedor e da data do romaneio; confira a quantidade antes de continuar.
 
-Escolha `homologacao` para testes. A opção `producao` tem validade fiscal: só fica disponível quando a empresa já liberou a emissão em produção, e exige uma confirmação adicional.
+![Novo MDF-e](img/81-mdfe-novo-rascunho.png)
 
-Selecione **Emitir MDF-e** no rascunho e informe motorista, veículo, peso líquido, produto predominante e os dados do seguro e da averbação. O valor da carga é calculado a partir do XML autorizado das NF-e. O sistema prepara os dados fiscais; o processador fiscal assina e transmite o manifesto. Atualize a lista para acompanhar o retorno da SEFAZ.
+Escolha **Homologação** para testes. A opção **Produção** tem validade fiscal: só fica disponível quando a empresa já liberou a emissão em produção, e exige uma confirmação adicional.
+
+Selecione **Emitir MDF-e** no rascunho. A tela **Dados de transporte do MDF-e** reúne motorista (nome e CPF), veículo (RENAVAM, tara, capacidade, rodado e carroceria), carga (produto predominante e peso) e seguro (seguradora, CNPJ, apólice e averbação). Os campos obrigatórios têm asterisco vermelho e o sistema mostra tudo o que precisa de correção de uma vez. Se já houve MDF-e para a mesma placa, os dados vêm preenchidos a partir do último: confira motorista, peso e apólice. O valor da carga é calculado a partir do XML autorizado das NF-e. O sistema prepara os dados fiscais; o processador fiscal assina e transmite o manifesto. Atualize a lista para acompanhar o retorno da SEFAZ.
+
+![Dados de transporte do MDF-e](img/82-mdfe-transporte.png)
 
 O cadastro da empresa precisa ter CNPJ, inscrição estadual e endereço fiscal completos. Cada NF-e precisa ter XML autorizado e município de entrega informado. Corrija esses dados antes de emitir se a rotina apontar uma pendência.
 
 ## Consultar, cancelar e encerrar
 
 - **Consultar** solicita a situação atual à SEFAZ quando a autorização ainda está pendente ou o MDF-e já foi autorizado.
-- **Cancelar MDF-e** pede o motivo e envia o evento de cancelamento para processamento. O motivo deve ter pelo menos 15 caracteres.
-- **Encerrar MDF-e** pede o município IBGE em que a viagem terminou e envia o evento de encerramento.
+- **Cancelar MDF-e** abre uma tela com o motivo (mínimo de 15 caracteres, com contador) e pede uma confirmação final, pois não pode ser desfeito. A SEFAZ só aceita o cancelamento até 24 horas após a autorização e antes do início da viagem; depois disso, encerre o MDF-e.
+- **Encerrar MDF-e** abre uma tela com os municípios de descarga das NF-e da viagem para escolher o município de encerramento. Para outro município, escolha **Outro município** e informe o código IBGE (o sistema confere se ele existe). A data do encerramento é a de hoje.
 
-Depois de finalizar o retorno do romaneio, se houver um MDF-e autorizado para aquela viagem, o sistema oferece enfileirar o encerramento. Confira o município de retorno antes de confirmar. A contagem de mercadorias devolvidas continua sendo informada na rotina de retorno do romaneio.
+![Cancelar MDF-e](img/83-mdfe-cancelar.png)
 
-Situações como **transmitindo**, **retorno pendente** ou **rejeitado** ficam visíveis na lista. Para uma rejeição, confira o motivo, use **Reabrir rejeitado**, corrija placa, UFs ou ambiente e prepare o envio novamente. Os dados de motorista, veículo, carga e seguro são solicitados de novo ao emitir. Não crie outro manifesto enquanto uma transmissão estiver com retorno pendente.
+![Encerrar MDF-e](img/84-mdfe-encerrar.png)
+
+Depois de finalizar o retorno do romaneio, se houver um MDF-e autorizado para aquela viagem, o sistema abre a tela de encerramento já com o município da empresa selecionado. Confira o município antes de confirmar. A contagem de mercadorias devolvidas continua sendo informada na rotina de retorno do romaneio.
+
+Situações como **transmitindo**, **retorno pendente** ou **rejeitado** ficam visíveis na lista. Para uma rejeição, confira o motivo, use **Reabrir rejeitado**, corrija placa, UFs ou ambiente na tela que abre (romaneio e série ficam bloqueados) e prepare o envio novamente. Os dados de motorista, veículo, carga e seguro são solicitados de novo ao emitir. Não crie outro manifesto enquanto uma transmissão estiver com retorno pendente.
 
 ## Imprimir o DAMDFE
 
