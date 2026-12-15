@@ -262,6 +262,8 @@ A venda **não desaparece**: fica como **Cancelada**, com o motivo registrado. S
 
 ### Quando o sistema não deixa cancelar
 
+**Venda com NF-e emitida:** antes de pedir o motivo, o sistema avisa e mostra o caminho. Se a nota foi autorizada há menos de 24 horas, cancele primeiro a NF-e (Operações > NF-e), espere a SEFAZ aceitar e só então cancele a venda; o aviso oferece abrir a lista de NF-e. Passado o prazo da nota, a venda não pode mais ser cancelada: o aviso oferece abrir a devolução de venda. Se a nota ainda está em andamento na SEFAZ, aguarde o retorno e tente de novo.
+
 **1. Já houve recebimento de parcela** (mesmo parcial):
 
 ![Cancelamento bloqueado](img/28a-cancelar-bloqueado.png)
