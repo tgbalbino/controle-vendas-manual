@@ -51,3 +51,17 @@ Cada venda finalizada **baixa o estoque**. Como a entrada de mercadoria não faz
 ### Produto que saiu de linha
 
 Desmarque **Ativo**. Não transforme o cadastro em outro produto. O produto desativado não pode mais ser incluído em uma venda.
+
+### Fotos do produto
+
+No cadastro, ao **Alterar** o produto, abra a aba **Fotos**. Cada produto pode ter até 8 fotos.
+
+- **Adicionar fotos** escolhe um ou mais arquivos (JPG, PNG, BMP ou GIF); **Colar** usa uma imagem copiada, por exemplo do WhatsApp Web. O sistema reduz a foto sozinho e recusa a repetida.
+- **Principal** marca a foto que aparece no catálogo; as setas mudam a ordem; **Remover** apaga a foto escolhida.
+- **Ver fotos** abre o carrossel: setas passam a foto, ↑ ↓ trocam de produto, **Espaço** liga a apresentação automática, **F11** ou duplo clique usa a tela cheia, **P** mostra ou esconde o preço e **Esc** fecha. Na consulta de produtos, o botão do olho percorre a lista que está filtrada na tela.
+
+### Catálogo de produtos
+
+Em **Relatórios e análises > Catálogo de produtos**, escolha os filtros (categoria, busca, só com foto, só com estoque, inativos), a **tabela de preço** da hora (ou sem preço), quantas fotos por página (2, 4, 6 ou 9) e a ordem. **Visualizar** mostra a prévia e permite imprimir; **Salvar PDF** grava o arquivo para enviar ao cliente; **Ver fotos** abre o carrossel com os mesmos filtros e a mesma tabela de preço.
+
+Para mandar pelo **WhatsApp**, informe o telefone com DDD (opcional) e clique em **WhatsApp**: o sistema gera o PDF, copia o arquivo e abre o WhatsApp. Na conversa, use **Ctrl+V** para anexar o PDF e envie.

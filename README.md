@@ -19,6 +19,8 @@ Manual para quem está começando a usar o sistema. Esta **primeira parte** cobr
 | Excluir cadastro, desativar cadastro, excluir cliente, excluir produto | [Excluir](02-regras-dos-cadastros.md#regra-3-excluir-só-o-que-nunca-foi-usado) ou [desativar](02-regras-dos-cadastros.md#regra-4-deixou-de-usar-desative) |
 | Cadastrar produto | [Produtos](04-produtos.md#cadastrar) |
 | Alterar preço (mudar preço) | [Preços](04-produtos.md#preços) |
+| Colocar fotos no produto, mostrar fotos ao cliente (carrossel) | [Fotos do produto](04-produtos.md#fotos-do-produto) |
+| Gerar catálogo de produtos em PDF (com fotos e preço) | [Catálogo de produtos](04-produtos.md#catálogo-de-produtos) |
 | Tabela de preço (preço de atacado, outra lista de preços) | [Tabelas de preço](19-tabelas-de-preco.md#tabelas-de-preço) |
 | Mudar, incluir ou tirar vários preços de uma tabela | [Mudar vários preços de uma vez](19-tabelas-de-preco.md#mudar-vários-preços-de-uma-vez) |
 | Promoção (preço promocional, oferta) | [Preço promocional](19-tabelas-de-preco.md#preço-promocional) |
