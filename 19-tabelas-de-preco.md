@@ -166,7 +166,7 @@ Preço com **data para começar e terminar**. Em **Cadastros > Preços > Preço 
 2. Em **Aplicar em**, escolha **Produtos específicos** ou **Categoria inteira**.
 3. Informe a **Data Início** e a **Data Fim**.
 4. Escolha o tipo: **Percentual (%)** de desconto, ou **Valor Fixo (R$)**, que é o **preço que o produto passa a ter** (e não o valor a descontar). Categoria inteira só aceita percentual.
-5. Se quiser, informe a **Qtd. Mínima** para ter o preço e a **Qtd. Máx. Venda** (no aplicativo, é a quantidade máxima mostrada para o preço promocional).
+5. Se quiser, informe a **Qtd. Mínima** para ter o preço e a **Qtd. máx. por venda**: é o máximo de unidades **do mesmo produto** que sai com preço promocional **em cada venda** (não é um total da promoção). Se a quantidade passar do máximo, o item inteiro sai pelo preço normal. Na venda e no orçamento, as linhas repetidas do produto contam juntas: a linha que ultrapassaria o máximo sai pelo preço normal. No aplicativo e nas peças da ordem de serviço, o máximo vale para cada item.
 6. Em produtos específicos, clique em `+`, digite a referência do produto e tecle `Enter`.
 7. Salve (`✓`).
 
