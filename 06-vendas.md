@@ -253,8 +253,9 @@ Marcado, mantém os preços e descontos antigos como sugestão. **Desmarcado, us
 Em **Operações > NF-e em lote por romaneio...**, escolha o romaneio. A lista mostra cada venda finalizada do vendedor na data do romaneio, com a situação da NF-e, e o resumo no topo diz quantas estão autorizadas e quantas ainda faltam.
 
 1. **Gerar rascunhos** cria o rascunho das vendas sem nota ou com nota rejeitada. A venda que não puder ser gerada fica com o motivo na coluna **Pendência / detalhe**: corrija e gere de novo.
-2. **Enviar prontos** pede uma única confirmação e coloca os rascunhos na fila de envio, reservando os números. A nota com problema é pulada e fica com o motivo; as outras seguem.
-3. **Atualizar** mostra o resultado depois que a SEFAZ responder.
+2. A lista separa o **Rascunho** (pronto) do **Rascunho com pendência**, com o que falta. O rascunho guarda o cadastro do momento em que foi gerado: depois de corrigir o cliente ou o produto, use **Refazer rascunhos**. O transporte é mantido e nada é enviado.
+3. **Enviar prontos** pede uma única confirmação e coloca os rascunhos prontos na fila de envio, reservando os números. A nota com problema é pulada e fica com o motivo; as outras seguem.
+4. **Atualizar** mostra o resultado depois que a SEFAZ responder. Na nota rejeitada aparece o motivo da SEFAZ: corrija o cadastro e use **Gerar rascunhos**.
 
 O primeiro envio de uma série (quando a numeração ainda não foi definida) é feito pela tela **NF-e: documentos e envio**, por um administrador. Transporte e informações adicionais de uma nota específica continuam sendo ajustados no rascunho dela, antes do envio.
 
