@@ -24,6 +24,8 @@ O cadastro da empresa precisa ter CNPJ, inscrição estadual e endereço fiscal 
 
 Para não digitar tudo a cada viagem, use o botão **Cadastros...** da lista de MDF-e. A tela tem três abas:
 
+![Cadastros do MDF-e](img/111-mdfe-cadastros.png)
+
 - **Veículos**: placa, UF, RENAVAM, tara, capacidade, rodado, carroceria, produto padrão da carga e o motorista padrão do veículo.
 - **Motoristas**: nome e CPF (validado).
 - **Seguros**: seguradora, CNPJ, apólice, averbação e validade. O seguro vencido deixa de ser sugerido; quando há mais de um vigente, vale o cadastrado por último.
@@ -43,6 +45,12 @@ Use **Novo**, **Alterar** (ou dois cliques na linha) e **Inativar/Reativar**: o 
 Depois de finalizar o retorno do romaneio, se houver um MDF-e autorizado para aquela viagem, o sistema abre a tela de encerramento já com o município da empresa selecionado. Confira o município antes de confirmar. A contagem de mercadorias devolvidas continua sendo informada na rotina de retorno do romaneio.
 
 Situações como **transmitindo**, **retorno pendente** ou **rejeitado** ficam visíveis na lista. Para uma rejeição, confira o motivo, use **Reabrir rejeitado**, corrija placa ou UFs na tela que abre (romaneio e série ficam bloqueados) e prepare o envio novamente. Os dados de motorista, veículo, carga e seguro são solicitados de novo ao emitir. Não crie outro manifesto enquanto uma transmissão estiver com retorno pendente.
+
+## Ver e exportar os XML
+
+Selecione o MDF-e e clique em **XML...**. A tela mostra o protocolo e o último retorno da SEFAZ e lista o que existe daquela viagem: o MDF-e enviado, a resposta da SEFAZ, o MDF-e autorizado com protocolo e, se houver, o cancelamento ou encerramento (enviado e retorno). Use **Exportar este XML...** para salvar um arquivo ou **Exportar todos...** para escolher uma pasta, por exemplo para mandar à contabilidade.
+
+MDF-e transmitido antes desta versão não tem a resposta da SEFAZ nem o XML dos eventos enviados guardados.
 
 ## Imprimir o DAMDFE
 
