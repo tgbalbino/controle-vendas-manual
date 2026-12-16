@@ -14,11 +14,21 @@ Abra **Lançamentos > Saídas > MDF-e: entregas próprias** e escolha **Novo ras
 
 Escolha **Homologação** para testes. A opção **Produção** tem validade fiscal: só fica disponível quando a empresa já liberou a emissão em produção, e exige uma confirmação adicional.
 
-Selecione **Emitir MDF-e** no rascunho. A tela **Dados de transporte do MDF-e** reúne motorista (nome e CPF), veículo (RENAVAM, tara, capacidade, rodado e carroceria), carga (produto predominante e peso) e seguro (seguradora, CNPJ, apólice e averbação). Os campos obrigatórios têm asterisco vermelho e o sistema mostra tudo o que precisa de correção de uma vez. Se já houve MDF-e para a mesma placa, os dados vêm preenchidos a partir do último: confira motorista, peso e apólice. O valor da carga é calculado a partir do XML autorizado das NF-e. O sistema prepara os dados fiscais; o processador fiscal assina e transmite o manifesto. Atualize a lista para acompanhar o retorno da SEFAZ.
+Selecione **Emitir MDF-e** no rascunho. A tela **Dados de transporte do MDF-e** reúne motorista (nome e CPF), veículo (RENAVAM, tara, capacidade, rodado e carroceria), carga (produto predominante e peso) e seguro (seguradora, CNPJ, apólice e averbação). Os campos obrigatórios têm asterisco vermelho e o sistema mostra tudo o que precisa de correção de uma vez. Se já houve MDF-e para a mesma placa, os dados vêm preenchidos a partir do último: confira motorista, peso e apólice. Se a placa estiver cadastrada em **Cadastros...** (veja abaixo), o veículo, o motorista padrão, o produto padrão e o seguro vigente vêm dos cadastros e o aviso no topo da tela informa isso; só o peso da carga é digitado a cada viagem. O valor da carga é calculado a partir do XML autorizado das NF-e. O sistema prepara os dados fiscais; o processador fiscal assina e transmite o manifesto. Atualize a lista para acompanhar o retorno da SEFAZ.
 
 ![Dados de transporte do MDF-e](img/82-mdfe-transporte.png)
 
 O cadastro da empresa precisa ter CNPJ, inscrição estadual e endereço fiscal completos. Cada NF-e precisa ter XML autorizado e município de entrega informado. Corrija esses dados antes de emitir se a rotina apontar uma pendência.
+
+## Cadastros do MDF-e: veículo, motorista e seguro
+
+Para não digitar tudo a cada viagem, use o botão **Cadastros...** da lista de MDF-e. A tela tem três abas:
+
+- **Veículos**: placa, UF, RENAVAM, tara, capacidade, rodado, carroceria, produto padrão da carga e o motorista padrão do veículo.
+- **Motoristas**: nome e CPF (validado).
+- **Seguros**: seguradora, CNPJ, apólice, averbação e validade. O seguro vencido deixa de ser sugerido; quando há mais de um vigente, vale o cadastrado por último.
+
+Use **Novo**, **Alterar** (ou dois cliques na linha) e **Inativar/Reativar**: o cadastro inativo some das sugestões, mas não se perde. Placa, CPF e apólice não se repetem na mesma empresa. Os dados vindos dos cadastros podem ser corrigidos no diálogo de transporte antes de emitir.
 
 ## Consultar, cancelar e encerrar
 

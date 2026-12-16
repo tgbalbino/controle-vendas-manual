@@ -248,6 +248,16 @@ Marcado, mantém os preços e descontos antigos como sugestão. **Desmarcado, us
 | **Faturada** há até 5 dias | [Cancele](#cancelar-uma-venda) e faça de novo (a cópia ajuda) |
 | **Faturada** há mais de 5 dias | Só por devolução: fale com o suporte |
 
+## Emitir as NF-e de um romaneio de uma vez
+
+Em **Operações > NF-e em lote por romaneio...**, escolha o romaneio. A lista mostra cada venda finalizada do vendedor na data do romaneio, com a situação da NF-e, e o resumo no topo diz quantas estão autorizadas e quantas ainda faltam.
+
+1. **Gerar rascunhos** cria o rascunho das vendas sem nota ou com nota rejeitada. A venda que não puder ser gerada fica com o motivo na coluna **Pendência / detalhe**: corrija e gere de novo.
+2. **Enviar prontos** pede uma única confirmação e coloca os rascunhos na fila de envio, reservando os números. A nota com problema é pulada e fica com o motivo; as outras seguem.
+3. **Atualizar** mostra o resultado depois que a SEFAZ responder.
+
+O primeiro envio de uma série (quando a numeração ainda não foi definida) é feito pela tela **NF-e: documentos e envio**, por um administrador. Transporte e informações adicionais de uma nota específica continuam sendo ajustados no rascunho dela, antes do envio.
+
 ## Cancelar uma venda
 
 Venda **não se exclui**: para desfazer uma venda existe o **cancelamento**. Na lista, clique na **lixeira** da linha (ou selecione e use o botão de cancelar). Escolha o motivo:
