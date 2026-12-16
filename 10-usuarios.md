@@ -92,3 +92,23 @@ Abra o usuário e **desmarque Usuário Ativo**. Ele não consegue mais entrar e 
 - ✅ Crie um usuário novo para o substituto.
 
 Não altere nem desative o usuário **SUPORTE**.
+
+## 7. Vendedor de balcão (perfil restrito)
+
+Para a loja em que **cada vendedor lança a própria venda no balcão**, crie um grupo de perfil restrito. O vendedor entra com o seu login e só vê o necessário. Não precisa digitar o código dele em cada venda.
+
+**Como configurar**
+
+1. Em **Administração > Grupos de Usuário**, use o grupo **Vendedor (balcão)** que já vem pronto ou crie outro. Marque **Perfil restrito (vendedor de balcão)** e, na lista que aparece, marque o que o grupo pode usar (consulta de preço e estoque, venda, venda rápida e orçamento já vêm marcados). Itens marcados como "ainda sem tela liberada" não têm efeito por enquanto.
+2. Em **Administração > Usuários Sistema**, crie o usuário, escolha esse grupo e, no campo **Vendedor**, escolha a pessoa vendedora dele. Cada vendedor só pode estar ligado a **um** usuário.
+3. Perfil restrito não combina com administrador: o sistema não deixa salvar.
+
+**O que o vendedor vê e faz**
+
+- Só os menus liberados: consultar preço e estoque (sem custo), vender, orçar e ver as **próprias** vendas.
+- Na venda e no orçamento o campo **Vendedor** já vem preenchido e não muda. Só se lança venda (não compra, ajuste ou transferência).
+- Não cancela venda, não vê custo, não vê os avisos da empresa nem os cartões do painel.
+- Desconto acima do máximo continua pedindo a liberação de quem tem a senha.
+- Se o usuário não tiver vendedor ligado (ou o vendedor estiver inativo), ele entra e consulta, mas **não consegue gravar venda**: o sistema explica o motivo.
+
+> ⚠️ Grupo restrito inativo = usuário sem nenhum acesso. Quem recebe o pagamento continua sendo o caixa ou a retaguarda; o vendedor só lança a venda.

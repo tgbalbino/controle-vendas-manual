@@ -85,6 +85,7 @@ Manual para quem está começando a usar o sistema. Esta **primeira parte** cobr
 | Cadastrar usuário, permissões, grupo de usuário | [Grupos](10-usuarios.md#1-grupos-o-que-cada-um-pode-usar) e [usuários](10-usuarios.md#2-cadastrar-um-usuário) |
 | Trocar senha | [Trocar a senha](10-usuarios.md#4-trocar-a-própria-senha-ou-e-mail) |
 | Esqueci a senha (resetar senha) | [Resetar a senha](10-usuarios.md#5-esqueceu-a-senha) |
+| Vendedor lançar a própria venda no balcão (perfil restrito) | [Vendedor de balcão](10-usuarios.md#7-vendedor-de-balcão-perfil-restrito) |
 | Funcionário saiu da loja (desativar usuário) | [Desativar o usuário](10-usuarios.md#6-quando-alguém-sai-da-loja) |
 | Fechar caixa, fechamento do dia | [Fechamento do dia](14-fechamento-do-dia.md#roteiro) |
 | Relatório de vendas, relatório de contas a receber | [Vendas](14-fechamento-do-dia.md#relatórios-de-vendas) ou [contas a receber](14-fechamento-do-dia.md#relatórios-de-contas-a-receber) |
