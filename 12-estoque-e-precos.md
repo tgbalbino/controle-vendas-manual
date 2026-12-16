@@ -77,6 +77,23 @@ Com a opção ligada:
 
 O histórico do produto (`F1` na consulta) e o **Rastro do produto** mostram as peças que saíram por OS.
 
+## Romaneio e estoque
+
+Por padrão o romaneio não mexe no estoque: quem baixa é a venda de cada pedido, quando ela é faturada. A loja pode pedir para o estoque acompanhar a carga do carro: **Administração > Configuração**, aba **Outras**, grupo **Romaneio**, opção **Baixar o estoque na saída e devolver no retorno**.
+
+Antes de ligar, faça um inventário e conclua ou cancele os romaneios que estão em **Saída**: o sistema não deixa ligar enquanto houver algum.
+
+Com a opção ligada:
+
+- Ao **finalizar a saída** do romaneio, tudo o que foi carregado sai do estoque.
+- Ao **finalizar o retorno**, o que voltou entra de novo no estoque. Depois disso a quantidade de retorno só muda se o retorno for **estornado**.
+- A venda de **pronta entrega** do vendedor, feita no dia do romaneio, é ligada a ele automaticamente e **não baixa o estoque de novo**: a mercadoria já saiu na carga. Entrega futura e venda do depósito continuam baixando normalmente. Produto vendido que não estava na carga também baixa normalmente.
+- **Estornar o retorno** tira do estoque o que tinha voltado. **Cancelar o romaneio** devolve a carga. Cancelar o romaneio com venda ligada não cancelada não é permitido: cancele a venda primeiro.
+- Cancelar uma venda ligada ao romaneio não devolve a mercadoria ao estoque: ela volta pela contagem do retorno.
+- Depois da saída a quantidade carregada não pode ser alterada: cancele o romaneio e faça outro.
+
+O **Rastro do produto** mostra a carga, o retorno e o estorno de cada romaneio. A diferença (carregado menos retornado menos vendido) fica registrada como pendente até alguém explicar o motivo.
+
 ## Estoque inicial e acertos
 
 Antes do primeiro dia, o estoque de cada produto precisa ser carregado. Nesta primeira etapa, isso é feito **junto com o suporte**: leve a contagem das prateleiras anotada (produto e quantidade).
