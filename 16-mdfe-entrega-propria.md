@@ -41,6 +41,7 @@ Use **Novo**, **Alterar** (ou dois cliques na linha) e **Inativar/Reativar**: o 
 - Se a SEFAZ estiver fora do ar ou paralisada no envio, o MDF-e fica como **retorno pendente**, não como rejeitado. O sistema envia de novo sozinho quando a SEFAZ confirmar que não recebeu o manifesto. Depois de 24 horas da emissão ele para de tentar e marca como rejeitado: confira a viagem, use **Reabrir rejeitado** e envie de novo.
 - **Cancelar MDF-e** abre uma tela com o motivo (mínimo de 15 caracteres, com contador) e pede uma confirmação final, pois não pode ser desfeito. A SEFAZ só aceita o cancelamento até 24 horas após a autorização e antes do início da viagem; depois disso, encerre o MDF-e.
 - **Encerrar MDF-e** abre uma tela com os municípios de descarga das NF-e da viagem para escolher o município de encerramento. Para outro município, escolha **Outro município** e informe o código IBGE (o sistema confere se ele existe). A data do encerramento é a de hoje.
+- Se a SEFAZ estiver fora do ar ou paralisada quando você pede o **cancelamento** ou o **encerramento**, o pedido fica como sem resposta e o sistema o reenvia sozinho até a SEFAZ responder; não precisa pedir de novo. Se a SEFAZ responder recusando por regra, o pedido fica rejeitado e o motivo aparece na tela.
 
 ![Cancelar MDF-e](img/83-mdfe-cancelar.png)
 
