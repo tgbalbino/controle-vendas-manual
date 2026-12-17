@@ -55,4 +55,12 @@ MDF-e transmitido antes desta versão não tem a resposta da SEFAZ nem o XML dos
 
 ## Imprimir o DAMDFE
 
-Selecione um MDF-e autorizado, encerrado ou cancelado e escolha **Imprimir DAMDFE**. O sistema gera e abre o documento auxiliar em PDF usando o XML autorizado gravado no manifesto. O botão fica ativo somente para esses estados; rascunho, rejeição ou XML sem protocolo não gera o documento. O DAMDFE de um MDF-e cancelado ou encerrado sai com o aviso em **Observações**; o cancelado não tem validade.
+Selecione um MDF-e autorizado, encerrado ou cancelado e escolha **Imprimir DAMDFE**. O sistema gera o documento auxiliar em PDF, com o XML autorizado gravado no manifesto, e o mostra numa janela do próprio sistema. O botão fica ativo somente para esses estados; rascunho, rejeição ou XML sem protocolo não gera o documento. O DAMDFE de um MDF-e cancelado ou encerrado sai com o aviso em **Observações**; o cancelado não tem validade.
+
+## Imprimir o DANFE (uma ou várias notas)
+
+Na tela **NF-e**, o DANFE e a etiqueta abrem numa janela do próprio sistema, com os botões **Imprimir** (ou Ctrl+P), **Salvar como...**, **Abrir fora** (no programa de PDF do computador) e **Fechar**.
+
+Para imprimir várias de uma vez, marque as notas na caixa à esquerda de cada linha (a caixa do cabeçalho marca todas) e clique em **DANFE (n)**, ou escolha **DANFE** ou **DANFE etiqueta** no menu de uma das linhas marcadas. Todas saem num só documento, cada nota começando em página nova, até 100 por vez. Notas sem DANFE (rascunho, rejeitada, descartada) são avisadas e ficam de fora.
+
+Se a impressora for frente e verso, marque **Cada documento em folha nova** para uma nota não começar no verso da outra. Etiquetas e folhas A4 são impressas separadamente.

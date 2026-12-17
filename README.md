@@ -59,6 +59,7 @@ Manual para quem está começando a usar o sistema. Esta **primeira parte** cobr
 | Imprimir, copiar ou cancelar orçamento | [Imprimir](18-orcamentos.md#imprimir) e [alterar, copiar e cancelar](18-orcamentos.md#alterar-copiar-e-cancelar) |
 | Consultar NF-e de fornecedor e manifestar uma operação | [Notas recebidas e manifestação](17-notas-recebidas-e-manifestacao.md) |
 | MDF-e para entrega própria (manifesto da carga) | [MDF-e](16-mdfe-entrega-propria.md) |
+| Imprimir o DANFE de várias notas | [Imprimir o DANFE](16-mdfe-entrega-propria.md#imprimir-o-danfe-uma-ou-várias-notas) |
 
 ### Receber e pagar
 
