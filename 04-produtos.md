@@ -35,7 +35,9 @@ Menu **Cadastros > Produto > Produtos** (atalho `F2`).
 | Preço à vista / a prazo | Preço de venda |
 | Estoque mínimo | Quantidade que serve de alerta de reposição |
 
-**Achar produtos sem peso:** na lista de Produtos, clique em **Filtros**, escolha **Sem peso (revenda)**, **Sem peso bruto** ou **Peso suspeito** e marque **Sim**. "Sem peso" vale só para produto de revenda; "suspeito" é peso acima de 1.000 kg ou bruto menor que o líquido.
+**Filtros prontos:** ao lado de **Filtros**, o botão **Rápidos** abre uma lista com **Sem peso (revenda)**, **Sem peso bruto**, **Peso suspeito**, **Abaixo do estoque mínimo** e **Inativos**. Escolha um e a lista mostra só esses produtos (a barra de baixo diz qual filtro está ligado); **Mostrar todos** volta à lista normal.
+
+**Montar o seu próprio filtro de peso:** em **Filtros**, escolha **Sem peso (revenda)**, **Sem peso bruto** ou **Peso suspeito** e marque **Sim**. "Sem peso" vale só para produto de revenda; "suspeito" é peso acima de 1.000 kg ou bruto menor que o líquido.
 
 3. Clique em **Salvar**.
 
