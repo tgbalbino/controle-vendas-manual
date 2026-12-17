@@ -26,7 +26,7 @@ Menu **Cadastros > Produto > Produtos** (atalho `F2`).
 | Campo | O que informar |
 |---|---|
 | Código Livre | Código seu, se a loja usar (opcional) |
-| Cód. Barras | O código impresso na embalagem |
+| Cód. Barras | O código impresso na embalagem (8, 12, 13 ou 14 dígitos). Para emitir NF-e ele precisa estar correto: se o produto não tem código de barras, deixe em branco, pois um código interno aqui faz a nota ser recusada |
 | Descrição | Nome completo, com marca e tamanho: "CAFE TORRADO 500G" |
 | UN Compra / UN Venda | Unidade (UN, KG, L...) |
 | Preço de compra | Quanto você paga |
