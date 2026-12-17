@@ -14,6 +14,8 @@ Menu **Cadastros > Parcelamento**. É a **condição da venda a prazo**: quantas
 4. Confira com **Simular parcelas** antes de salvar.
 5. Salve.
 
+**Vários de uma vez.** Se a empresa vende de 1x até 18x, use o botão **Gerar em lote**: informe de quantas até quantas parcelas, os dias da primeira parcela, o intervalo e o modelo do nome (`{n}x` vira 1x, 2x, 3x...). A tela mostra a prévia; os nomes que já existem são ignorados.
+
 Precisa de outra condição? **Crie outra.** Não mude os prazos de uma que já foi usada: coloque a antiga como **Inativo**.
 
 ## Outros cadastros
