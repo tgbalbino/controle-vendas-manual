@@ -4,6 +4,14 @@
 
 As NF-e recebidas são as notas emitidas por fornecedores para a sua empresa. Elas podem aparecer antes de existir uma compra cadastrada. Consultar uma nota, baixar seu XML e lançar a compra são etapas diferentes de manifestar a operação.
 
+## Responsável técnico das notas emitidas
+
+Na **Configuração fiscal NF-e/NFC-e**, um administrador pode abrir **Responsável técnico** e cadastrar o CNPJ, o contato, o e-mail e o telefone com DDD do desenvolvedor do sistema para a empresa atual. Consulte o contador sobre a obrigatoriedade para a empresa e marque a opção correspondente. Os quatro campos são necessários quando houver cadastro; para removê-lo, use **Remover** e confirme.
+
+A configuração apresenta campos separados para os IDs de homologação e produção.
+
+Se a UF exigir CSRT, marque essa condição, informe os IDs de dois dígitos para homologação e produção e solicite ao administrador do servidor fiscal que cadastre os segredos correspondentes no próprio servidor. Cada ambiente usa seu próprio ID e segredo. Não informe o segredo nos campos de contato. Sem ele, o processador impede a assinatura e o envio. A configuração não habilita a produção fiscal.
+
 ## Consultar notas recebidas
 
 Abra **Operações > NF-e: documentos e envio** e escolha **Recebidas**. A aba **Emissão própria** continua reunindo as notas emitidas pela sua empresa.

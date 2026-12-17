@@ -30,9 +30,12 @@ Menu **Cadastros > Produto > Produtos** (atalho `F2`).
 | Descrição | Nome completo, com marca e tamanho: "CAFE TORRADO 500G" |
 | UN Compra / UN Venda | Unidade (UN, KG, L...) |
 | Preço de compra | Quanto você paga |
+| Peso líquido / Peso bruto | Peso de **uma unidade de venda**, em kg: o líquido é o produto sem embalagem e o bruto, com embalagem (o bruto não pode ser menor que o líquido). Passe o mouse sobre o campo para ver a explicação. Esses pesos serão a base do peso da NF-e e da carga do MDF-e |
 | Categoria | A categoria do produto |
 | Preço à vista / a prazo | Preço de venda |
 | Estoque mínimo | Quantidade que serve de alerta de reposição |
+
+**Achar produtos sem peso:** na lista de Produtos, clique em **Filtros**, escolha **Sem peso (revenda)**, **Sem peso bruto** ou **Peso suspeito** e marque **Sim**. "Sem peso" vale só para produto de revenda; "suspeito" é peso acima de 1.000 kg ou bruto menor que o líquido.
 
 3. Clique em **Salvar**.
 

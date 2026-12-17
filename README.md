@@ -57,6 +57,8 @@ Manual para quem está começando a usar o sistema. Esta **primeira parte** cobr
 | Orçamento (fazer orçamento, proposta de preço, cotação) | [Fazer um orçamento](18-orcamentos.md#fazer-um-orçamento) |
 | Transformar orçamento em venda | [Gerar a venda](18-orcamentos.md#gerar-a-venda) |
 | Imprimir, copiar ou cancelar orçamento | [Imprimir](18-orcamentos.md#imprimir) e [alterar, copiar e cancelar](18-orcamentos.md#alterar-copiar-e-cancelar) |
+| Lançar uma compra a partir do XML da nota do fornecedor | [Importar o XML de uma compra](20-importar-xml-de-compra.md) |
+| Ligar o código do produto do fornecedor ao meu produto | [Vincular os produtos](20-importar-xml-de-compra.md#vincular-os-produtos) |
 | Consultar NF-e de fornecedor e manifestar uma operação | [Notas recebidas e manifestação](17-notas-recebidas-e-manifestacao.md) |
 | MDF-e para entrega própria (manifesto da carga) | [MDF-e](16-mdfe-entrega-propria.md) |
 | Imprimir o DANFE de várias notas | [Imprimir o DANFE](16-mdfe-entrega-propria.md#imprimir-o-danfe-uma-ou-várias-notas) |
@@ -119,6 +121,7 @@ Manual para quem está começando a usar o sistema. Esta **primeira parte** cobr
 | 17 | [Notas recebidas e manifestação](17-notas-recebidas-e-manifestacao.md): consulta, pendências e decisões do destinatário | Fiscal |
 | 18 | [Orçamentos](18-orcamentos.md): proposta de preço, pagamento combinado e geração da venda | Vendedor e caixa |
 | 19 | [Preços](19-tabelas-de-preco.md): tabelas, promoção, preço por cidade e desconto máximo | Gerente |
+| 20 | [Importar o XML de uma compra](20-importar-xml-de-compra.md): nota do fornecedor, vínculo dos produtos e entrada pendente | Compras |
 
 ## Ordem para colocar a loja para funcionar
 
