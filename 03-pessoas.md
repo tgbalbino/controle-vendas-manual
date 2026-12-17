@@ -20,7 +20,7 @@ Clientes, fornecedores, vendedores e transportadoras ficam **no mesmo cadastro**
 5. Para cliente, informe se quiser: **Categoria**, **Dia de pagamento** e **Limite** de crédito.
 6. Clique em **Salvar**.
 
-Na lista de pessoas, a coluna **Mecânico** mostra quem tem esse papel, e o filtro **Mecânico/Técnico** (botão **Filtros**) lista só essas pessoas.
+Na lista de pessoas, as colunas **Mecânico** e **Transportador** mostram quem tem cada papel. Ao abrir Pessoas, a tela de escolha da visão tem um cartão **Mecânicos** (atalho **Alt+M**), e o filtro **Mecânico/Técnico** ou **Transportadora** (botão **Filtros**) lista só essas pessoas.
 
 Se faltar algo, o sistema mostra a lista completa:
 
