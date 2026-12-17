@@ -33,6 +33,7 @@ Se faltar algo, o sistema mostra a lista completa:
 | Observações | Anotações sobre a pessoa |
 | Histórico da Pessoa | Movimentos já feitos |
 | Endereços de entrega | Outros endereços do mesmo cliente |
+| Transporte (só cliente já salvo) | Transporte padrão das notas de venda: modalidade, transportadora, veículo e espécie/marca dos volumes. O rascunho da NF-e já nasce com esses dados quando a venda não informa frete. Se houver espécie ou marca, vem um volume com quantidade 1 e pesos zerados para ajustar. A transportadora e o veículo precisam estar cadastrados antes |
 | Comissões (só vendedor, para quem tem acesso ao financeiro) | Consulta das comissões processadas do vendedor |
 
 ## Comissões do vendedor
