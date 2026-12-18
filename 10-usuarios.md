@@ -77,6 +77,8 @@ Menu **Cadastros > Meu perfil** (para quem tem acesso ao menu Cadastros).
 
 Informe a senha atual, a nova duas vezes e clique em **Salvar nova senha**.
 
+Para conferir o que digitou, clique no **olho** ao lado de **Senha atual** ou de **Nova senha**; clique de novo para voltar a esconder (a senha também volta a ficar oculta sozinha depois de alguns segundos). O campo **Confirmar nova senha** não tem olho.
+
 ## 5. Esqueceu a senha
 
 O administrador seleciona o usuário na lista e clica em **Resetar senha**. O sistema gera um **código temporário**, válido por **1 hora**, mostrado na tela ou enviado ao e-mail já confirmado. A pessoa entra com o código e cria a nova senha.
