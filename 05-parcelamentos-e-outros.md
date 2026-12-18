@@ -6,6 +6,10 @@
 
 Menu **Cadastros > Parcelamento**. É a **condição da venda a prazo**: quantas parcelas e em quantos dias vence cada uma.
 
+A lista mostra, para cada condição: o **código**, a **descrição**, o **número de parcelas**, os **prazos em dias** (por exemplo `30/60/90`), se usa o **dia do cliente**, se o **prazo é cumulativo**, **quantas vendas usam** a condição e se está **ativa**. Use a coluna de vendas para decidir se pode excluir (só as que nunca foram usadas) ou se é melhor deixar **Inativo**.
+
+![Lista de parcelamentos](img/19b-parcelamento-lista.png)
+
 ![Cadastro de parcelamento](img/19-parcelamento.png)
 
 1. Clique em **Novo** e dê um nome claro, que diga os prazos: "30/60/90" ou "ENTRADA + 2".
