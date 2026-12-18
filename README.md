@@ -8,6 +8,8 @@ Manual para quem está começando a usar o sistema. Esta **primeira parte** cobr
 
 ## Como faço para...
 
+Passo a passo curto das tarefas do dia a dia: [**Como fazer**](21-como-fazer.md). Dúvidas e mensagens comuns: [**Perguntas frequentes**](22-perguntas-frequentes.md).
+
 **Achar um assunto:** nesta página, tecle `Ctrl+F` e digite uma palavra, como *cancelar*, *recibo* ou *senha*. No celular, use **Localizar na página** do navegador.
 
 ### Cadastros e estoque
@@ -122,6 +124,8 @@ Manual para quem está começando a usar o sistema. Esta **primeira parte** cobr
 | 18 | [Orçamentos](18-orcamentos.md): proposta de preço, pagamento combinado e geração da venda | Vendedor e caixa |
 | 19 | [Preços](19-tabelas-de-preco.md): tabelas, promoção, preço por cidade e desconto máximo | Gerente |
 | 20 | [Importar o XML de uma compra](20-importar-xml-de-compra.md): nota do fornecedor, vínculo dos produtos e entrada pendente | Compras |
+| 21 | [**Como fazer: passo a passo rápido**](21-como-fazer.md): cadastrar cliente, vender, receber, pagar, fechar o dia | Todos |
+| 22 | [**Perguntas frequentes**](22-perguntas-frequentes.md): dúvidas comuns por assunto | Todos |
 
 ## Ordem para colocar a loja para funcionar
 

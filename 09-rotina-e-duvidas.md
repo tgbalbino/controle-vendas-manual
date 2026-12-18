@@ -33,6 +33,8 @@
 
 ## Dúvidas frequentes
 
+Há mais perguntas, por assunto, em [Perguntas frequentes](22-perguntas-frequentes.md).
+
 **Não consigo excluir um cliente ou produto.**
 Ele já tem história. [Desative](02-regras-dos-cadastros.md) em vez de excluir.
 
