@@ -169,14 +169,19 @@ A liberação fica registrada em **Relatórios e análises > Cliente > Liberaç�
 
 #### Aviso de preço a prazo
 
-O produto pode ter um preço à vista e um preço a prazo (mais alto). Quando a loja liga o aviso, ao finalizar uma venda com **Duplicata** ou **Cheque** o sistema confere os itens: se algum estiver com preço **abaixo do preço a prazo** do produto, mostra a lista (produto, preço lançado e preço a prazo) e pergunta **Deseja continuar assim mesmo?**.
+O produto pode ter um preço à vista e um preço a prazo (mais alto). Quando a loja liga a opção, ao finalizar uma venda com **Duplicata** ou **Cheque** o sistema confere os itens: se algum estiver com preço **abaixo do preço a prazo** do produto, mostra a lista (produto, preço lançado e preço a prazo).
 
-- **Sim** finaliza a venda normalmente. O aviso **não bloqueia**: a venda continua possível do jeito que a loja já fazia.
-- **Não** volta para a venda. Clique em **Salvar** (`F7`), corrija o preço do item e finalize de novo.
+A opção tem três níveis:
 
-O aviso só vale para produtos que têm o preço a prazo **diferente** do preço à vista. Venda só em dinheiro, Pix ou cartão não é avisada.
+- **Não** (padrão): não confere nada. A venda segue como sempre.
+- **Confirma**: mostra a lista e pergunta **Deseja continuar assim mesmo?**. **Sim** finaliza a venda normalmente; **Não** volta para a venda (clique em **Salvar** (`F7`), corrija o preço do item e finalize de novo).
+- **Bloqueia**: mostra a lista e **não deixa finalizar**. Corrija o preço do item ou o acerto (por exemplo, passe o valor para dinheiro ou Pix) e finalize de novo.
 
-Para ligar ou desligar: **Administração > Configuração** (senha do administrador), aba **Administrador**, opção **Avisar venda a prazo com preço a vista (item)**. A opção já vem em **Não**.
+A conferência só vale para produtos que têm o preço a prazo **diferente** do preço à vista. Venda só em dinheiro, Pix ou cartão não é avisada nem bloqueada.
+
+No aplicativo do vendedor a regra é a mesma: ao salvar o pedido, se o acerto tiver duplicata ou cheque e houver item abaixo do preço a prazo, o aplicativo **pergunta** (Confirma) ou **não deixa salvar** (Bloqueia). A opção chega ao aplicativo na sincronização e passa a valer na próxima vez que o vendedor entra.
+
+Para escolher o nível: **Administração > Configuração** (senha do administrador), aba **Administrador**, opção **Venda a prazo com preço a vista (item)**. A opção já vem em **Não**.
 
 ![Aviso de preço a prazo na configuração](img/126-config-aviso-preco-prazo.png)
 
