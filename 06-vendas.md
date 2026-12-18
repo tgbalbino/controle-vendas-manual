@@ -178,6 +178,8 @@ O aviso só vale para produtos que têm o preço a prazo **diferente** do preço
 
 Para ligar ou desligar: **Administração > Configuração** (senha do administrador), aba **Administrador**, opção **Avisar venda a prazo com preço a vista (item)**. A opção já vem em **Não**.
 
+![Aviso de preço a prazo na configuração](img/126-config-aviso-preco-prazo.png)
+
 ## Impressão
 
 ### Ao finalizar
