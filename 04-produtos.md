@@ -37,6 +37,8 @@ Menu **Cadastros > Produto > Produtos** (atalho `F2`).
 
 **Filtros prontos:** ao lado de **Filtros**, o botão **Rápidos** abre uma lista com **Sem peso (revenda)**, **Sem peso bruto**, **Peso suspeito**, **Abaixo do estoque mínimo** e **Inativos**. Escolha um e a lista mostra só esses produtos (a barra de baixo diz qual filtro está ligado); **Mostrar todos** volta à lista normal.
 
+**Lista em papel dos produtos sem peso:** no mesmo botão **Rápidos**, a opção **Imprimir lista de peso** tem **Sem peso (revenda)**, **Sem peso bruto** e **Peso suspeito**. Escolha uma e o sistema mostra a prévia (ou manda para a impressora, conforme a configuração de impressão): código, produto, categoria, unidade e os pesos, com o total de produtos no alto de cada página. A lista impressa traz os mesmos produtos que a tela mostra com aquele filtro.
+
 **Montar o seu próprio filtro de peso:** em **Filtros**, escolha **Sem peso (revenda)**, **Sem peso bruto** ou **Peso suspeito** e marque **Sim**. "Sem peso" vale só para produto de revenda; "suspeito" é peso acima de 1.000 kg ou bruto menor que o líquido.
 
 3. Clique em **Salvar**.
