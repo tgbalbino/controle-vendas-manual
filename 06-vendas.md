@@ -167,6 +167,17 @@ Escolha o **motivo**, escreva a observação se pedida e use `F1` para informar 
 
 A liberação fica registrada em **Relatórios e análises > Cliente > Liberações de cliente**.
 
+#### Aviso de preço a prazo
+
+O produto pode ter um preço à vista e um preço a prazo (mais alto). Quando a loja liga o aviso, ao finalizar uma venda com **Duplicata** ou **Cheque** o sistema confere os itens: se algum estiver com preço **abaixo do preço a prazo** do produto, mostra a lista (produto, preço lançado e preço a prazo) e pergunta **Deseja continuar assim mesmo?**.
+
+- **Sim** finaliza a venda normalmente. O aviso **não bloqueia**: a venda continua possível do jeito que a loja já fazia.
+- **Não** volta para a venda. Clique em **Salvar** (`F7`), corrija o preço do item e finalize de novo.
+
+O aviso só vale para produtos que têm o preço a prazo **diferente** do preço à vista. Venda só em dinheiro, Pix ou cartão não é avisada.
+
+Para ligar ou desligar: **Administração > Configuração** (senha do administrador), aba **Administrador**, opção **Avisar venda a prazo com preço a vista (item)**. A opção já vem em **Não**.
+
 ## Impressão
 
 ### Ao finalizar
