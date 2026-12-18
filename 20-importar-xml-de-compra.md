@@ -19,6 +19,8 @@ Importante:
 
 ## Passo a passo
 
+![Importação de XML com a nota lida](img/120-xml-importacao-carregada.png)
+
 1. Clique em **Selecionar XML...** e escolha o arquivo.
 2. Confira o emitente, o número, o valor e a situação da nota. Os avisos e erros aparecem na caixa abaixo da lista.
 3. Se o fornecedor não estiver cadastrado, resolva em [Fornecedor da nota](#fornecedor-da-nota).
@@ -41,17 +43,25 @@ Nada é cadastrado sem a sua confirmação. Se a cidade do emitente não existir
 
 ## Vincular os produtos
 
+![Escolha do produto](img/121-xml-vincular-produto.png)
+
 Cada linha da nota tem o **código do produto no fornecedor**. O sistema procura um produto que já esteja ligado a esse código para aquele fornecedor. Se não achar, usa o código de barras (GTIN) apenas como sugestão, e só quando existe um único produto com ele.
 
 Para os itens **Pendentes de vínculo**: selecione a linha, clique em **Vincular produto...** e escolha o produto. A compra pode ser em uma unidade e a venda e o estoque em outra. O sistema compara a unidade da nota com a **UN - Venda** do produto, que é a do estoque. Se forem diferentes (por exemplo, a nota vem em **CX** e o estoque é em **UN**), o sistema pergunta o **fator**: quantas unidades do estoque tem cada unidade da nota. A coluna **Qtd. entrada** mostra a quantidade já convertida. Use **Alterar fator...** para corrigir.
 
+![Fator de conversão: a nota vem em CX e o estoque é em UN](img/122-xml-fator-conversao.png)
+
 Se o produto **ainda não existe**, selecione a linha e clique em **Cadastrar produto...**. O cadastro abre já em inclusão, com descrição, unidade, código de barras (quando a nota informa), custo e fornecedor vindos do XML. Complete o que faltar (categoria, preço de venda etc.) e salve: o item fica vinculado ao produto novo e o NCM, o CEST e o GTIN da nota vão para a aba Fiscal do produto. Se fechar o cadastro sem salvar, nada muda.
+
+![Cadastro de produto aberto com os dados do item do XML](img/123-xml-cadastrar-produto.png)
+
+![Itens vinculados, com o fator e a quantidade já convertida](img/124-xml-itens-vinculados.png)
 
 Com **Memorizar código, unidade e fator no cadastro do fornecedor** marcado, a ligação fica guardada e a próxima nota desse fornecedor já vem vinculada.
 
-Produto que ainda não existe: cadastre-o primeiro (menu Produtos) e depois volte a esta tela.
-
 ## Depois de gerar a entrada
+
+![Entrada pendente gerada pelo XML](img/125-xml-entrada-pendente.png)
 
 - A entrada abre com fornecedor, número, série, emissão, itens, descontos e frete da nota. O **valor total** deve ser igual ao valor da nota.
 - Informe o pagamento (as parcelas do XML são só conferência) e **finalize** quando estiver certo. Só então o estoque aumenta.

@@ -211,6 +211,7 @@ A lista abre pedindo um filtro. Escolha o campo, a condição, o valor e clique 
 
 - Dá para filtrar por número, data, cliente, condição de pagamento, desconto e outros.
 - **Adicionar critério** combina filtros. No alto, escolha se a venda deve atender **todos** (E) ou **qualquer um** (OU).
+- **Últimos 30 dias** (ou **Ctrl+3**) filtra pela data de hoje e dos 29 dias anteriores, sem precisar informar datas, e já aplica. O filtro salvo se atualiza sozinho: ao reabrir a lista em outro dia, ela mostra os 30 dias até aquele dia. A lista de compras tem a mesma opção.
 - **Limpar** apaga os critérios.
 
 Botões da lista: nova venda, ver a venda selecionada, **copiar**, **cancelar**, imprimir, filtrar e sair. Role a lista para a direita para ver forma de pagamento, observação, vendedor e usuário.
