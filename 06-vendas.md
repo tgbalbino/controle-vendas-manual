@@ -322,5 +322,5 @@ Faça nesta ordem:
 | "Informe as parcelas antes de confirmar" | Clique no ícone de lista da duplicata e processe |
 | "O total das duplicatas não bate..." | Processe as parcelas de novo |
 | "Salve a saída antes de gerar o QR code Pix" | Salve a venda e abra os acertos |
-| "Existem notas que já foram baixadas..." | [Estorne o recebimento](#quando-o-sistema-não-deixa-cancelar) |
+| "Esta venda tem parcelas já baixadas (recebidas)..." | [Estorne o recebimento](#quando-o-sistema-não-deixa-cancelar) |
 | "Já há um lançamento aberto" | Feche a aba da outra venda |
