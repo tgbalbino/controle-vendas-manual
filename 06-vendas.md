@@ -287,6 +287,8 @@ Confirme. O sistema cancela a venda e as duplicatas dela, devolve os produtos ao
 
 A venda **não desaparece**: fica como **Cancelada**, com o motivo registrado. Se o cliente pagou em dinheiro, cartão ou Pix, **a devolução do dinheiro é feita por você**: o sistema só registra.
 
+**Venda ainda aberta** (guardada para depois, sem finalizar) também se cancela assim, pela lixeira: o sistema pede o motivo, confirma e a venda passa a **Cancelada**. Como o estoque e o financeiro ainda não tinham sido movimentados, nada é devolvido nem estornado, e o prazo de 5 dias não vale para ela.
+
 ### Quando o sistema não deixa cancelar
 
 **Venda com NF-e emitida:** antes de pedir o motivo, o sistema avisa e mostra o caminho. Se a nota foi autorizada há menos de 24 horas, cancele primeiro a NF-e (Operações > NF-e), espere a SEFAZ aceitar e só então cancele a venda; o aviso oferece abrir a lista de NF-e. Passado o prazo da nota, a venda não pode mais ser cancelada: o aviso oferece abrir a devolução de venda. Se a nota ainda está em andamento na SEFAZ, aguarde o retorno e tente de novo.

@@ -17,7 +17,7 @@ Clientes, fornecedores, vendedores e transportadoras ficam **no mesmo cadastro**
 
 3. Preencha nome, CPF/CNPJ, telefones e endereço. No campo **CEP**, a tecla `F2` consulta o endereço. Sem número, use o botão **S/N**.
 4. Em **Papéis**, marque ao menos um: **É Cliente**, **É Fornecedor**, **É Vendedor**, **É Transportadora** ou **É Mecânico/Técnico** (quem executa o serviço da Ordem de Serviço sem vender).
-5. Para cliente, informe se quiser: **Categoria**, **Dia de pagamento** e **Limite** de crédito.
+5. Para cliente, informe se quiser: **Categoria**, **Dia de pagamento** e **Limite** de crédito (passe o mouse sobre os campos para ver uma explicação de cada um).
 6. Clique em **Salvar**.
 
 Na lista de pessoas, as colunas **Mecânico** e **Transportador** mostram quem tem cada papel. Ao abrir Pessoas, a tela de escolha da visão tem um cartão **Mecânicos** (atalho **Alt+M**), e o filtro **Mecânico/Técnico** ou **Transportadora** (botão **Filtros**) lista só essas pessoas.
