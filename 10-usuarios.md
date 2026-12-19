@@ -81,7 +81,7 @@ Para conferir o que digitou, clique no **olho** ao lado de **Senha atual** ou de
 
 ## 5. Esqueceu a senha
 
-O administrador seleciona o usuário na lista e clica em **Resetar senha**. O sistema gera um **código temporário**, válido por **1 hora**, mostrado na tela ou enviado ao e-mail já confirmado. A pessoa entra com o código e cria a nova senha.
+O administrador seleciona o usuário na lista e clica no botão com o desenho de uma **chave** (dica **Resetar senha**), na barra de cima. O sistema gera um **código temporário**, válido por **1 hora**, mostrado na tela ou enviado ao e-mail já confirmado. A pessoa entra com o código e cria a nova senha.
 
 ![Código temporário](img/57-reset-senha.png)
 

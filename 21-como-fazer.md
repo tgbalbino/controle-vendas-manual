@@ -14,7 +14,7 @@ Menu **Cadastros > Pessoa > Pessoas** (atalho `F1`).
 
 1. **Pesquise antes** pelo nome ou CPF/CNPJ, para não duplicar.
 2. Clique em **Novo**.
-3. Preencha nome, CPF/CNPJ, telefones e endereço (no **CEP**, `F2` consulta o endereço).
+3. Informe primeiro o **CNPJ / CPF** (o sistema avisa se já existir); depois nome, telefones e endereço (no **CEP**, `F2` consulta o endereço).
 4. Em **Papéis**, marque **É Cliente**.
 5. Se quiser, informe **Categoria**, **Dia de pagamento** e **Limite** de crédito.
 6. Clique em **Salvar**.
