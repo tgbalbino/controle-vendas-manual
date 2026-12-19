@@ -109,7 +109,7 @@ Para a loja em que **cada vendedor lança a própria venda no balcão**, crie um
 
 - Só os menus liberados: consultar preço e estoque (sem custo), vender, orçar e ver as **próprias** vendas.
 - Na venda e no orçamento o campo **Vendedor** já vem preenchido e não muda. Só se lança venda (não compra, ajuste ou transferência).
-- Não cancela venda, não vê custo, não vê os avisos da empresa nem os cartões do painel.
+- Não cancela venda, não vê custo, não exporta listas para Excel, não vê os avisos da empresa nem os cartões do painel.
 - Desconto acima do máximo continua pedindo a liberação de quem tem a senha.
 - Se o usuário não tiver vendedor ligado (ou o vendedor estiver inativo), ele entra e consulta, mas **não consegue gravar venda**: o sistema explica o motivo.
 
