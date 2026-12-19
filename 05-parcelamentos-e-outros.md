@@ -24,6 +24,18 @@ A lista mostra, para cada condição: o **código**, a **descrição**, o **núm
 
 Precisa de outra condição? **Crie outra.** Não mude os prazos de uma que já foi usada: coloque a antiga como **Inativo**.
 
+## Parcelamento no aplicativo do vendedor
+
+Depois de **exportar** (integração com o aplicativo) e de o vendedor **sincronizar**, os parcelamentos ativos e os feriados chegam ao aparelho.
+
+- No pedido, ao acertar em **Duplicata**, o vendedor escolhe o **Parcelamento**. A lista traz os da forma de pagamento do pedido e os que não têm forma vinculada.
+- Os vencimentos saem pela mesma regra da venda: prazos, dia de pagamento do cliente, domingos e feriados.
+- **Manual** (informar os vencimentos) continua disponível, como antes. Sem parcelamento cadastrado, a tela do aplicativo não muda.
+- Ao **importar** o pedido, a venda guarda o parcelamento escolhido. Os vencimentos do aplicativo são mantidos.
+- Se eles forem diferentes do que o sistema calcula (por exemplo, um feriado cadastrado depois da última sincronização), o resumo da importação mostra **"Importado, mas confira os vencimentos do parcelamento"**, com as duas listas. O pedido entra do mesmo jeito: confira e, se precisar, ajuste no contas a receber.
+
+No **portal ComVenda**, em **Pedidos**, o detalhe do pedido mostra o **Pagamento**: forma de pagamento, parcelamento, valores do acerto e as duplicatas.
+
 ## Outros cadastros
 
 | Cadastro | Menu | Observação |

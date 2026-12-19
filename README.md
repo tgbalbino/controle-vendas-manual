@@ -35,6 +35,7 @@ Passo a passo curto das tarefas do dia a dia: [**Como fazer**](21-como-fazer.md)
 | Peça usada em ordem de serviço, peça reservada, cancelar OS | [Peças da OS](12-estoque-e-precos.md#peças-da-ordem-de-serviço) |
 | Saber por que o saldo de um produto está assim (administrador) | [Rastro do produto](12-estoque-e-precos.md#por-que-o-saldo-de-um-produto-está-assim-administrador) |
 | Parcelamento (condição de pagamento, prazos) | [Parcelamento](05-parcelamentos-e-outros.md#parcelamento) |
+| Usar o parcelamento no aplicativo do vendedor | [Parcelamento no aplicativo](05-parcelamentos-e-outros.md#parcelamento-no-aplicativo-do-vendedor) |
 | Categoria de despesa ou receita (plano de contas) | [Cadastros financeiros](11-cadastros-financeiros.md#criar-uma-categoria) |
 | Completar plano de contas e conta em lançamentos antigos | [Cadastros financeiros](11-cadastros-financeiros.md#preencher-lançamentos-antigos) |
 
