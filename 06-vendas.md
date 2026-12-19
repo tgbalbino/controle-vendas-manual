@@ -119,6 +119,8 @@ Na lista de **Notas fiscais**, a coluna **Valor (R$)** e os cartões mostram o t
 
 Para emitir NF-e por uma empresa **MEI (CRT 4)**, configure o CSOSN e o CFOP aplicáveis em **Cadastros > Impostos e regras fiscais**. Se aparecer um aviso de incompatibilidade, confira o código com a contabilidade. Corrija a regra e recalcule o rascunho da nota antes de tentar o envio novamente.
 
+**Virada do ano:** o rascunho de uma venda calculado em um ano anterior não é enviado, porque os impostos podem ter mudado. Use **Recalcular impostos** no rascunho (ou **Refazer rascunhos** no envio em lote) e envie de novo. A devolução não muda: ela repete os impostos da nota original.
+
 ![Exemplo recusado para MEI com CSOSN 103 informado](img/24f-regra-nfe-mei.png)
 
 Ao gerar a NF-e de devolução de venda, o sistema recupera os encargos cobrados da nota original autorizada e usa a proporção dos itens devolvidos. O acerto da devolução segue as regras de abatimento e crédito da operação.
@@ -166,6 +168,10 @@ Quando a loja define um **desconto máximo**, a venda com algum item acima dele 
 Escolha o **motivo**, escreva a observação se pedida e use `F1` para informar a senha de liberação. `Esc` cancela: a venda não é finalizada. Para corrigir o preço, clique em **Salvar** (`F7`), altere o item e finalize de novo.
 
 A liberação fica registrada em **Relatórios e análises > Cliente > Liberações de cliente**.
+
+#### Aviso de pouco lucro
+
+Quando o lucro da venda (preço vendido menos o custo dos produtos) fica **abaixo de 10%**, o sistema pergunta se deseja continuar, mostrando a margem. **Sim** finaliza a venda; **Não** volta para a venda. O vendedor de balcão vê apenas que o preço está abaixo do recomendado, sem o percentual.
 
 #### Aviso de preço a prazo
 
