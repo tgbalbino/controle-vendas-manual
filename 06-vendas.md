@@ -117,7 +117,9 @@ Na lista de **Notas fiscais**, a coluna **Valor (R$)** e os cartões mostram o t
 
 ![Total fiscal na grade e nos cartoes de Notas fiscais](img/24e-nfe-total-fiscal.png)
 
-Para emitir NF-e por uma empresa **MEI (CRT 4)**, configure o CSOSN e o CFOP aplicáveis em **Cadastros > Impostos e regras fiscais**. Se aparecer um aviso de incompatibilidade, confira o código com a contabilidade. Corrija a regra e recalcule o rascunho da nota antes de tentar o envio novamente.
+Para emitir NF-e por uma empresa **MEI (CRT 4)**, configure o CSOSN e o CFOP aplicáveis em **Cadastros > Impostos e regras fiscais**. Se aparecer um aviso de incompatibilidade, confira o código com a contabilidade. Corrija a regra e recalcule o rascunho da nota antes de tentar o envio novamente. Na aba **Regras por UF / CFOP**, os botões de edição, nova regra e simulação ficam abaixo do filtro de perfis.
+
+![Botões abaixo do filtro de perfis na aba de regras fiscais](img/cve01020-regras-fiscais.png)
 
 **Virada do ano:** o rascunho de uma venda calculado em um ano anterior não é enviado, porque os impostos podem ter mudado. Use **Recalcular impostos** no rascunho (ou **Refazer rascunhos** no envio em lote) e envie de novo. A devolução não muda: ela repete os impostos da nota original.
 

@@ -12,7 +12,7 @@ A lista mostra, para cada condição: o **código**, a **descrição**, o **núm
 
 ![Cadastro de parcelamento](img/19-parcelamento.png)
 
-1. Clique em **Novo** e dê um nome claro, que diga os prazos: "30/60/90" ou "ENTRADA + 2".
+1. Clique em **Novo** e dê um nome claro, que diga os prazos: "30/60/90" ou "ENTRADA + 2". O cursor já aparece na descrição ao incluir ou alterar.
 2. Informe o **número de parcelas** e como os prazos são contados.
 3. Preencha os dias de cada parcela (o botão **Preencher prazos** ajuda).
 4. Confira com **Simular parcelas** antes de salvar.
