@@ -119,7 +119,7 @@ O administrador pode definir, em **Administração > Configuração > aba Admini
 
 ### Validade dos produtos e aviso de vencimento
 
-Na compra, ao incluir ou alterar um item, marque **Validade** e informe a data de vencimento do lote (se a data já passou, o sistema pergunta antes de aceitar). A data aparece na coluna **Validade** da lista de itens da compra.
+Na compra, ao incluir ou alterar um item, marque **Validade** e informe a data de vencimento do lote (se a data já passou, o sistema pergunta antes de aceitar). A data aparece na coluna **Validade** da lista de itens da compra e também na coluna **Validade** da impressão da compra.
 
 O sino de avisos mostra a linha **Produtos vencendo ou vencidos**. Clique nela para abrir a lista: produto, validade, dias que faltam (negativo = já venceu), quantidade estimada daquele lote e saldo atual. Vencidos aparecem em vermelho e os que vencem em até 7 dias, em laranja. Para tirar do estoque o que venceu, use a baixa de estoque com o motivo de vencimento.
 
