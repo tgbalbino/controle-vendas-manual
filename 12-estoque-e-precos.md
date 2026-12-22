@@ -117,6 +117,16 @@ Em **Relatórios e análises > Saídas por tipo**, informe o período e imprima.
 
 O administrador pode definir, em **Administração > Configuração > aba Administrador**, o campo **Bonificação/baixa com senha a partir de (R$)**. Com valor maior que zero, a bonificação e a baixa de estoque cujo total chegue a esse valor só finalizam depois de informar o **motivo** e a **senha de liberação**; o registro fica na consulta de liberações (tipo *Bonificação ou baixa*). Com **0** (padrão) não pede senha. Bonificar para um cliente **bloqueado** também pede a liberação, como na venda.
 
+### Validade dos produtos e aviso de vencimento
+
+Na compra, ao incluir ou alterar um item, marque **Validade** e informe a data de vencimento do lote (se a data já passou, o sistema pergunta antes de aceitar). A data aparece na coluna **Validade** da lista de itens da compra.
+
+O sino de avisos mostra a linha **Produtos vencendo ou vencidos**. Clique nela para abrir a lista: produto, validade, dias que faltam (negativo = já venceu), quantidade estimada daquele lote e saldo atual. Vencidos aparecem em vermelho e os que vencem em até 7 dias, em laranja. Para tirar do estoque o que venceu, use a baixa de estoque com o motivo de vencimento.
+
+Quantos dias de antecedência avisar fica em **Administração > Configuração do sistema > aba Administrador > Avisar produtos que vencem em (dias)** (padrão 30; 0 desliga o aviso).
+
+**Atenção: é uma estimativa.** O sistema não sabe de qual lote saiu cada venda. Ele considera que o saldo atual é das compras mais recentes e que se vende primeiro o lote mais antigo. Confira as prateleiras antes de dar baixa.
+
 ## Estoque inicial e acertos
 
 Antes do primeiro dia, o estoque de cada produto precisa ser carregado. Nesta primeira etapa, isso é feito **junto com o suporte**: leve a contagem das prateleiras anotada (produto e quantidade).
