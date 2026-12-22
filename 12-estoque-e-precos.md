@@ -52,6 +52,8 @@ Tabelas de preço, promoção, preço por cidade e desconto máximo estão em [P
 | Venda **finalizada** | Baixa |
 | Venda **cancelada** | Volta |
 | Venda apenas **aberta** | Não muda |
+| **Baixa de estoque** finalizada (perda, vencimento, avaria) | Baixa |
+| Bonificação finalizada | Baixa (não conta como venda nos gráficos nem no fechamento do vendedor) |
 | Lançamento financeiro avulso | Não muda |
 | Peça lançada em ordem de serviço | Não muda até a OS ser concluída. Com a [baixa pela OS](#peças-da-ordem-de-serviço) ligada, baixa na hora |
 
@@ -93,6 +95,27 @@ Com a opção ligada:
 - Depois da saída a quantidade carregada não pode ser alterada: cancele o romaneio e faça outro.
 
 O **Rastro do produto** mostra a carga, o retorno e o estorno de cada romaneio. A diferença (carregado menos retornado menos vendido) fica registrada como pendente até alguém explicar o motivo.
+
+## Baixa de estoque: perda, vencimento, avaria
+
+Para tirar do estoque um produto que não foi vendido (vencido, quebrado, furtado, consumido na loja ou dado como amostra), use **Operações > Saídas > Outras Saídas**:
+
+1. Clique em **Novo** e, em **Tipo**, escolha **Baixa de estoque**. O campo **Empresa** é a sua própria empresa e o vendedor é o vendedor padrão.
+2. Inclua os produtos e as quantidades.
+3. Ao salvar, o sistema pede o **motivo** (produto vencido ou estragado, avaria ou quebra, furto ou extravio, consumo interno, doação ou amostra). Sem motivo a baixa não é gravada.
+4. Finalize. O estoque baixa na hora e a baixa **não entra** nos números de venda.
+
+No **Totalizador de Saídas por tipo**, as baixas aparecem separadas por motivo. O custo das peças perdidas em uma OS é gravado ao marcar a perda. Perdas antigas sem custo registrado aparecem como custo incompleto.
+
+Os motivos podem ser ampliados em **Cadastro > Motivos de estorno**, na rotina *Baixa de estoque*. No relatório de vendas, o filtro **Tipo de saída** tem a opção *Baixa de estoque*.
+
+### Quanto custaram as perdas e bonificações
+
+Em **Relatórios e análises > Saídas por tipo**, informe o período e imprima. Cada tipo (venda, bonificação, ajuste, baixa de estoque...) mostra a quantidade, o valor e o **custo** (quantidade vezes o custo do produto no dia em que o documento foi finalizado). A baixa de estoque aparece uma linha por motivo, e as peças de ordem de serviço cancelada que não voltaram ao estoque entram como *Perda em OS*. Documentos antigos sem custo gravado deixam o tipo marcado como *(custo incompleto)*: o custo mostrado é só o dos documentos que o têm.
+
+### Senha para bonificar ou baixar valores altos
+
+O administrador pode definir, em **Administração > Configuração > aba Administrador**, o campo **Bonificação/baixa com senha a partir de (R$)**. Com valor maior que zero, a bonificação e a baixa de estoque cujo total chegue a esse valor só finalizam depois de informar o **motivo** e a **senha de liberação**; o registro fica na consulta de liberações (tipo *Bonificação ou baixa*). Com **0** (padrão) não pede senha. Bonificar para um cliente **bloqueado** também pede a liberação, como na venda.
 
 ## Estoque inicial e acertos
 
