@@ -103,7 +103,7 @@ Para tirar do estoque um produto que não foi vendido (vencido, quebrado, furtad
 1. Clique em **Novo** e, em **Tipo**, escolha **Baixa de estoque**. O campo **Empresa** é a sua própria empresa e o vendedor é o vendedor padrão.
 2. Inclua os produtos e as quantidades.
 3. Ao salvar, o sistema pede o **motivo** (produto vencido ou estragado, avaria ou quebra, furto ou extravio, consumo interno, doação ou amostra). Sem motivo a baixa não é gravada.
-4. Finalize. O estoque baixa na hora e a baixa **não entra** nos números de venda.
+4. Finalize. O estoque baixa na hora e a baixa **não entra** nos números de venda. O motivo sai impresso no campo **Observação** do comprovante.
 
 No **Totalizador de Saídas por tipo**, as baixas aparecem separadas por motivo. O custo das peças perdidas em uma OS é gravado ao marcar a perda. Perdas antigas sem custo registrado aparecem como custo incompleto.
 
