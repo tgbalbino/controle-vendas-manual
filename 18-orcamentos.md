@@ -41,7 +41,7 @@ Clique em **Novo** (+).
 
 1. Informe o **cliente** (`F1`) e o **vendedor** (`F2`), como na venda.
 2. Confira a **data** e a **validade**. A validade já vem sugerida; pode ser alterada, mas não pode ser anterior à data.
-3. Inclua os **produtos** no **+** ao lado da lista, como na [venda](06-vendas.md#passo-2-produtos-e-descontos). O desconto pode ser por produto ou no total (**Desc. no total**).
+3. Inclua os **produtos** no **+** ao lado da lista, como na [venda](06-vendas.md#passo-2-produtos-e-descontos). O desconto pode ser por produto ou no total (**Desc. no total**). Produto **inativo** não entra: o sistema avisa e limpa o campo.
 4. Informe o **pagamento** (`F8` ou o botão verde ao lado do campo). Veja a seguir.
 5. Se precisar, escreva a **observação**, que sai na impressão.
 6. Salve com o **✓** (`F7`).

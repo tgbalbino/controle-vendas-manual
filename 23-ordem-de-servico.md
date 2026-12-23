@@ -92,7 +92,7 @@ Na parte de baixo da tela há as abas **Serviços** e **Peças**. Para lançar *
 
 **Serviços:** os botões ao lado da lista são **Incluir**, **Alterar**, **Excluir** e **Lançar horas** do serviço selecionado. Cada serviço tem o seu **mecânico**, a quantidade, o valor e o desconto. As horas lançadas servem só para acompanhamento: não mudam o valor.
 
-**Peças:** escolha o produto, a quantidade e o valor, como na [venda](06-vendas.md#passo-2-produtos-e-descontos). Se a loja deixou ligada a baixa de estoque pela OS, veja a marcação **Peça aplicada** em [Peças da ordem de serviço](12-estoque-e-precos.md#peças-da-ordem-de-serviço).
+**Peças:** escolha o produto, a quantidade e o valor, como na [venda](06-vendas.md#passo-2-produtos-e-descontos). Se a loja deixou ligada a baixa de estoque pela OS, veja a marcação **Peça aplicada** em [Peças da ordem de serviço](12-estoque-e-precos.md#peças-da-ordem-de-serviço). Produto **inativo** não pode ser incluído.
 
 Em **Totalizadores**, o **Valor a Pagar** é a soma dos serviços e das peças, já com os descontos. A OS pode ser concluída só com peças, sem serviço.
 
