@@ -37,6 +37,9 @@ Passo a passo curto das tarefas do dia a dia: [**Como fazer**](21-como-fazer.md)
 | Cadastrar o equipamento do cliente (impressora, teclado, notebook), tipo de equipamento, número de série | [O ativo do cliente](23-ordem-de-servico.md#o-ativo-do-cliente-impressora-teclado-veículo) |
 | Imprimir a entrada da OS para o cliente assinar (problema relatado, data e hora) | [Entrada da OS](23-ordem-de-servico.md#entrada-da-os) |
 | Concluir a OS e receber do cliente | [Concluir a OS](23-ordem-de-servico.md#concluir-a-os-e-receber) |
+| Lançar uma compra de mercadoria (entrada manual), produtos e frete | [Lançar uma compra](24-entrada-de-mercadoria.md#lançar-uma-compra) |
+| Finalizar a compra para entrar no estoque | [Finalizar a compra](24-entrada-de-mercadoria.md#finalizar-a-compra) |
+| Lançou a compra errada ou em duplicidade, desfazer a entrada | [Estornar uma compra](24-entrada-de-mercadoria.md#estornar-uma-compra) |
 | Refazer um serviço sem cobrar (garantia da OS) | [Garantia](23-ordem-de-servico.md#garantia) |
 | Saber por que o saldo de um produto está assim (administrador) | [Rastro do produto](12-estoque-e-precos.md#por-que-o-saldo-de-um-produto-está-assim-administrador) |
 | Parcelamento (condição de pagamento, prazos) | [Parcelamento](05-parcelamentos-e-outros.md#parcelamento) |
@@ -133,6 +136,7 @@ Passo a passo curto das tarefas do dia a dia: [**Como fazer**](21-como-fazer.md)
 | 21 | [**Como fazer: passo a passo rápido**](21-como-fazer.md): cadastrar cliente, vender, receber, pagar, fechar o dia | Todos |
 | 22 | [**Perguntas frequentes**](22-perguntas-frequentes.md): dúvidas comuns por assunto | Todos |
 | 23 | [Ordem de serviço](23-ordem-de-servico.md): abrir a OS, ativo do cliente (impressora, teclado), entrada para assinatura, concluir, garantia | Assistência técnica |
+| 24 | [Entrada de mercadoria (compra)](24-entrada-de-mercadoria.md): lançar a compra, produtos, frete, pagamento, finalizar e estornar | Compras e estoque |
 
 ## Ordem para colocar a loja para funcionar
 
@@ -146,4 +150,4 @@ Passo a passo curto das tarefas do dia a dia: [**Como fazer**](21-como-fazer.md)
 
 ## Fora desta primeira parte
 
-Emissão de NF-e/NFC-e, compras e entrada de mercadoria, pedidos, devolução, cheques, cartões, boletos, cashback, romaneio e os demais relatórios serão tratados nas próximas partes, conforme a loja passar a usar.
+Emissão de NF-e/NFC-e, pedidos, devolução, cheques, cartões, boletos, cashback, romaneio e os demais relatórios serão tratados nas próximas partes, conforme a loja passar a usar.
