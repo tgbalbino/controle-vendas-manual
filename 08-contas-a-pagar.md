@@ -51,13 +51,27 @@ Na aba **Histórico de Baixas**, selecione o pagamento errado e clique em **Esto
 
 ## Comissão de vendedor
 
-A comissão dos vendedores é calculada em **Relatórios > Comissões** (abas **Resumo por vendedor** e **Detalhado por produto**, depois de **Gerar**) e processada no botão **Processar comissão**:
+Antes de calcular, informe os percentuais:
+
+- **Vendedor:** no cadastro da pessoa, aba **Vendedor**. Veja [configurar a comissão do vendedor](03-pessoas.md#configurar-a-comissão-do-vendedor).
+- **Mecânico da ordem de serviço:** no cadastro do serviço, como explicado em [comissão do mecânico](#comissão-do-mecânico).
+
+A comissão é calculada em **Relatórios > Comissões** (abas **Resumo por vendedor** e **Detalhado por produto**, depois de **Gerar**) e processada no botão **Processar comissão**:
 
 ![Relatório de comissão](img/46-comissao-relatorio.png)
 
 1. Escolha o período, o vendedor (um, vários em **Vários...** ou todos) e o **vencimento**.
 2. Com **Gerar título** marcado, o sistema cria **um título a pagar por vendedor**, com o vendedor como credor e o documento `COM-<número do fechamento>`.
 3. Só entram vendas com mais de 5 dias de finalizadas, porque depois disso a venda não pode mais ser cancelada. As mais recentes ficam para o próximo processamento.
+
+**O que entra no cálculo**
+
+- O percentual incide sobre o **total de cada item** da venda, já com os descontos.
+- O período é o da **data da venda**, e não o do recebimento do cliente.
+- Só **vendas finalizadas** geram comissão de vendedor. Devolução, bonificação, transferência, ajuste, despesa, baixa de estoque, ordem de serviço e garantia não geram (a devolução é abatida, como explicado mais abaixo).
+- Item com percentual zero não entra no fechamento.
+
+Processar, reprocessar e desfazer exigem usuário **administrador** ou com acesso ao **financeiro**. O vencimento já vem preenchido com o **dia 5** do mês seguinte à data final do período, e pode ser alterado.
 
 O sistema pergunta antes de processar e mostra o período, o vencimento e a regra dos 5 dias:
 
@@ -82,6 +96,18 @@ Quando o título é quitado, o fechamento da comissão recebe a **data do pagame
 **Devolução de venda:** quando a venda já foi processada e depois há uma devolução (passado o prazo de estorno da devolução), o próximo **Processar comissão** abate a devolução como um item negativo, com o mesmo percentual que foi pago na venda; ela aparece nos itens do fechamento com o tipo **Devolução**. Se as devoluções forem maiores que as vendas do período, não se gera fechamento nem título: o abatimento fica para o próximo processamento do vendedor.
 
 **Desfazer:** em **Relatórios > Comissões > Fechamentos**, **Desfazer fechamento** cancela o título e libera as vendas para novo processamento; o histórico fica gravado. Se o título já tem pagamento, estorne primeiro a baixa (**Histórico de Baixas**). **Reprocessar** desfaz e refaz o período com os percentuais de hoje, para todos ou só para os vendedores escolhidos; quem já foi pago é pulado e listado no aviso.
+
+### Comissão do mecânico
+
+Quem executa o serviço da [ordem de serviço](23-ordem-de-servico.md) também pode receber comissão. Em **Cadastros > Serviços**, abra o serviço e informe o percentual padrão no campo **Comissão (%)**:
+
+![Serviço com percentual de comissão](img/49-servico-comissao.png)
+
+Se um mecânico recebe um percentual diferente nesse serviço, clique em **Comissão por mecânico...**, escolha o mecânico, informe o percentual e clique em **Gravar**. Essa exceção vale no lugar do padrão; **Remover exceção** volta ao padrão. Só aparecem as pessoas com o papel **É Mecânico/Técnico**.
+
+![Comissão por mecânico](img/49a-comissao-mecanico.png)
+
+A comissão sai do **valor do serviço** na OS **concluída**, para o mecânico informado naquele serviço, e entra no mesmo **Processar comissão**, com o mesmo prazo de 5 dias. Peças e OS de garantia não geram comissão de mecânico.
 
 ## Contas que se repetem
 

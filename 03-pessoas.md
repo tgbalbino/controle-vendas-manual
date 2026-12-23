@@ -37,6 +37,23 @@ Se faltar algo, o sistema mostra a lista completa:
 | Transporte (só cliente já salvo) | Transporte padrão das notas de venda: modalidade, transportadora, veículo e espécie/marca dos volumes. O rascunho da NF-e já nasce com esses dados quando a venda não informa frete. Se houver espécie ou marca, vem um volume com quantidade 1 e pesos zerados para ajustar. A transportadora e o veículo precisam estar cadastrados antes |
 | Comissões (só vendedor, para quem tem acesso ao financeiro) | Consulta das comissões processadas do vendedor |
 
+## Configurar a comissão do vendedor
+
+Na pessoa que é **vendedor**, abra a aba **Vendedor** e escolha o **Tipo de comissão**:
+
+![Aba Vendedor: tipo de comissão e percentual](img/48-pessoa-vendedor-comissao.png)
+
+| Tipo de comissão | Como calcula |
+|---|---|
+| Não gera comissão | O vendedor não entra no fechamento |
+| Usa percentual geral | O mesmo percentual, informado em **Percentual geral/fallback**, para todos os produtos |
+| Usa comissão por produto | Só os produtos com percentual próprio para esse vendedor |
+| Produto; na ausência, percentual geral | O percentual do produto; sem ele, o **Percentual geral/fallback** |
+
+> ⚠️ Ainda não há tela para cadastrar o **percentual por produto**. Escolha **Usa percentual geral**; as duas opções por produto só devem ser usadas com orientação do suporte.
+
+Clique em **Salvar**. Para calcular e pagar, veja [Comissão de vendedor](08-contas-a-pagar.md#comissão-de-vendedor).
+
 ## Comissões do vendedor
 
 Na pessoa que é **vendedor** (e já está gravada), a aba **Comissões** mostra, no período escolhido, cada fechamento de comissão: período, data em que foi gerado, valor das vendas e da comissão, título a pagar, vencimento, situação do título, valor pago e data do pagamento. Dê dois cliques em uma linha para ver as vendas e produtos daquele fechamento.

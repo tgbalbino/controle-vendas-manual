@@ -155,7 +155,7 @@ Para concluir, a OS precisa ter:
 - uma **condição de pagamento** cadastrada;
 - nenhuma peça **reservada** (com a baixa de estoque pela OS ligada).
 
-Ao concluir, o sistema gera a **venda** da OS (as peças saem do estoque por ela), lança o pagamento combinado e cria as **parcelas a receber** das vendas a prazo, que seguem em [Recebimentos](07-recebimentos.md). A OS passa para **Concluída**. A venda da OS não gera comissão de vendedor nem cashback; a comissão do mecânico sobre o serviço executado entra no [fechamento de comissão](08-contas-a-pagar.md#comissão-de-vendedor).
+Ao concluir, o sistema gera a **venda** da OS (as peças saem do estoque por ela), lança o pagamento combinado e cria as **parcelas a receber** das vendas a prazo, que seguem em [Recebimentos](07-recebimentos.md). A OS passa para **Concluída**. A venda da OS não gera comissão de vendedor nem cashback; a comissão do mecânico sobre o serviço executado entra no [fechamento de comissão](08-contas-a-pagar.md#comissão-do-mecânico).
 
 > ⚠️ O **cheque** da OS não é cadastrado sozinho: cadastre o cheque à mão no sistema.
 

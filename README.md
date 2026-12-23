@@ -89,6 +89,8 @@ Passo a passo curto das tarefas do dia a dia: [**Como fazer**](21-como-fazer.md)
 | Estornar pagamento (cancelar pagamento) | [Ver e estornar pagamentos](08-contas-a-pagar.md#ver-e-estornar-pagamentos) |
 | Excluir conta a pagar, alterar conta | [Alterar ou excluir um título](08-contas-a-pagar.md#alterar-ou-excluir-um-título) |
 | Conta recorrente (aluguel, internet, conta de todo mês) | [Contas que se repetem](08-contas-a-pagar.md#contas-que-se-repetem) |
+| Configurar o percentual de comissão do vendedor | [Configurar a comissão do vendedor](03-pessoas.md#configurar-a-comissão-do-vendedor) |
+| Configurar a comissão do mecânico | [Comissão do mecânico](08-contas-a-pagar.md#comissão-do-mecânico) |
 | Processar comissão, pagar comissão do vendedor, desfazer ou reprocessar comissão | [Comissão de vendedor](08-contas-a-pagar.md#comissão-de-vendedor) |
 | Ver comissões e pagamentos de um vendedor | [Comissões do vendedor](03-pessoas.md#comissões-do-vendedor) |
 | Entrada ou saída avulsa de dinheiro (sangria, despesa miúda) | [Lançamentos avulsos](14-fechamento-do-dia.md#entradas-e-saídas-avulsas) |
