@@ -45,17 +45,17 @@ Para entregar a um cliente a situação dele: **Relatórios e análises > Client
 
 ## Entradas e saídas avulsas
 
-Dinheiro que entra ou sai **sem ser venda, recebimento ou conta a pagar** (uma despesa miúda paga na hora, por exemplo): **Financeiro > Movimentação financeira avulsa**.
+Dinheiro que entra ou sai **sem ser venda, recebimento ou conta a pagar** (uma despesa miúda paga na hora, por exemplo): **Financeiro > Lançamentos Financeiros**, botão **Incluir** (o ícone de "+" no topo).
 
 ![Lançamento avulso](img/77-lancamento-avulso.png)
 
-Informe data, valor, **Receita** ou **Despesa**, categoria, conta financeira e um **histórico** que explique ("Troco comprado no mercado"). Clique em **Salvar**.
+Informe data, valor, **Receita** ou **Despesa**, categoria, conta financeira e um **histórico** que explique ("Troco comprado no mercado"). Clique em **Salvar** (ícone no topo da tela) para gravar e voltar à listagem, ou em **Cancelar** para desistir.
 
 > Não lance aqui o que já está no sistema. Venda, recebimento de parcela e pagamento de conta já geram o seu registro: lançar de novo **conta o dinheiro duas vezes**.
 
 ## Conferir o que movimentou
 
-**Financeiro > Consulta de Lançamentos Financeiros.**
+**Financeiro > Lançamentos Financeiros.** A tela já abre com o mês corrente listado.
 
 ![Consulta de lançamentos](img/78-consulta-lancamentos.png)
 
