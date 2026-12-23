@@ -286,6 +286,8 @@ Em **Operações > NF-e em lote por romaneio...**, escolha o romaneio. A lista m
 3. **Enviar prontos** pede uma única confirmação e coloca os rascunhos prontos na fila de envio, reservando os números. A nota com problema é pulada e fica com o motivo; as outras seguem.
 4. **Atualizar** mostra o resultado depois que a SEFAZ responder. Na nota rejeitada aparece o motivo da SEFAZ: corrija o cadastro e use **Gerar rascunhos**.
 
+**SEFAZ fora do ar:** quando o sistema percebe que a SEFAZ parou de responder (duas consultas seguidas sem resposta, ou aviso de serviço paralisado), o administrador vê no sino a linha **SEFAZ indisponível desde (hora)**, com o motivo. As notas já enviadas ficam na fila e seguem sozinhas quando a SEFAZ voltar: **não emita a mesma nota de novo**. A linha some quando a SEFAZ volta a responder. "Sem resposta" também pode ser a internet da empresa: confira a conexão antes de ligar para o suporte. Este aviso só informa; a emissão em contingência ainda não existe.
+
 O primeiro envio de uma série (quando a numeração ainda não foi definida) é feito pela tela **NF-e: documentos e envio**, por um administrador. Transporte e informações adicionais de uma nota específica continuam sendo ajustados no rascunho dela, antes do envio.
 
 ## Cancelar uma venda
