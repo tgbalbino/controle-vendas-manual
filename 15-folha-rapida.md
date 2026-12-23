@@ -16,7 +16,7 @@ Para imprimir e deixar ao lado do computador.
 | `Ctrl+Shift+B` | Bloquear a tela |
 | `Ctrl+Shift+U` | Logout (trocar de usuário) |
 
-Dentro da venda: `F1` cliente · `F2` vendedor · `F7` salvar · `F5` **finalizar** · `F4` desistir · `F6` consultar · `F9` observação
+Dentro da venda: `F1` cliente · `F2` vendedor · `F7` salvar · `F5` **finalizar** · `F4` desistir · `F9` observação
 
 ## Vender
 

@@ -48,7 +48,7 @@ Se foi há até 5 dias e nada foi recebido, [cancele](06-vendas.md#cancelar-uma-
 Faça o [estorno do recebimento](07-recebimentos.md#estornar-um-recebimento) e receba novamente.
 
 **A lista de vendas está vazia.**
-Use a lupa e informe um critério (número, cliente ou data).
+Use o botão **Filtros** da lista e informe um critério (número, cliente ou data).
 
 **A venda não deixa finalizar.**
 Leia a mensagem: normalmente o pagamento não fecha com o total, ou há um campo obrigatório vazio.
