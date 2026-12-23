@@ -59,9 +59,14 @@ Clique no **✓**. O sistema abre a janela de nova senha:
 
 ![Janela de senha](img/53-usuario-senha.png)
 
-Pode clicar em **Cancelar**: **quem cria a senha é a própria pessoa, no primeiro acesso**. Mesmo que se digite uma senha aqui, o usuário novo ainda terá de criar a dele.
+Você pode escolher:
+
+- **Definir a senha agora:** digite e confirme. A pessoa já entra com essa senha.
+- **Deixar a pessoa criar:** clique em **Cancelar**. Ela define a senha no primeiro acesso (passo 3).
 
 ## 3. Primeiro acesso
+
+Vale quando você clicou em **Cancelar** na janela de senha.
 
 1. A pessoa digita o **login** e clica em entrar.
 2. O sistema pede para **criar a senha** (até 9 caracteres) e confirmar.
