@@ -64,6 +64,7 @@ Com **Memorizar código, unidade e fator no cadastro do fornecedor** marcado, a 
 ![Entrada pendente gerada pelo XML](img/125-xml-entrada-pendente.png)
 
 - A entrada abre com fornecedor, número, série, emissão, itens, descontos e frete da nota. O **valor total** deve ser igual ao valor da nota.
+- Quando o fornecedor informa o **lote e a validade** do produto na nota (comum em medicamentos e alimentos), a coluna **Validade** do item já vem preenchida. Se a nota traz mais de um lote do mesmo item, vale a **menor** validade. Sem essa informação no XML, o campo fica vazio e você pode digitar a validade ao alterar o item.
 - Informe o pagamento (as parcelas do XML são só conferência) e **finalize** quando estiver certo. Só então o estoque aumenta.
 - A mesma nota não entra duas vezes: se a chave, ou o fornecedor com o mesmo número e série, já estiver numa compra, o sistema avisa em qual entrada ela foi lançada.
 
