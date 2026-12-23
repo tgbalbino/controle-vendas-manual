@@ -59,6 +59,8 @@ Tabelas de preço, promoção, preço por cidade e desconto máximo estão em [P
 
 ## Peças da ordem de serviço
 
+O passo a passo da OS (abrir, ativo do cliente, imprimir a entrada, concluir, garantia) está no [capítulo da Ordem de serviço](23-ordem-de-servico.md). Aqui fica a parte do estoque.
+
 A OS pode ser concluída só com peças, sem serviço.
 
 Na tela da OS, **Iniciar**, **Aguardar peça**, **Entregar** e **Cancelar OS** ficam na barra do alto. **Simular acerto** fica ao lado do **Valor a Pagar**, e o **Relatório de serviços** abre pela setinha do botão de imprimir.

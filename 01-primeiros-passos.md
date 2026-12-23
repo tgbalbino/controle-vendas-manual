@@ -85,6 +85,10 @@ Um botão cinza não pode ser usado naquele momento.
 
 Nas listas, escolha o campo (por exemplo, **Nome**), digite parte do texto e clique na **lupa**. O botão **Filtros** permite combinar vários critérios.
 
+### Escolher as colunas da lista
+
+Nas listas dos cadastros, clique com o **botão direito no título** de uma coluna para marcar as colunas que quer ver e desmarcar as que não quer (a coluna escondida pode voltar por ali a qualquer hora). Arraste o título para mudar a ordem e puxe a borda para mudar a largura. O sistema lembra a sua escolha, separada por usuário e por tela, e a lista abre da mesma forma na próxima vez. **Restaurar colunas padrão**, no mesmo menu, volta ao original.
+
 ## Campos obrigatórios
 
 Os campos com **asterisco vermelho** (`*`) precisam ser preenchidos. Ao salvar, o sistema lista tudo o que falta e marca os campos em vermelho.

@@ -33,6 +33,11 @@ Passo a passo curto das tarefas do dia a dia: [**Como fazer**](21-como-fazer.md)
 | Consultar abertura, entradas, saídas e saldo do mês | [Saldo mensal](12-estoque-e-precos.md#consultar-saldo-mensal-de-estoque) |
 | Estoque errado, estoque inicial, acertar estoque | [Estoque inicial e acertos](12-estoque-e-precos.md#estoque-inicial-e-acertos) |
 | Peça usada em ordem de serviço, peça reservada, cancelar OS | [Peças da OS](12-estoque-e-precos.md#peças-da-ordem-de-serviço) |
+| Abrir ordem de serviço (OS), receber equipamento para conserto | [Abrir uma OS](23-ordem-de-servico.md#abrir-uma-os) |
+| Cadastrar o equipamento do cliente (impressora, teclado, notebook), tipo de equipamento, número de série | [O ativo do cliente](23-ordem-de-servico.md#o-ativo-do-cliente-impressora-teclado-veículo) |
+| Imprimir a entrada da OS para o cliente assinar (problema relatado, data e hora) | [Entrada da OS](23-ordem-de-servico.md#entrada-da-os) |
+| Concluir a OS e receber do cliente | [Concluir a OS](23-ordem-de-servico.md#concluir-a-os-e-receber) |
+| Refazer um serviço sem cobrar (garantia da OS) | [Garantia](23-ordem-de-servico.md#garantia) |
 | Saber por que o saldo de um produto está assim (administrador) | [Rastro do produto](12-estoque-e-precos.md#por-que-o-saldo-de-um-produto-está-assim-administrador) |
 | Parcelamento (condição de pagamento, prazos) | [Parcelamento](05-parcelamentos-e-outros.md#parcelamento) |
 | Usar o parcelamento no aplicativo do vendedor | [Parcelamento no aplicativo](05-parcelamentos-e-outros.md#parcelamento-no-aplicativo-do-vendedor) |
@@ -127,6 +132,7 @@ Passo a passo curto das tarefas do dia a dia: [**Como fazer**](21-como-fazer.md)
 | 20 | [Importar o XML de uma compra](20-importar-xml-de-compra.md): nota do fornecedor, vínculo dos produtos e entrada pendente | Compras |
 | 21 | [**Como fazer: passo a passo rápido**](21-como-fazer.md): cadastrar cliente, vender, receber, pagar, fechar o dia | Todos |
 | 22 | [**Perguntas frequentes**](22-perguntas-frequentes.md): dúvidas comuns por assunto | Todos |
+| 23 | [Ordem de serviço](23-ordem-de-servico.md): abrir a OS, ativo do cliente (impressora, teclado), entrada para assinatura, concluir, garantia | Assistência técnica |
 
 ## Ordem para colocar a loja para funcionar
 
@@ -140,4 +146,4 @@ Passo a passo curto das tarefas do dia a dia: [**Como fazer**](21-como-fazer.md)
 
 ## Fora desta primeira parte
 
-Emissão de NF-e/NFC-e, compras e entrada de mercadoria, pedidos, devolução, cheques, cartões, boletos, cashback, ordem de serviço, romaneio e os demais relatórios serão tratados nas próximas partes, conforme a loja passar a usar.
+Emissão de NF-e/NFC-e, compras e entrada de mercadoria, pedidos, devolução, cheques, cartões, boletos, cashback, romaneio e os demais relatórios serão tratados nas próximas partes, conforme a loja passar a usar.
