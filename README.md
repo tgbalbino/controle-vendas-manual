@@ -52,6 +52,7 @@ Passo a passo curto das tarefas do dia a dia: [**Como fazer**](21-como-fazer.md)
 | Assunto | Onde está |
 |---|---|
 | Fazer venda (vender) | [Vendas: passo a passo](06-vendas.md#passo-1-cliente-e-vendedor) |
+| Nota não autoriza, SEFAZ fora do ar (contingência, SVC, EPEC) | [Quando a nota não autoriza: contingência](06-vendas.md#quando-a-nota-não-autoriza-contingência) |
 | Cancelar venda (excluir venda, apagar venda, desfazer, estornar venda) | [Cancelar uma venda](06-vendas.md#cancelar-uma-venda) |
 | Não consigo cancelar venda (cancelamento bloqueado) | [Quando o sistema não deixa cancelar](06-vendas.md#quando-o-sistema-não-deixa-cancelar) |
 | Alterar venda (corrigir venda, venda errada) | [Alterar ou corrigir](06-vendas.md#alterar-ou-corrigir-uma-venda) |

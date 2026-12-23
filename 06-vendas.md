@@ -293,6 +293,32 @@ Em **Operações > NF-e em lote por romaneio...**, escolha o romaneio. A lista m
 
 O primeiro envio de uma série (quando a numeração ainda não foi definida) é feito pela tela **NF-e: documentos e envio**, por um administrador. Transporte e informações adicionais de uma nota específica continuam sendo ajustados no rascunho dela, antes do envio.
 
+## Quando a nota não autoriza: contingência
+
+**Contingência** é a emissão da NF-e por um caminho alternativo quando a SEFAZ do seu estado está fora do ar. Ela é uma decisão sua (de um administrador): o sistema nunca troca sozinho.
+
+**Primeiro, não emita a nota de novo.** Nota enviada sem resposta fica na fila e o sistema consulta a SEFAZ sozinho. Emitir outra pode gerar duas notas para a mesma venda.
+
+Se a SEFAZ continua fora do ar e o cliente não pode esperar:
+
+1. Em **Operações > NF-e**, selecione o rascunho e abra o menu **Regularizar**.
+2. Escolha **Emitir em contingência (SVC)...** (ou **(EPEC)**, quando o contador orientar). A tela mostra a situação da SEFAZ; se ela parece estar no ar, o sistema pergunta antes (a resposta padrão é Não).
+3. Informe o **motivo** (de 15 a 255 letras) e confirme. O motivo fica gravado na nota.
+4. Se desistir antes de enviar, use **Voltar para emissão normal**. Depois do envio a escolha não muda mais.
+
+Na lista, a coluna **Emissão** mostra *Contingência* nessas notas, e o botão **Contingência** filtra só elas. O sino avisa quando alguma passou de 30 minutos sem autorização ou foi rejeitada: abra a nota e veja o motivo. Em **Mais** há o relatório (CSV) das contingências do período.
+
+**O que fazer quando aparece:**
+
+| Situação | O que fazer |
+| --- | --- |
+| Aguardando (SEFAZ ainda fora) | Nada: o sistema repete o envio sozinho |
+| Autorizada | Nada: a nota está regular |
+| Rejeitada | Leia o motivo da SEFAZ, corrija o cadastro e gere o rascunho de novo; chame o suporte se a SEFAZ disser que o número já foi usado |
+| Sem resposta por horas | Confira a internet da empresa e ligue para o suporte; **não** emita outra nota |
+
+Observações: só administrador faz isso; o menu fica desabilitado em produção até a liberação fiscal da sua empresa. A NFC-e (cupom) offline ainda não tem tela nem impressão: depende do PDV.
+
 ## Cancelar uma venda
 
 Venda **não se exclui**: para desfazer uma venda existe o **cancelamento**. Na lista, clique na **lixeira** da linha (ou selecione e use o botão de cancelar). Escolha o motivo:
