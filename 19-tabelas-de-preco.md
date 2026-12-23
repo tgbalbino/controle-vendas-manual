@@ -53,7 +53,7 @@ A tabela nova nasce **vazia**. Para colocar produtos nela, veja [Incluir e tirar
 
 O administrador vê também o **Custo** (preço de compra) e a **Margem %** sobre o preço à vista, com o preço abaixo do custo em vermelho. Preço negativo não é aceito.
 
-Para achar um produto, digite parte do nome ou da referência em **Nome ou referência**, ou escolha a **categoria**.
+Para achar um produto, digite parte do nome ou da referência em **Nome ou referência**, ou escolha uma ou mais **categorias** (clique no campo ou em **...**, marque as categorias e confirme em **OK**; **Nenhuma** volta a mostrar todas).
 
 ### Mudar vários preços de uma vez
 
