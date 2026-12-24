@@ -317,7 +317,7 @@ Na lista, a coluna **Emissão** mostra *Contingência* nessas notas, e o botão 
 | Rejeitada | Leia o motivo da SEFAZ, corrija o cadastro e gere o rascunho de novo; chame o suporte se a SEFAZ disser que o número já foi usado |
 | Sem resposta por horas | Confira a internet da empresa e ligue para o suporte; **não** emita outra nota |
 
-Observações: só administrador faz isso; o menu fica desabilitado em produção até a liberação fiscal da sua empresa. A NFC-e (cupom) offline ainda não tem tela nem impressão: depende do PDV.
+Observações: só administrador faz isso; o menu fica desabilitado em produção até a liberação fiscal da sua empresa. No **PDV**, com a SEFAZ ou a internet fora do ar, **Ctrl+O** liga a **contingência offline da NFC-e** neste caixa: informe o motivo (15 a 255 caracteres) e confirme. O topo da tela passa a mostrar *CONTINGÊNCIA OFFLINE* e as vendas seguintes saem como NFC-e offline: o cupom é impresso com a advertência *EMITIDA EM CONTINGÊNCIA / Pendente de autorização* assim que o sistema sela a nota, sem esperar a SEFAZ, e a nota é transmitida depois, quando a conexão voltar. **Ctrl+O** de novo volta à emissão normal; fechar o PDV também desliga. Nesta versão funciona só em homologação.
 
 As NFC-e (cupom) do PDV também aparecem na lista de **Operações > NF-e**, com o tipo *NFC-e (cupom)*, para você acompanhar a situação, consultar, cancelar (dentro do prazo), descartar ou inutilizar o número. O envio e a impressão do cupom continuam sendo feitos pelo PDV; nelas ficam desabilitados o envio, a contingência SVC/EPEC, a carta de correção e o e-mail.
 
