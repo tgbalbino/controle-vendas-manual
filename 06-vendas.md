@@ -319,6 +319,8 @@ Na lista, a coluna **Emissão** mostra *Contingência* nessas notas, e o botão 
 
 Observações: só administrador faz isso; o menu fica desabilitado em produção até a liberação fiscal da sua empresa. A NFC-e (cupom) offline ainda não tem tela nem impressão: depende do PDV.
 
+As NFC-e (cupom) do PDV também aparecem na lista de **Operações > NF-e**, com o tipo *NFC-e (cupom)*, para você acompanhar a situação, consultar, cancelar (dentro do prazo), descartar ou inutilizar o número. O envio e a impressão do cupom continuam sendo feitos pelo PDV; nelas ficam desabilitados o envio, a contingência SVC/EPEC, a carta de correção e o e-mail.
+
 ## Cancelar uma venda
 
 Venda **não se exclui**: para desfazer uma venda existe o **cancelamento**. Na lista, clique na **lixeira** da linha (ou selecione e use o botão de cancelar). Escolha o motivo:
