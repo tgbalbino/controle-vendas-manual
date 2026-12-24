@@ -80,3 +80,7 @@ Com **Memorizar código, unidade e fator no cadastro do fornecedor** marcado, a 
 | Nota denegada pela SEFAZ | A nota não pode ser usada. |
 | O número da nota excede os 7 dígitos aceitos na entrada | Lance essa compra manualmente. |
 | Esta nota já foi lançada na entrada N | Abra a entrada N; não gere outra. |
+
+## Lotes e validade
+
+Produtos com controle de lotes seguem as regras de [Lote e validade](25-lote-e-validade.md). Confira as quantidades e a validade antes de finalizar.

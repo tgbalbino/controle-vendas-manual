@@ -140,6 +140,7 @@ Passo a passo curto das tarefas do dia a dia: [**Como fazer**](21-como-fazer.md)
 | 22 | [**Perguntas frequentes**](22-perguntas-frequentes.md): dúvidas comuns por assunto | Todos |
 | 23 | [Ordem de serviço](23-ordem-de-servico.md): abrir a OS, ativo do cliente (impressora, teclado), entrada para assinatura, concluir, garantia | Assistência técnica |
 | 24 | [Entrada de mercadoria (compra)](24-entrada-de-mercadoria.md): lançar a compra, produtos, frete, pagamento, finalizar e estornar | Compras e estoque |
+| 25 | [Lote e validade](25-lote-e-validade.md): ativação, compra, venda, contagem e rastreio | Compras e estoque |
 
 ## Ordem para colocar a loja para funcionar
 

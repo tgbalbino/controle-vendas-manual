@@ -159,3 +159,7 @@ O sistema informa o total e avisa que a entrada continua finalizada. Confirme em
 | Somente uma entrada pendente pode ser finalizada | A compra já foi finalizada ou estornada |
 | A entrada finalizada ou estornada não pode ser alterada | Estorne a compra e lance de novo, se necessário |
 | Esta entrada gerou lançamento financeiro à vista. Estorne o pagamento antes de estornar a entrada | Siga [Se a compra foi paga à vista](#se-a-compra-foi-paga-à-vista) |
+
+## Lotes e validade
+
+Produtos com controle de lotes seguem as regras de [Lote e validade](25-lote-e-validade.md). Confira as quantidades e a validade antes de finalizar.

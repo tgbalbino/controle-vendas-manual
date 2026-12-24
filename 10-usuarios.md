@@ -8,7 +8,7 @@ Cadastre **um usuário para cada pessoa**. Senha compartilhada impede saber quem
 
 ## Onde fica
 
-Menu **Administração**. As telas de usuários e de grupos são somente do **administrador**.
+Menu **Administração**. As telas de usuários, de grupos e de **Chaves PIX** são somente do **administrador**.
 
 ![Menu Administração](img/50-menu-administracao.png)
 

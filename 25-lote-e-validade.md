@@ -1,0 +1,31 @@
+# Lote e validade
+
+[Voltar ao índice](README.md)
+
+## Ativar o controle
+
+Em **Produtos**, abra o produto e entre na aba **Estoque**. Clique em **Controle de lotes do produto**. Confirme a ativação e informe os dias mínimos para vender e os dias de aviso. Deixe o aviso vazio para usar a configuração geral.
+
+O saldo existente entra em **SALDO-INICIAL**, sem validade. Confira as prateleiras e faça uma contagem por lote para identificar a mercadoria. O histórico anterior à ativação não recebe lotes.
+
+## Comprar e vender
+
+Ao finalizar uma compra de produto controlado, informe número, validade e quantidade de cada lote. A soma deve ser igual à quantidade do item. A fabricação é opcional. Se a nota XML trouxer lotes completos, eles são aproveitados na entrada. Revise os itens pendentes antes de finalizar.
+
+Na venda, o sistema usa primeiro o lote que vence antes. Em **Administração > Configuração do sistema > Lotes**, o administrador pode exigir escolha manual ou permitir a troca. Lotes bloqueados e abaixo do prazo mínimo ficam fora da seleção automática. Para vender vencidos, habilite a opção e solicite a senha e o motivo da liberação.
+
+No PDV, digite ou leia o número do lote ao incluir o produto controlado. A quantidade precisa caber no saldo desse lote. Ao mudar a quantidade, informe o lote novamente. Uma venda em espera conserva o lote informado.
+
+## Consultar e bloquear
+
+Em **Estoque > Lotes**, filtre por produto, situação e validade. Marque **Com saldo** para ver os lotes disponíveis no estoque. Use **Bloquear** ou **Liberar** e informe o motivo. A correção de validade exige administrador e motivo.
+
+Selecione um lote e clique em **Rastrear** para consultar a origem e os movimentos. É possível salvar o texto ou imprimir. **Saldo**, **Movimentos** e **A vencer** abrem relatórios. O custo estimado usa o preço de compra do cadastro do produto.
+
+## Contar por lote
+
+Na contagem de estoque, carregue o saldo e selecione o produto. Clique em **Contar lotes do produto selecionado**. Informe a quantidade encontrada em cada lote, inclusive zero. Use **Lote encontrado** para registrar um lote ausente da lista. Confira se a soma corresponde à contagem do produto e finalize. Se o saldo de algum lote mudou desde a carga, recarregue antes de finalizar.
+
+## Cancelamentos e devoluções
+
+O cancelamento devolve o saldo ao lote de origem. Na devolução de venda, o sistema recupera os lotes da venda. Na devolução de compra, a saída usa os lotes da compra de origem e exige saldo suficiente.

@@ -363,3 +363,7 @@ Faça nesta ordem:
 | "Salve a saída antes de gerar o QR code Pix" | Salve a venda e abra os acertos |
 | "Esta venda tem parcelas já baixadas (recebidas)..." | [Estorne o recebimento](#quando-o-sistema-não-deixa-cancelar) |
 | "Já há um lançamento aberto" | Feche a aba da outra venda |
+
+## Lotes e validade
+
+Produtos com controle de lotes seguem as regras de [Lote e validade](25-lote-e-validade.md). Confira as quantidades e a validade antes de finalizar.

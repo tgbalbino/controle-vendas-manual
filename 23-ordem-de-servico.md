@@ -62,8 +62,7 @@ Ao lado de **Identificador do ativo**, clique em **...** (a OS precisa estar em 
 - `Enter` ou duplo clique: escolhe o ativo para a OS. Os dados dele (marca, modelo, tipo de equipamento e número de série) aparecem na tela da OS.
 - Para localizar, digite em **Pesquisa**: o sistema procura pelo identificador, pelo número de série, pela placa e pela descrição.
 - `F1`: cadastra um ativo novo para o cliente.
-
-> ⚠️ O `F2 - Alterar Cadastro` aparece na tela, mas **ainda não faz nada**: um ativo já cadastrado não pode ser corrigido por aqui. Se errar um dado, cadastre o ativo de novo com `F1`.
+- `F2`: altera o ativo selecionado na lista. O **Tipo** não muda na alteração; se ele estiver errado, cadastre o ativo de novo com `F1`.
 
 ### Cadastrar um ativo
 
