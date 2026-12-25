@@ -95,6 +95,7 @@ Com a opção ligada:
 - **Estornar o retorno** tira do estoque o que tinha voltado. **Cancelar o romaneio** devolve a carga. Cancelar o romaneio com venda ligada não cancelada não é permitido: cancele a venda primeiro.
 - Cancelar uma venda ligada ao romaneio não devolve a mercadoria ao estoque: ela volta pela contagem do retorno.
 - Depois da saída a quantidade carregada não pode ser alterada: cancele o romaneio e faça outro.
+- **Produto com controle de lote:** a carga sai dos lotes que vencem primeiro, sem perguntar. A venda ligada usa os lotes que estão no carro (o que passar da carga sai do depósito), e o retorno volta para os lotes da carga. Se os lotes liberados não cobrem a quantidade, a saída do romaneio é recusada.
 
 O **Rastro do produto** mostra a carga, o retorno e o estorno de cada romaneio. A diferença (carregado menos retornado menos vendido) fica registrada como pendente até alguém explicar o motivo.
 
