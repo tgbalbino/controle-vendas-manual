@@ -81,6 +81,14 @@ Com a opção ligada:
 
 O histórico do produto (`F1` na consulta) e o **Rastro do produto** mostram as peças que saíram por OS.
 
+## Movimentações do estoque
+
+Em **Movimentações do estoque**, no menu de estoque, o administrador vê cada mudança de saldo: data e hora, produto, de onde veio (compra, venda, ordem de serviço, romaneio ou Processar estoque), documento, quantidade, saldo antes e depois e usuário. Filtre pelo código do produto e pelo período.
+
+- O registro não se altera nem se apaga.
+- Ele começa na atualização que o instalou, com uma linha de **saldo inicial** para cada produto. O que aconteceu antes continua no **Rastro do produto**.
+- **Direto** quer dizer que o saldo mudou sem passar por um documento.
+
 ## Romaneio e estoque
 
 Por padrão o romaneio não mexe no estoque: quem baixa é a venda de cada pedido, quando ela é faturada. A loja pode pedir para o estoque acompanhar a carga do carro: **Administração > Configuração**, aba **Outras**, grupo **Romaneio**, opção **Baixar o estoque na saída e devolver no retorno**.
