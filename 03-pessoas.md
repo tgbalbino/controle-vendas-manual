@@ -50,7 +50,7 @@ Na pessoa que é **vendedor**, abra a aba **Vendedor** e escolha o **Tipo de com
 | Usa comissão por produto | Só os produtos com percentual próprio para esse vendedor |
 | Produto; na ausência, percentual geral | O percentual do produto; sem ele, o **Percentual geral/fallback** |
 
-> ⚠️ Ainda não há tela para cadastrar o **percentual por produto**. Escolha **Usa percentual geral**; as duas opções por produto só devem ser usadas com orientação do suporte.
+Nas duas opções por produto, grave o vendedor e clique em **Percentual por produto...** (ao lado do percentual geral). Na tela, **Carregar produtos** lista todos os produtos com 0%; informe o percentual de cada um e confirme. O botão só abre com o vendedor já gravado e com um dos dois tipos por produto escolhido e salvo.
 
 Clique em **Salvar**. Para calcular e pagar, veja [Comissão de vendedor](08-contas-a-pagar.md#comissão-de-vendedor).
 
