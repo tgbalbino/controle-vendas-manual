@@ -339,6 +339,8 @@ A venda **não desaparece**: fica como **Cancelada**, com o motivo registrado. S
 
 **Venda com NF-e emitida:** antes de pedir o motivo, o sistema avisa e mostra o caminho. Se a nota foi autorizada há menos de 24 horas, cancele primeiro a NF-e (Operações > NF-e), espere a SEFAZ aceitar e só então cancele a venda; o aviso oferece abrir a lista de NF-e. Passado o prazo da nota, a venda não pode mais ser cancelada: o aviso oferece abrir a devolução de venda. Se a nota ainda está em andamento na SEFAZ, aguarde o retorno e tente de novo.
 
+**Venda criada por uma contagem de estoque** (observação *AJUSTE DE CONTAGEM*): é o próprio acerto da falta encontrada e não pode ser cancelada; o sistema informa o número da contagem. Para corrigir o saldo, faça outra contagem. O mesmo vale para a entrada criada pela sobra, que não pode ser estornada.
+
 **1. Já houve recebimento de parcela** (mesmo parcial):
 
 ![Cancelamento bloqueado](img/28a-cancelar-bloqueado.png)
