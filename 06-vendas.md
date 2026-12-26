@@ -354,6 +354,8 @@ Faça nesta ordem:
 
 **2. A venda foi finalizada há mais de 5 dias.** Não há como cancelar, nem pelo administrador. O caminho é a **devolução de venda**.
 
+**3. A venda já tem devolução.** O que foi devolvido já voltou ao estoque, por isso o sistema não deixa cancelar e informa o número da devolução. Se o cancelamento for mesmo necessário, primeiro estorne a devolução (ou exclua, se ela ainda estiver aberta) e depois cancele a venda.
+
 ## Mensagens comuns
 
 | Mensagem | O que fazer |
