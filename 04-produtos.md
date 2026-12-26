@@ -28,7 +28,7 @@ Menu **Cadastros > Produto > Produtos** (atalho `F2`).
 | Código Livre | Código seu, se a loja usar (opcional) |
 | Cód. Barras | O código impresso na embalagem (8, 12, 13 ou 14 dígitos). Para emitir NF-e ele precisa estar correto: se o produto não tem código de barras, deixe em branco, pois um código interno aqui faz a nota ser recusada |
 | Descrição | Nome completo, com marca e tamanho: "CAFE TORRADO 500G" |
-| UN Compra / UN Venda | Unidade (UN, KG, L...) |
+| UN Compra / UN Venda | Unidade, escolhida na lista (padrão fiscal: UN, KG, G, L, ML, M, CX, PC, FD, DZ...). Depois que o produto movimenta o estoque, a **UN Venda fica travada**, porque o saldo e o histórico estão nessa unidade; se ela foi cadastrada errada, cadastre um produto novo. Uma unidade antiga fora do padrão continua aparecendo e pode ser trocada por uma da lista |
 | Preço de compra | Quanto você paga |
 | Peso líquido / Peso bruto | Peso de **uma unidade de venda**, em kg: o líquido é o produto sem embalagem e o bruto, com embalagem (o bruto não pode ser menor que o líquido). Passe o mouse sobre o campo para ver a explicação. Esses pesos serão a base do peso da NF-e e da carga do MDF-e |
 | Categoria | A categoria do produto |
