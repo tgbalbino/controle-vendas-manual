@@ -152,6 +152,17 @@ Em **Estoque > Rastro do produto**, informe o código do produto e clique em **C
 
 Todo dia de madrugada o sistema confere o estoque de todos os produtos e também alguns cruzamentos entre venda e financeiro (por exemplo, venda cancelada que ainda tem parcela a receber em aberto). Se achar alguma divergência, o administrador vê um aviso no sino (e no Telegram, quando o alerta de estoque está ligado). Clicar no aviso abre **Estoque > Auditoria de integridade**, e o botão **Rastro do produto** dessa tela abre o produto da linha escolhida.
 
+### Quando a contagem não bate: a aba Pendências
+
+Antes de ajustar o estoque de um produto, abra o **Rastro do produto** e clique na aba **Pendências**. Ela lista os documentos ainda em andamento com o produto, e a coluna **Efeito no físico** diz para que lado cada um pode explicar a diferença:
+
+- **Se já chegou: físico maior**: compra ou devolução lançada e não finalizada.
+- **Se já saiu: físico menor**: venda aberta, venda suspensa no PDV, pedido não faturado, peça de ordem de serviço ainda não baixada e romaneio cuja carga ainda não baixou o estoque.
+- **Já baixado. Se não saiu: físico maior**: peça já baixada pela ordem de serviço e venda para entrega dos últimos 7 dias (o sistema não confirma a entrega).
+- **Na rua. Se já voltou: físico maior**: romaneio com a carga fora e ainda sem retorno lançado.
+
+A contagem de estoque aberta e a venda que já faz parte de um romaneio ou de uma ordem de serviço aparecem sem efeito, só para informação. Documentos antigos esquecidos em aberto também aparecem: finalize ou cancele o que não vale mais.
+
 ## Lotes e validade
 
 Produtos com controle de lotes seguem as regras de [Lote e validade](25-lote-e-validade.md). Confira as quantidades e a validade antes de finalizar.
