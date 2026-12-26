@@ -99,6 +99,8 @@ Com a opção ligada:
 
 - Ao **finalizar a saída** do romaneio, tudo o que foi carregado sai do estoque.
 - Ao **finalizar o retorno**, o que voltou entra de novo no estoque. Depois disso a quantidade de retorno só muda se o retorno for **estornado**.
+- O retorno não pode passar do que foi **carregado menos o que já foi vendido** nas vendas ligadas. Se passar, o sistema recusa e informa o produto e o máximo que pode voltar.
+- Venda ligada faturada **depois** do retorno baixa do depósito a parte que já tinha voltado.
 - A venda de **pronta entrega** do vendedor, feita no dia do romaneio, é ligada a ele automaticamente e **não baixa o estoque de novo**: a mercadoria já saiu na carga. Entrega futura e venda do depósito continuam baixando normalmente. Produto vendido que não estava na carga também baixa normalmente.
 - **Estornar o retorno** tira do estoque o que tinha voltado. **Cancelar o romaneio** devolve a carga. Cancelar o romaneio com venda ligada não cancelada não é permitido: cancele a venda primeiro.
 - Cancelar uma venda ligada ao romaneio não devolve a mercadoria ao estoque: ela volta pela contagem do retorno.
