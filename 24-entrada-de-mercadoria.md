@@ -133,6 +133,7 @@ Aparece **Entrada estornada e estoque devolvido com sucesso**.
 - Só compra **finalizada** pode ser estornada, e **no prazo de 5 dias** contados da finalização. Depois disso, o caminho é a devolução ao fornecedor.
 - Se um produto já foi vendido e o saldo ficaria **negativo**, o sistema lista os produtos e pede confirmação.
 - O sistema **não deixa estornar** se houver título a pagar **já pago** ou **cheque emitido**.
+- Compra que já tem **devolução ao fornecedor** não pode ser estornada: o que foi devolvido já saiu do estoque. O aviso mostra o número da devolução; se o estorno for mesmo necessário, cancele a devolução primeiro.
 - O custo anterior do produto só volta se essa compra foi a **última** a alterá-lo.
 - Uma entrada gerada pela **contagem de estoque** não é estornada por aqui.
 
