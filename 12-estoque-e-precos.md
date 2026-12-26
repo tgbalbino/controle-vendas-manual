@@ -146,6 +146,8 @@ Antes do primeiro dia, o estoque de cada produto precisa ser carregado. Nesta pr
 
 Se depois o saldo não bater com a prateleira, anote o produto e a quantidade contada e fale com o suporte. **Não faça uma venda de mentira** para acertar o estoque: ela entra no faturamento e no financeiro.
 
+**Contagem finalizada não se altera nem se apaga.** Se uma quantidade saiu errada, faça uma nova contagem. Se duas estações estiverem com a mesma contagem aberta e uma delas finalizar, a outra avisa e atualiza a tela na próxima ação.
+
 ## Por que o saldo de um produto está assim (administrador)
 
 Em **Estoque > Rastro do produto**, informe o código do produto e clique em **Consultar**. A tela mostra, em ordem, as compras, as vendas e os cancelamentos do produto, com o saldo depois de cada linha. Saídas que não são venda (bonificação, ajuste, baixa de estoque) aparecem com o nome do tipo na descrição, como "Baixa de estoque 124". Quando alguém usou **Processar estoque** para corrigir o saldo do produto, a correção também aparece, com o saldo antes, o saldo depois e quem fez. Na última linha aparece o saldo que o sistema guarda; se ele não bater com a soma das linhas, o aviso fica em vermelho na coluna **Divergência**. Linhas de documentos que não deveriam ter mexido no estoque (por exemplo, uma venda que não está finalizada) também ficam em vermelho, com o motivo.
