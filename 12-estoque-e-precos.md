@@ -152,6 +152,13 @@ Em **Estoque > Rastro do produto**, informe o código do produto e clique em **C
 
 Todo dia de madrugada o sistema confere o estoque de todos os produtos e também alguns cruzamentos entre venda e financeiro (por exemplo, venda cancelada que ainda tem parcela a receber em aberto). Se achar alguma divergência, o administrador vê um aviso no sino (e no Telegram, quando o alerta de estoque está ligado). Clicar no aviso abre **Estoque > Auditoria de integridade**, e o botão **Rastro do produto** dessa tela abre o produto da linha escolhida.
 
+O rastro também mostra, com o próprio nome:
+
+- **Ajuste de contagem:** a sobra ou a falta lançada por uma contagem, com o número dela (não aparece como compra ou venda).
+- **Contagem de estoque:** o saldo antes e depois de cada contagem, inclusive de produto com lote.
+- **Direto:** quando o saldo foi alterado sem documento, com a data, quem fez e de quanto para quanto. A linha fica em vermelho.
+- **Diferença de romaneio:** o que saiu na carga e não voltou nem foi vendido. Fica em vermelho até ser explicado no romaneio; depois continua na lista, com o motivo. Não lance uma baixa para essa falta: a carga já saiu do estoque.
+
 ### Quando a contagem não bate: a aba Pendências
 
 Antes de ajustar o estoque de um produto, abra o **Rastro do produto** e clique na aba **Pendências**. Ela lista os documentos ainda em andamento com o produto, e a coluna **Efeito no físico** diz para que lado cada um pode explicar a diferença:
