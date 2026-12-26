@@ -321,6 +321,23 @@ Observações: só administrador faz isso; o menu fica desabilitado em produçã
 
 As NFC-e (cupom) do PDV também aparecem na lista de **Operações > NF-e**, com o tipo *NFC-e (cupom)*, para você acompanhar a situação, consultar, cancelar (dentro do prazo), descartar ou inutilizar o número. O envio e a impressão do cupom continuam sendo feitos pelo PDV; nelas ficam desabilitados o envio, a contingência SVC/EPEC, a carta de correção e o e-mail.
 
+## Frente de caixa (PDV)
+
+O PDV é a tela de venda rápida do balcão, para usar com o leitor de código de barras e o teclado.
+
+**Caixa livre.** Sem venda em andamento, a tela mostra *Caixa livre* (com a logo da empresa, quando configurada). Passe o primeiro produto para começar.
+
+**Durante a venda:**
+
+- O campo no alto recebe o código de barras, o código ou parte da descrição. `3*código` lança três unidades.
+- A lista mostra cada item com a descrição e, embaixo, o código (e o lote). A coluna *Desconto* só aparece quando algum item tem desconto.
+- À direita ficam o **total a pagar**, a quantidade de itens, o cliente (**F5**) e o CPF na nota (**F6**), e os botões **Receber (F10)**, **Em espera (F8)** e **Cancelar venda (F11)**.
+- O rodapé mostra os atalhos mais usados no momento; também dá para clicar neles. **F1** abre a lista de todos os atalhos.
+
+**Receber (F10).** Informe o valor em **Dinheiro (F2)**, **Pix (F3)** ou **Cartão (F4)**. Os botões *Exato* e de valores redondos preenchem o dinheiro com um clique. A faixa de baixo mostra o **troco** ou quanto **falta**. **F10** ou **Enter** conclui.
+
+**Venda concluída.** A tela mostra o troco em destaque e a situação da NFC-e. **Enter** abre a próxima venda.
+
 ## Cancelar uma venda
 
 Venda **não se exclui**: para desfazer uma venda existe o **cancelamento**. Na lista, clique na **lixeira** da linha (ou selecione e use o botão de cancelar). Escolha o motivo:
