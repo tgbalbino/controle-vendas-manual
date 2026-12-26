@@ -163,6 +163,16 @@ Antes de ajustar o estoque de um produto, abra o **Rastro do produto** e clique 
 
 A contagem de estoque aberta e a venda que já faz parte de um romaneio ou de uma ordem de serviço aparecem sem efeito, só para informação. Documentos antigos esquecidos em aberto também aparecem: finalize ou cancele o que não vale mais.
 
+### Conferir a partir da última contagem
+
+A aba **Desde a contagem** do **Rastro do produto** parte do que foi contado na última contagem finalizada do produto e soma cada movimento feito depois: entradas, saídas, cancelamentos, ordem de serviço, romaneio e alterações diretas. A coluna **Deveria haver** mostra o saldo esperado após cada linha, e o rodapé resume quanto foi contado, quanto deveria haver hoje e quanto o sistema tem.
+
+1. Abra a aba e conte o produto de novo.
+2. Se o físico for diferente do que **deveria haver**, confira as linhas da lista contra os papéis e veja a aba **Pendências**.
+3. Se o rodapé apontar diferença entre o que deveria haver e o sistema, veja as linhas **Durante a contagem**: são movimentos feitos enquanto a contagem estava aberta.
+
+Contagens anteriores à instalação do registro de movimentações não servem de ponto de partida: faça uma nova contagem.
+
 ## Lotes e validade
 
 Produtos com controle de lotes seguem as regras de [Lote e validade](25-lote-e-validade.md). Confira as quantidades e a validade antes de finalizar.
