@@ -357,6 +357,8 @@ As NFC-e (cupom) do PDV também aparecem na lista de **Operações > NF-e**, com
 
 O PDV é a tela de venda rápida do balcão, para usar com o leitor de código de barras e o teclado.
 
+**Abrir o caixa.** Sem turno aberto, **F12** abre o turno: informe o valor que está na gaveta para troco.
+
 **Caixa livre.** Sem venda em andamento, a tela mostra *Caixa livre* (com a logo da empresa, quando configurada). Passe o primeiro produto para começar.
 
 **Durante a venda:**
@@ -375,6 +377,21 @@ O PDV é a tela de venda rápida do balcão, para usar com o leitor de código d
 **Se o cupom não sair,** o sistema mostra o motivo (impressora desligada, sem papel, fila pausada, cupom parado na fila) e pergunta se quer tentar de novo. O que ficou parado na fila é apagado, para não sair duas vezes. Algumas impressoras não informam o estado ao Windows: confira sempre o papel.
 
 **Se o PDV fechar no meio da venda.** O sistema guarda a venda a cada item. Ao tentar fechar com uma venda em andamento, ele pergunta antes (o padrão é **Não**). Se o programa fechar, travar ou o computador desligar, ao abrir o PDV de novo aparece a pergunta **Retomar essa venda?**, com a quantidade de itens, o valor e o horário. Respondendo **Sim**, os itens voltam com os preços, descontos, cliente e CPF. Respondendo **Não**, o sistema pede a confirmação e o **motivo**, como no **F11**; quem não é administrador também informa a senha de liberação. O descarte fica registrado. Sem o motivo ou a senha, a venda continua guardada e a pergunta volta. A venda só é oferecida no mesmo turno do caixa.
+
+### Sangria e suprimento
+
+Com o caixa sem venda na tela, **Ctrl+S** registra dinheiro que sai da gaveta (**Sangria**) ou que entra nela (**Suprimento**), sem ser venda. Informe o valor e o motivo. Quem não é administrador também informa a senha de liberação. Lance sempre na hora: retirada sem lançamento aparece como falta no fechamento.
+
+### Fechar o caixa (turno)
+
+1. Conclua ou cancele a venda que estiver na tela e tecle **Ctrl+T**.
+2. Se houver venda guardada ou em espera no turno, o sistema pergunta se pode descartar (o padrão é **Não**). Para descartar, informe o motivo (e a senha, se não for administrador). Respondendo **Não**, o turno continua aberto: retome a venda (**F9** nas vendas em espera).
+3. Conte a gaveta e informe o **dinheiro** (com o troco inicial), o total em **Pix** e o total em **cartão** (pelos comprovantes). O sistema não mostra quanto deveria haver.
+4. Confirme. **Depois de fechado não dá para alterar.**
+
+Fecha o turno quem o abriu. Se essa pessoa não puder, um administrador entra no mesmo caixa e usa **Ctrl+T**.
+
+O administrador vê o esperado, o contado e a diferença logo depois de fechar e, a qualquer momento, em **Ctrl+Shift+T** (Conferência dos turnos). Diferença negativa é falta; positiva é sobra.
 
 Ao abrir, o PDV também:
 
