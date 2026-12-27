@@ -374,7 +374,7 @@ O PDV é a tela de venda rápida do balcão, para usar com o leitor de código d
 
 **Se o cupom não sair,** o sistema mostra o motivo (impressora desligada, sem papel, fila pausada, cupom parado na fila) e pergunta se quer tentar de novo. O que ficou parado na fila é apagado, para não sair duas vezes. Algumas impressoras não informam o estado ao Windows: confira sempre o papel.
 
-**Se o PDV fechar no meio da venda.** O sistema guarda a venda a cada item. Ao tentar fechar com uma venda em andamento, ele pergunta antes (o padrão é **Não**). Se o programa fechar, travar ou o computador desligar, ao abrir o PDV de novo aparece a pergunta **Retomar essa venda?**, com a quantidade de itens, o valor e o horário. Respondendo **Sim**, os itens voltam com os preços, descontos, cliente e CPF. Respondendo **Não**, o sistema pede a confirmação antes de descartar. A venda só é oferecida no mesmo turno do caixa.
+**Se o PDV fechar no meio da venda.** O sistema guarda a venda a cada item. Ao tentar fechar com uma venda em andamento, ele pergunta antes (o padrão é **Não**). Se o programa fechar, travar ou o computador desligar, ao abrir o PDV de novo aparece a pergunta **Retomar essa venda?**, com a quantidade de itens, o valor e o horário. Respondendo **Sim**, os itens voltam com os preços, descontos, cliente e CPF. Respondendo **Não**, o sistema pede a confirmação e o **motivo**, como no **F11**; quem não é administrador também informa a senha de liberação. O descarte fica registrado. Sem o motivo ou a senha, a venda continua guardada e a pergunta volta. A venda só é oferecida no mesmo turno do caixa.
 
 Ao abrir, o PDV também:
 
