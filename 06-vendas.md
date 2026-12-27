@@ -338,6 +338,10 @@ O PDV é a tela de venda rápida do balcão, para usar com o leitor de código d
 
 **Venda concluída.** A tela mostra o troco em destaque e a situação da NFC-e. **Enter** abre a próxima venda.
 
+**Cupom direto na impressora.** Em **Ctrl+I**, escolha a impressora térmica deste caixa. O cupom sai sozinho quando a NFC-e é autorizada, sem mostrar o DANFE, com o aviso *Imprimindo...* na tela. **Ctrl+R** reimprime o da última venda. Para ver o cupom na tela antes, marque **Mostrar o cupom (DANFE) na tela em vez de imprimir direto**.
+
+**Se o cupom não sair,** o sistema mostra o motivo (impressora desligada, sem papel, fila pausada, cupom parado na fila) e pergunta se quer tentar de novo. O que ficou parado na fila é apagado, para não sair duas vezes. Algumas impressoras não informam o estado ao Windows: confira sempre o papel.
+
 ## Cancelar uma venda
 
 Venda **não se exclui**: para desfazer uma venda existe o **cancelamento**. Na lista, clique na **lixeira** da linha (ou selecione e use o botão de cancelar). Escolha o motivo:
