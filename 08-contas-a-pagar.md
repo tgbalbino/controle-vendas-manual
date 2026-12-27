@@ -37,6 +37,17 @@ Clique em **Salvar** e confirme. Escolha sempre a categoria certa: é o que faz 
 3. Confira a **data**, o **valor pago**, os **juros** e a **forma de pagamento**.
 4. Clique em **Confirmar**.
 
+## Pagar vários títulos de uma vez
+
+1. Use os filtros para deixar na aba **Em Aberto** os títulos que vai pagar (por exemplo, os que vencem hoje).
+2. Clique no botão **Baixar vários títulos** (lista com marcas, ao lado do botão de sair).
+3. Marque os títulos, um a um ou pelos botões **Marcar todos** e **Marcar os títulos vencidos**.
+4. Informe a **data do pagamento** e a **forma de pagamento**, que valem para todos os marcados.
+5. Se precisar, altere o **valor a pagar** (para pagar só uma parte) ou os **juros** de cada título.
+6. Clique em **Baixar os títulos marcados**, confira o total e confirme.
+
+Se algum dos títulos tiver sido alterado ou pago por outra pessoa enquanto a lista estava aberta, **nenhum** é baixado: feche, atualize a lista e tente de novo. Para desfazer um pagamento, estorne um título por vez no **Histórico de Baixas**.
+
 ## Ver e estornar pagamentos
 
 Na aba **Histórico de Baixas**, selecione o pagamento errado e clique em **Estornar Baixa**. O título volta a ficar em aberto.

@@ -26,6 +26,12 @@ Se faltar algo, o sistema mostra a lista completa:
 
 ![Campos obrigatórios](img/12-pessoa-obrigatorios.png)
 
+## Lista de municípios
+
+A lista de cidades se atualiza sozinha: uma vez por dia, ao entrar no sistema, ele confere se há uma lista nova na internet. Só inclui cidades que faltam e corrige nomes; nenhum cadastro perde a cidade.
+
+Para atualizar na hora, abra a pesquisa de cidade no cadastro e clique no botão **Atualizar a lista de municípios pela internet** (setas em círculo). A mensagem informa quantas cidades foram incluídas e corrigidas, ou que a lista já está atualizada.
+
 ## Abas úteis
 
 | Aba | Para quê |

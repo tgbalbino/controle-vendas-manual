@@ -87,6 +87,7 @@ Passo a passo curto das tarefas do dia a dia: [**Como fazer**](21-como-fazer.md)
 | Ver o que já foi recebido (recebimentos, baixas, parcelas pagas juntas) | [Consulta de recebimentos](07-recebimentos.md#consultar-o-que-já-foi-recebido) |
 | Estornar recebimento (cancelar recebimento) | [Estornar um recebimento](07-recebimentos.md#estornar-um-recebimento) |
 | Lançar conta a pagar (boleto, despesa) | [Lançar uma conta](08-contas-a-pagar.md#lançar-uma-conta) |
+| Pagar várias contas de uma vez | [Pagar vários títulos](08-contas-a-pagar.md#pagar-vários-títulos-de-uma-vez) |
 | Pagar conta (baixar conta) | [Pagar](08-contas-a-pagar.md#pagar-baixar) |
 | Estornar pagamento (cancelar pagamento) | [Ver e estornar pagamentos](08-contas-a-pagar.md#ver-e-estornar-pagamentos) |
 | Excluir conta a pagar, alterar conta | [Alterar ou excluir um título](08-contas-a-pagar.md#alterar-ou-excluir-um-título) |

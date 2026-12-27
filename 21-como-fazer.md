@@ -114,6 +114,10 @@ Em **Financeiro > Contas a Pagar**, aba **Em Aberto**:
 
 Pagou errado? Aba **Histórico de Baixas**, **Estornar Baixa**. Mais detalhes: [Pagar](08-contas-a-pagar.md#pagar-baixar).
 
+## Como pagar várias contas de uma vez
+
+Em **Financeiro > Contas a Pagar**, clique em **Baixar vários títulos**, marque o que vai pagar, informe a data e a forma de pagamento e confirme. Mais detalhes: [Pagar vários títulos de uma vez](08-contas-a-pagar.md#pagar-vários-títulos-de-uma-vez).
+
 ## Como mudar o preço de um produto
 
 Em **Cadastros > Produto > Produtos**, pesquise o produto, clique em **Alterar**, mude o preço e **Salvar**. As vendas já feitas **continuam com o preço antigo** e a aba **Histórico de Preço** guarda a mudança.
