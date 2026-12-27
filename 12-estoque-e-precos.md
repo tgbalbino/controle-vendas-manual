@@ -30,6 +30,8 @@ Em **Operações > Estoque > Saldo mensal de estoque**, escolha o depósito e o 
 
 ![Consulta de dois produtos com meses expandidos](img/80-saldo-mensal-estoque.png)
 
+**Entradas** e **Saídas** mostram o que realmente entrou ou saiu em cada operação: faturar uma ordem de serviço ou uma venda ligada ao romaneio, em que a mercadoria já tinha saído, não soma nas duas colunas. Meses gravados antes desta mudança não são recalculados.
+
 A grade mostra a unidade de cada produto. As quantidades seguem a precisão da unidade, por exemplo **UN** sem casas decimais e **KG** com três.
 
 | Coluna | O que mostra |
@@ -147,6 +149,10 @@ Antes do primeiro dia, o estoque de cada produto precisa ser carregado. Nesta pr
 Se depois o saldo não bater com a prateleira, anote o produto e a quantidade contada e fale com o suporte. **Não faça uma venda de mentira** para acertar o estoque: ela entra no faturamento e no financeiro.
 
 **O que entra na contagem.** Ao carregar os produtos, entram todos os produtos ativos e também os **inativos que ainda têm saldo** (positivo ou negativo), marcados com **(INATIVO)** antes do nome. Despesas ficam de fora. Para finalizar, informe a quantidade de todos os itens, inclusive a dos inativos; se não há nada na prateleira, informe **0**.
+
+**Lista para anotar na prateleira.** A *Listagem de Produto para Conferência* traz os mesmos produtos da contagem: ativos e inativos com saldo (marcados com **(INATIVO)**), sem despesas.
+
+**Sobras e faltas de uma contagem.** Na aba **Listagem** da contagem, selecione uma contagem finalizada e clique em **Ver sobras e faltas da contagem selecionada...** (ou dê dois cliques na linha). A janela mostra o saldo que o sistema tinha, o contado, a sobra e a falta de cada produto. Desmarque **Mostrar somente itens com diferença** para ver todos, e use **Imprimir** para a lista em papel.
 
 **Contagem finalizada não se altera nem se apaga.** Se uma quantidade saiu errada, faça uma nova contagem. Se duas estações estiverem com a mesma contagem aberta e uma delas finalizar, a outra avisa e atualiza a tela na próxima ação.
 
