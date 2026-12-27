@@ -382,6 +382,8 @@ O PDV é a tela de venda rápida do balcão, para usar com o leitor de código d
 
 Com o caixa sem venda na tela, **Ctrl+S** registra dinheiro que sai da gaveta (**Sangria**) ou que entra nela (**Suprimento**), sem ser venda. Informe o valor e o motivo. Quem não é administrador também informa a senha de liberação. Lance sempre na hora: retirada sem lançamento aparece como falta no fechamento.
 
+Com a impressora do cupom configurada (**Ctrl+I**), sai um **comprovante** com o valor, o motivo, quem lançou e as linhas de assinatura.
+
 ### Fechar o caixa (turno)
 
 1. Conclua ou cancele a venda que estiver na tela e tecle **Ctrl+T**.
@@ -392,6 +394,8 @@ Com o caixa sem venda na tela, **Ctrl+S** registra dinheiro que sai da gaveta (*
 Fecha o turno quem o abriu. Se essa pessoa não puder, um administrador entra no mesmo caixa e usa **Ctrl+T**.
 
 O administrador vê o esperado, o contado e a diferença logo depois de fechar e, a qualquer momento, em **Ctrl+Shift+T** (Conferência dos turnos). Diferença negativa é falta; positiva é sobra.
+
+**Comprovante do fechamento.** Ao fechar, a impressora do caixa imprime os valores contados, as sangrias e suprimentos do turno e as linhas de assinatura, **sem** o esperado. O administrador reimprime, com esperado e diferença, pelo botão **Imprimir turno** da conferência. Se o papel não sair, o sistema avisa e pergunta se quer tentar de novo; o lançamento continua gravado.
 
 Ao abrir, o PDV também:
 
