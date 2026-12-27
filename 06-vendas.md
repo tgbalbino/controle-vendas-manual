@@ -295,7 +295,20 @@ O primeiro envio de uma série (quando a numeração ainda não foi definida) é
 
 ## Venda para consumidor final de outro estado
 
-Se a empresa é do **Regime Normal** (ou do Simples acima do sublimite) e o cliente é de **outro estado** e **não contribuinte** do ICMS, a nota precisa do DIFAL, que o sistema ainda não calcula. O envio é recusado com a mensagem "exige o DIFAL", e nenhum número é usado. Confira no cadastro do cliente o indicador de inscrição estadual e a cidade. Se estiverem certos, fale com o contador: por enquanto essa nota não sai pelo sistema. Empresa do Simples Nacional ou MEI não é afetada, nem item isento ou não tributado.
+Se a empresa é do **Regime Normal** (ou do Simples acima do sublimite) e o cliente é de **outro estado** e **não contribuinte** do ICMS, a nota leva o **DIFAL**. O sistema calcula a partir da regra fiscal daquela UF de destino. Preencha na regra, com o contador:
+
+| Campo | O que informar |
+|---|---|
+| **ICMS %** | a alíquota interestadual: 4, 7 ou 12 |
+| **DIFAL: ICMS interno do destino %** | a alíquota interna do estado do cliente |
+| **DIFAL: FCP do destino %** | o fundo de combate à pobreza do estado, ou zero |
+| **DIFAL: base** | **SIMPLES** ou **POR_DENTRO**, conforme o contador |
+
+Os três campos do DIFAL são preenchidos juntos, e nenhum vem pronto. Ao copiar uma regra para outra UF eles ficam em branco, porque cada estado tem os seus. Regra já usada em nota não se altera: crie uma nova revisão. Depois de cadastrar, gere o rascunho de novo.
+
+Sem esses dados o envio é recusado com a mensagem "exige o DIFAL", e nenhum número é usado. Empresa do Simples Nacional ou MEI, item isento ou não tributado e entrega no estado da própria empresa não levam DIFAL.
+
+O sistema gera o DIFAL na nota, mas **não emite a guia de recolhimento**: combine com o contador como recolher.
 
 ## Quando a nota não autoriza: contingência
 
