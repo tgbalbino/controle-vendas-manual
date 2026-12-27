@@ -1,4 +1,4 @@
-# 6. Vendas (sem nota fiscal)
+﻿# 6. Vendas (sem nota fiscal)
 
 [Voltar ao índice](README.md)
 
@@ -313,6 +313,17 @@ Na nota emitida, os valores do DIFAL e do FCP aparecem nas **informações compl
 **Na devolução dessa venda**, a SEFAZ aceita a nota de entrada sem o DIFAL, e é assim que ela sai. Se o contador pedir os valores, escolha em **Configuração fiscal > Notas de devolução**, no campo "DIFAL na nota de devolução de venda", em que lugar eles vão: no ICMS da UF de destino (como na venda) ou no da UF de origem. Base e alíquotas são copiadas da nota da venda, na proporção devolvida. Se a venda foi emitida por outro sistema, preencha os três campos do DIFAL na regra fiscal de devolução.
 
 O sistema gera o DIFAL na nota, mas **não emite a guia de recolhimento**: combine com o contador como recolher.
+
+### Mercadoria com ICMS-ST já retido
+
+Para revender mercadoria que já veio com o ICMS retido por substituição tributária, use na regra fiscal o **CST 60** (Regime Normal) ou o **CSOSN 500** (Simples Nacional), com a alíquota de ICMS zero e o CFOP indicado pelo contador (em venda dentro do estado, em geral 5405). O valor da nota não muda.
+
+- O produto precisa ter o **CEST** no cadastro; sem ele a NF-e é recusada antes do envio.
+- Na NFC-e, o CFOP deve ser 5405, 5656, 5667 ou 5910.
+- Venda a **outro estado** para consumidor final não contribuinte com esses códigos ainda não é emitida.
+- A nota sai sem os valores retidos na compra. Algumas UFs os exigem na venda para revenda; se a SEFAZ recusar por falta deles (rejeição 938), fale com o suporte.
+
+Quando a sua empresa é quem **cobra** o ICMS-ST do cliente (indústria, importador ou distribuidor substituto: CST 10, 30 e 70, CSOSN 201 e 202), o sistema ainda não emite a nota.
 
 ## Quando a nota não autoriza: contingência
 
