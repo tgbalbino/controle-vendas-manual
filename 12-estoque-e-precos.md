@@ -150,6 +150,10 @@ Se depois o saldo não bater com a prateleira, anote o produto e a quantidade co
 
 **O que entra na contagem.** Ao carregar os produtos, entram todos os produtos ativos e também os **inativos que ainda têm saldo** (positivo ou negativo), marcados com **(INATIVO)** antes do nome. Despesas ficam de fora. Para finalizar, informe a quantidade de todos os itens, inclusive a dos inativos; se não há nada na prateleira, informe **0**.
 
+**Contar só uma parte do estoque.** Ao clicar em **Produtos**, deixe **Todos os produtos** marcado ou desmarque e escolha as **categorias** que vai contar; **(sem categoria)** reúne os produtos que não têm categoria. A linha acima da grade mostra as categorias da contagem. Enquanto a contagem estiver aberta, clique em **Produtos** de novo para mudar a escolha: o que você já contou continua na lista e o que ainda não foi contado, das categorias desmarcadas, sai. Depois de mudar a lista, clique em **Carregar Saldos** outra vez. O ajuste de estoque vale só para os produtos da lista; os outros não mudam.
+
+**Contagem cega.** Ao criar a contagem (botão **+**), o sistema pergunta **Fazer contagem cega?**. Respondendo **Sim**, o saldo do sistema não aparece para quem está contando (nem na grade, nem na contagem por lote, nem no aviso de movimento). Os saldos, as sobras e as faltas aparecem depois de finalizada. A escolha não pode ser mudada depois. Ela vale para a tela de contagem: quem tem acesso à consulta de produtos continua vendo o estoque por lá.
+
 **Lista para anotar na prateleira.** A *Listagem de Produto para Conferência* traz os mesmos produtos da contagem: ativos e inativos com saldo (marcados com **(INATIVO)**), sem despesas.
 
 **Se o estoque mudar no meio da contagem.** Ao finalizar, o sistema avisa quais produtos tiveram movimento (venda, compra ou outro) desde que o saldo foi carregado e oferece **recarregar o saldo**, mantendo o que você contou. Antes de finalizar de novo, confira: a quantidade contada deve ser a que está na prateleira agora. Se a venda ou a compra foi feita **depois** de você contar aquele produto, corrija a quantidade.
