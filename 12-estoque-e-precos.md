@@ -152,6 +152,8 @@ Se depois o saldo não bater com a prateleira, anote o produto e a quantidade co
 
 **Lista para anotar na prateleira.** A *Listagem de Produto para Conferência* traz os mesmos produtos da contagem: ativos e inativos com saldo (marcados com **(INATIVO)**), sem despesas.
 
+**Se o estoque mudar no meio da contagem.** Ao finalizar, o sistema avisa quais produtos tiveram movimento (venda, compra ou outro) desde que o saldo foi carregado e oferece **recarregar o saldo**, mantendo o que você contou. Antes de finalizar de novo, confira: a quantidade contada deve ser a que está na prateleira agora. Se a venda ou a compra foi feita **depois** de você contar aquele produto, corrija a quantidade.
+
 **Sobras e faltas de uma contagem.** Na aba **Listagem** da contagem, selecione uma contagem finalizada e clique em **Ver sobras e faltas da contagem selecionada...** (ou dê dois cliques na linha). A janela mostra o saldo que o sistema tinha, o contado, a sobra e a falta de cada produto. Desmarque **Mostrar somente itens com diferença** para ver todos, e use **Imprimir** para a lista em papel.
 
 **Contagem finalizada não se altera nem se apaga.** Se uma quantidade saiu errada, faça uma nova contagem. Se duas estações estiverem com a mesma contagem aberta e uma delas finalizar, a outra avisa e atualiza a tela na próxima ação.

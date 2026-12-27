@@ -310,6 +310,8 @@ Sem esses dados o envio é recusado com a mensagem "exige o DIFAL", e nenhum nú
 
 Na nota emitida, os valores do DIFAL e do FCP aparecem nas **informações complementares** do DANFE.
 
+**Na devolução dessa venda**, a SEFAZ aceita a nota de entrada sem o DIFAL, e é assim que ela sai. Se o contador pedir os valores, escolha em **Configuração fiscal > Notas de devolução**, no campo "DIFAL na nota de devolução de venda", em que lugar eles vão: no ICMS da UF de destino (como na venda) ou no da UF de origem. Base e alíquotas são copiadas da nota da venda, na proporção devolvida. Se a venda foi emitida por outro sistema, preencha os três campos do DIFAL na regra fiscal de devolução.
+
 O sistema gera o DIFAL na nota, mas **não emite a guia de recolhimento**: combine com o contador como recolher.
 
 ## Quando a nota não autoriza: contingência
