@@ -308,6 +308,8 @@ Os três campos do DIFAL são preenchidos juntos, e nenhum vem pronto. Ao copiar
 
 Sem esses dados o envio é recusado com a mensagem "exige o DIFAL", e nenhum número é usado. Empresa do Simples Nacional ou MEI, item isento ou não tributado e entrega no estado da própria empresa não levam DIFAL.
 
+Na nota emitida, os valores do DIFAL e do FCP aparecem nas **informações complementares** do DANFE.
+
 O sistema gera o DIFAL na nota, mas **não emite a guia de recolhimento**: combine com o contador como recolher.
 
 ## Quando a nota não autoriza: contingência
