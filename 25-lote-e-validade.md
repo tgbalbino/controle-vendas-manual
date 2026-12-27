@@ -10,11 +10,11 @@ O saldo existente entra em **SALDO-INICIAL**, sem validade. Confira as prateleir
 
 ## Comprar e vender
 
-Ao finalizar uma compra de produto controlado, informe número, validade e quantidade de cada lote. A soma deve ser igual à quantidade do item. A fabricação é opcional. Se a nota XML trouxer lotes completos, eles são aproveitados na entrada. Revise os itens pendentes antes de finalizar.
+Ao finalizar uma compra de produto controlado, informe número, validade e quantidade de cada lote. A soma deve ser igual à quantidade do item. O número do lote não diferencia maiúsculas de minúsculas, e o mesmo lote não pode aparecer em duas linhas do item. A fabricação é opcional. Se a nota XML trouxer lotes completos, eles são aproveitados na entrada. Revise os itens pendentes antes de finalizar.
 
 Na venda, o sistema usa primeiro o lote que vence antes. Em **Administração > Configuração do sistema > Lotes**, o administrador pode exigir escolha manual ou permitir a troca. Lotes bloqueados e abaixo do prazo mínimo ficam fora da seleção automática. Para vender vencidos, habilite a opção e solicite a senha e o motivo da liberação.
 
-No PDV, digite ou leia o número do lote ao incluir o produto controlado. A quantidade precisa caber no saldo desse lote. Ao mudar a quantidade, informe o lote novamente. Uma venda em espera conserva o lote informado.
+No PDV, digite ou leia o número do lote ao incluir o produto controlado. A quantidade precisa caber no saldo desse lote. Se o número existir com mais de uma validade, sai o que vence primeiro. Ao mudar a quantidade, informe o lote novamente. Uma venda em espera conserva o lote informado.
 
 ## Consultar e bloquear
 

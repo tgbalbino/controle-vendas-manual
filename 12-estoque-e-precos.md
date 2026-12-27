@@ -101,6 +101,7 @@ Com a opção ligada:
 
 - Ao **finalizar a saída** do romaneio, tudo o que foi carregado sai do estoque.
 - Ao **finalizar o retorno**, o que voltou entra de novo no estoque. Depois disso a quantidade de retorno só muda se o retorno for **estornado**.
+- Na tela de retorno, a coluna **Máx. a voltar** mostra quanto ainda pode voltar de cada produto (a coluna **Qtd. Venda** só é preenchida depois de consistir).
 - O retorno não pode passar do que foi **carregado menos o que já foi vendido** nas vendas ligadas. Se passar, o sistema recusa e informa o produto e o máximo que pode voltar.
 - Venda ligada faturada **depois** do retorno baixa do depósito a parte que já tinha voltado.
 - A venda de **pronta entrega** do vendedor, feita no dia do romaneio, é ligada a ele automaticamente e **não baixa o estoque de novo**: a mercadoria já saiu na carga. Entrega futura e venda do depósito continuam baixando normalmente. Produto vendido que não estava na carga também baixa normalmente.
@@ -110,6 +111,8 @@ Com a opção ligada:
 - **Produto com controle de lote:** a carga sai dos lotes que vencem primeiro, sem perguntar. A venda ligada usa os lotes que estão no carro (o que passar da carga sai do depósito), e o retorno volta para os lotes da carga. Se os lotes liberados não cobrem a quantidade, a saída do romaneio é recusada.
 
 O **Rastro do produto** mostra a carga, o retorno e o estorno de cada romaneio. A diferença (carregado menos retornado menos vendido) fica registrada como pendente até alguém explicar o motivo.
+
+Para explicar, abra o romaneio retornado em **Retorno de romaneio** e clique em **Diferenças**. Marque a linha, escolha o que aconteceu (perda, cobrar do vendedor, erro de contagem, venda ainda não lançada), escreva o motivo e clique em **Registrar este item**. O registro não pode ser alterado e **não muda o estoque**: se a mercadoria for encontrada, acerte o saldo pela contagem.
 
 ## Baixa de estoque: perda, vencimento, avaria
 
