@@ -293,6 +293,10 @@ Em **Operações > NF-e em lote por romaneio...**, escolha o romaneio. A lista m
 
 O primeiro envio de uma série (quando a numeração ainda não foi definida) é feito pela tela **NF-e: documentos e envio**, por um administrador. Transporte e informações adicionais de uma nota específica continuam sendo ajustados no rascunho dela, antes do envio.
 
+## Venda para consumidor final de outro estado
+
+Se a empresa é do **Regime Normal** (ou do Simples acima do sublimite) e o cliente é de **outro estado** e **não contribuinte** do ICMS, a nota precisa do DIFAL, que o sistema ainda não calcula. O envio é recusado com a mensagem "exige o DIFAL", e nenhum número é usado. Confira no cadastro do cliente o indicador de inscrição estadual e a cidade. Se estiverem certos, fale com o contador: por enquanto essa nota não sai pelo sistema. Empresa do Simples Nacional ou MEI não é afetada, nem item isento ou não tributado.
+
 ## Quando a nota não autoriza: contingência
 
 **Contingência** é a emissão da NF-e por um caminho alternativo quando a SEFAZ do seu estado está fora do ar. Ela é uma decisão sua (de um administrador): o sistema nunca troca sozinho.
