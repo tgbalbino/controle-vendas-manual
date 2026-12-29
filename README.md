@@ -111,6 +111,7 @@ Passo a passo curto das tarefas do dia a dia: [**Como fazer**](21-como-fazer.md)
 | Relatório de vendas, relatório de contas a receber | [Vendas](14-fechamento-do-dia.md#relatórios-de-vendas) ou [contas a receber](14-fechamento-do-dia.md#relatórios-de-contas-a-receber) |
 | Backup (cópia de segurança) | [Backup](13-empresa-impressao-e-backup.md#backup-cópia-de-segurança) |
 | Dados da empresa, logotipo, impressora | [Empresa e impressão](13-empresa-impressao-e-backup.md) |
+| Um menu não aparece (módulos da licença) | [Módulos da sua licença](13-empresa-impressao-e-backup.md#módulos-da-sua-licença) |
 | Somente consulta (licença) e outras dúvidas | [Dúvidas frequentes](09-rotina-e-duvidas.md#dúvidas-frequentes) |
 | Bloquear a tela, sistema bloqueado, logout (trocar de usuário) | [Bloquear e trocar de usuário](01-primeiros-passos.md#bloquear-a-tela-e-trocar-de-usuário) |
 | Atalhos do teclado | [Folha rápida](15-folha-rapida.md) |

@@ -46,3 +46,27 @@ O backup automático fica **no mesmo computador**. Copie o arquivo mais recente 
 - Cópia que fica só no mesmo computador não protege contra defeito ou furto.
 - Guarde os arquivos com cuidado: eles contêm os dados dos clientes.
 - Para **recuperar** um backup, chame o suporte. Não tente por conta própria.
+
+## Módulos da sua licença
+
+Além do sistema base (cadastros, vendas, orçamentos, compras, estoque, contas a receber e a pagar, comissões, relatórios e backup), a licença pode ter módulos. O que não foi contratado não aparece no sistema.
+
+Para ver os seus, abra **Sobre**: os **Módulos liberados** aparecem em etiquetas verdes. Se o seu contrato mudou e o sistema ainda não mostra, abra **Administração > Licenciamento**, clique em **Confirmar** e depois feche e abra o sistema.
+
+| Módulo | O que libera |
+|---|---|
+| Fiscal | Nota fiscal (NF-e e NFC-e), notas recebidas e manifestação, regras de impostos |
+| PDV | Frente de caixa |
+| Força de vendas | Pedidos do aplicativo do vendedor e envio de dados para ele |
+| Logística | Romaneio, retorno, dashboard de romaneio e MDF-e (o MDF-e também precisa do Fiscal) |
+| Ordem de serviço | Ordens de serviço, serviços e relatório de OS |
+| Boletos | Convênios e emissão de boletos |
+| Cashback | Geração de saldo de cashback e avisos por WhatsApp e e-mail |
+
+### O que continua mesmo sem o módulo
+
+Nada do que já foi feito se perde.
+
+- **Notas, pedidos, romaneios, ordens de serviço e boletos que já existem** continuam na consulta, para você acompanhar e encerrar. Só não se cria um novo.
+- **Frente de caixa:** se ficou um turno aberto, o caixa abre para fechar o turno, mas não vende.
+- **Cashback:** o saldo que o cliente já tem continua podendo ser usado. Não se gera saldo novo.
