@@ -69,6 +69,15 @@ No cadastro, ao **Alterar** o produto, abra a aba **Fotos**. Cada produto pode t
 
 ### Catálogo de produtos
 
-Em **Relatórios e análises > Catálogo de produtos**, escolha os filtros (categoria, busca, só com foto, só com estoque, inativos), a **tabela de preço** da hora (ou sem preço), quantas fotos por página (2, 4, 6 ou 9) e a ordem. **Visualizar** mostra a prévia e permite imprimir; **Salvar PDF** grava o arquivo para enviar ao cliente; **Ver fotos** abre o carrossel com os mesmos filtros e a mesma tabela de preço.
+Em **Relatórios e análises > Catálogo de produtos**, escolha os filtros (categoria, busca, só com foto, só com estoque, inativos), a **tabela de preço** da hora (ou sem preço), quantos produtos por página (2, 4, 6 ou 9) e a ordem. **Visualizar** mostra a prévia e permite imprimir; **Salvar PDF** grava o arquivo para enviar ao cliente; **Ver fotos** abre o carrossel com os mesmos filtros e a mesma tabela de preço.
+
+Desmarque **Imprimir foto** para um catálogo só com os dados; nesse caso o filtro **Só produtos com foto** fica desligado.
+
+Em **Código no produto**, escolha **QR Code**, **Código de barras** ou os dois. Com 2 ou 4 produtos por página eles saem ao lado da foto; com 6 ou 9, embaixo.
+
+- O **QR Code** identifica o produto pelo número do cadastro.
+- O **Código de barras** é o campo **Cód. barras** do produto. Quem não tem esse campo preenchido sai sem as barras, e a tela informa quantos são.
+
+Antes de distribuir, imprima uma página e confira a leitura no tamanho escolhido.
 
 Para mandar pelo **WhatsApp**, informe o telefone com DDD (opcional) e clique em **WhatsApp**: o sistema gera o PDF, copia o arquivo e abre o WhatsApp. Na conversa, use **Ctrl+V** para anexar o PDF e envie.
