@@ -73,3 +73,11 @@ Acima da grade ficam três totais: **comissão fechada no período**, **pago no 
 Leia as [regras dos cadastros](02-regras-dos-cadastros.md). Em resumo: **atualize** os dados da mesma pessoa, **nunca troque por outra**, **desative** quem não usa mais.
 
 O sistema também não deixa desmarcar um papel que já tem movimento (por exemplo, tirar **É Cliente** de quem já comprou).
+
+## Importar clientes cadastrados no aplicativo
+
+Na tela **Importação Mobile**, clique em **Processar Pedidos**. Esse botão também busca os clientes cadastrados no aplicativo, mesmo quando ainda não há pedidos. Confira a quantidade de clientes novos na aba **Resumo** e os detalhes na aba **Log**.
+
+A ausência de vendedor habilitado ou de reprocessamentos para consultar pedidos é registrada no log e não impede a busca dos clientes. Não é necessário lançar um pedido para importar cadastros.
+
+Se aparecer o aviso de que não há vendedores ativos com acesso ao aplicativo, abra **Pessoas**, selecione o vendedor e confira **Vendedor ativo** e **Acesso ao aplicativo mobile** na aba **Vendedor**. A busca de clientes continua normalmente.
