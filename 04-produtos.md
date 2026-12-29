@@ -43,6 +43,8 @@ Menu **Cadastros > Produto > Produtos** (atalho `F2`).
 
 3. Clique em **Salvar**.
 
+Se o **Preço à vista** ficar em 0,00, o sistema pergunta **Salvar o produto assim mesmo?** antes de gravar. Responda **Não** para informar o preço.
+
 Há um botão de **copiar** na tela de produtos, útil para cadastrar uma variação (outro tamanho ou sabor). Revise descrição, código de barras e preço da cópia.
 
 ### Preços

@@ -145,9 +145,13 @@ Quantos dias de antecedência avisar fica em **Administração > Configuração 
 
 **Atenção: é uma estimativa.** O sistema não sabe de qual lote saiu cada venda. Ele considera que o saldo atual é das compras mais recentes e que se vende primeiro o lote mais antigo. Confira as prateleiras antes de dar baixa.
 
+## Transferência para outra empresa
+
+A transferência é lançada em **Operações > Saídas > Outras Saídas**, no **Tipo** **Transferência**, informando a **Filial destino** e os produtos; ao finalizar, o estoque baixa. O tipo só aparece na lista com a opção **Permitir transferências entre empresas** marcada em **Administração > Configuração > aba Vendas** (e é preciso ter o vendedor padrão definido). Antes de ligar, combine com o suporte como a outra empresa vai receber a mercadoria.
+
 ## Estoque inicial e acertos
 
-Antes do primeiro dia, o estoque de cada produto precisa ser carregado. Nesta primeira etapa, isso é feito **junto com o suporte**: leve a contagem das prateleiras anotada (produto e quantidade).
+Antes do primeiro dia, o estoque de cada produto precisa ser carregado. Nesta primeira etapa, isso é feito **junto com o suporte**: leve a contagem das prateleiras anotada (produto e quantidade). Não há uma tela separada de saldo inicial: ele é lançado por uma **contagem de estoque**.
 
 Se depois o saldo não bater com a prateleira, anote o produto e a quantidade contada e fale com o suporte. **Não faça uma venda de mentira** para acertar o estoque: ela entra no faturamento e no financeiro.
 
