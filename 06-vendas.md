@@ -58,7 +58,7 @@ Clique no **+** ao lado da lista de itens.
 
 ![Incluir produto](img/22-venda-item.png)
 
-1. Digite parte do nome (ou o código) e tecle `Enter`. Também dá para ler, no campo do produto, o **QR Code** do [catálogo impresso](04-produtos.md) com um leitor que leia QR Code: o cursor vai direto para a quantidade. Vale também no orçamento, nas peças da ordem de serviço e na compra.
+1. Digite parte do nome (ou o código) e tecle `Enter`, ou passe o leitor de **código de barras**; se mais de um produto tiver o mesmo código de barras, escolha na lista. Também dá para ler, no campo do produto, o **QR Code** do [catálogo impresso](04-produtos.md) com um leitor que leia QR Code: o cursor vai direto para a quantidade. Vale também no orçamento, nas peças da ordem de serviço e na compra.
 2. Informe a **quantidade** e confira o **valor unitário**.
 3. Se houver desconto **neste produto**, informe o percentual ou o valor. O percentual pode aparecer com pequena diferença por causa do arredondamento de centavos.
 4. Clique em **Salvar**. A janela continua aberta para o próximo produto; para fechar, clique em **Cancelar** (os itens já salvos ficam).
