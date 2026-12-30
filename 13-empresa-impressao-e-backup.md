@@ -51,7 +51,7 @@ O backup automático fica **no mesmo computador**. Copie o arquivo mais recente 
 
 Além do sistema base (cadastros, vendas, orçamentos, compras, estoque, contas a receber e a pagar, comissões, relatórios e backup), a licença pode ter módulos. O que não foi contratado não aparece no sistema.
 
-Para ver os seus, abra **Sobre**: os **Módulos liberados** aparecem em etiquetas verdes. Se o seu contrato mudou e o sistema ainda não mostra, abra **Administração > Licenciamento**, clique em **Confirmar** e depois feche e abra o sistema.
+Para ver os seus, abra **Sobre**: os **Módulos liberados** aparecem em etiquetas verdes. Uma mudança no contrato chega sozinha em algumas horas: com o sistema aberto e a internet funcionando, a licença é consultada de novo quando a última consulta passa de 4 horas. Para receber na hora, abra **Administração > Licenciamento**, clique em **Confirmar** e depois feche e abra o sistema.
 
 | Módulo | O que libera |
 |---|---|
@@ -70,3 +70,5 @@ Nada do que já foi feito se perde.
 - **Notas, pedidos, romaneios, ordens de serviço e boletos que já existem** continuam na consulta, para você acompanhar e encerrar. Só não se cria um novo.
 - **Frente de caixa:** se ficou um turno aberto, o caixa abre para fechar o turno, mas não vende.
 - **Cashback:** o saldo que o cliente já tem continua podendo ser usado. Não se gera saldo novo. As vendas feitas nesse período não geram saldo, nem quando o módulo volta: o cashback vale para as vendas feitas depois que o sistema recebe a licença com o módulo de novo.
+
+Desligar o cashback na própria configuração do sistema (aba **CashBack**) segue a mesma ideia: o sistema pede confirmação, mantém o saldo que os clientes já têm, e as vendas feitas com ele desligado não geram saldo, nem depois de ligar de novo.
