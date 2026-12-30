@@ -364,6 +364,7 @@ O PDV é a tela de venda rápida do balcão, para usar com o leitor de código d
 **Durante a venda:**
 
 - O campo no alto recebe o código de barras, o código ou parte da descrição. `3*código` lança três unidades.
+- Também dá para ler o **QR Code** do [catálogo impresso](04-produtos.md) com um leitor que leia QR Code: o produto entra direto. `3*` antes da leitura lança três unidades.
 - A lista mostra cada item com a descrição e, embaixo, o código (e o lote). A coluna *Desconto* só aparece quando algum item tem desconto.
 - À direita ficam o **total a pagar**, a quantidade de itens, o cliente (**F5**) e o CPF na nota (**F6**), e os botões **Receber (F10)**, **Em espera (F8)** e **Cancelar venda (F11)**.
 - O rodapé mostra os atalhos mais usados no momento; também dá para clicar neles. **F1** abre a lista de todos os atalhos.
