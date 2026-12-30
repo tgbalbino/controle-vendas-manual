@@ -369,6 +369,8 @@ O PDV é a tela de venda rápida do balcão, para usar com o leitor de código d
 - À direita ficam o **total a pagar**, a quantidade de itens, o cliente (**F5**) e o CPF na nota (**F6**), e os botões **Receber (F10)**, **Em espera (F8)** e **Cancelar venda (F11)**.
 - O rodapé mostra os atalhos mais usados no momento; também dá para clicar neles. **F1** abre a lista de todos os atalhos.
 
+**Produto sem tributação.** Na loja que emite NFC-e, o produto sem NCM, origem ou regra de tributação não entra na venda: o PDV diz o nome dele e o que falta. O administrador pode liberar ali mesmo (quem não é administrador pede a senha de liberação); a venda é concluída e a NFC-e fica pendente até o cadastro ser completado. Falta de internet ou SEFAZ fora do ar não bloqueia a venda.
+
 **Avisos e perguntas na tela.** No PDV eles aparecem grandes, no meio da tela, e funcionam assim:
 
 - **Aviso** (por exemplo, *Produto não encontrado*): feche com **Esc** ou clicando em **OK**. O **Enter** não fecha, para o leitor de código de barras não passar por cima. Se ler um produto com o aviso aberto, a tela mostra *Leitura ignorada*: feche e passe o produto de novo.
