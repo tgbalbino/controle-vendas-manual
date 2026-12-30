@@ -26,7 +26,7 @@ Menu **Cadastros > Produto > Produtos** (atalho `F2`).
 | Campo | O que informar |
 |---|---|
 | Código Livre | Código seu, se a loja usar (opcional) |
-| Cód. Barras | O código impresso na embalagem (8, 12, 13 ou 14 dígitos). Para emitir NF-e ele precisa estar correto: se o produto não tem código de barras, deixe em branco, pois um código interno aqui faz a nota ser recusada. O sistema confere o número ao salvar e não grava um código inválido; para código interno, use o **Código livre** |
+| Cód. Barras | O código impresso na embalagem (8, 12, 13 ou 14 dígitos). Para emitir NF-e ele precisa estar correto: se o produto não tem código de barras, deixe em branco, pois um código interno aqui faz a nota ser recusada. O sistema confere o número quando ele é digitado ou alterado e não grava um código inválido; para código interno, use o **Código livre**. Se outro produto já usa o mesmo número (ex.: sabores com o mesmo código), o sistema avisa e pergunta se deve salvar; no PDV e no aplicativo, a leitura mostra a lista para escolher |
 | Descrição | Nome completo, com marca e tamanho: "CAFE TORRADO 500G" |
 | UN Compra / UN Venda | Unidade, escolhida na lista (padrão fiscal: UN, KG, G, L, ML, M, CX, PC, FD, DZ, TON, PAR, PCT..., com até 6 letras). Depois que o produto movimenta o estoque, a **UN Venda fica travada**, porque o saldo e o histórico estão nessa unidade; se ela foi cadastrada errada, cadastre um produto novo. Uma unidade antiga fora do padrão continua aparecendo e pode ser trocada por uma da lista |
 | Preço de compra | Quanto você paga |
