@@ -414,6 +414,22 @@ Ao abrir, o PDV também:
 - reenvia as **NFC-e que ficaram pendentes**;
 - avisa se a **contingência offline** estava ligada: ela volta **desligada**, e é preciso ligar de novo (**Ctrl+O**) se a SEFAZ continuar fora do ar.
 
+### Conferir os turnos pela retaguarda
+
+O administrador consulta os turnos sem ir ao caixa em **Operações > Saídas > Turnos de caixa (PDV)**.
+
+![Turnos de caixa](img/pdv-turnos-retaguarda.png)
+
+1. Escolha o período de abertura, o **caixa**, o **operador** e a **situação** e clique em **Consultar**. Os turnos abertos aparecem mesmo que tenham começado antes do período.
+2. Na lista de cima, cada turno mostra as vendas, o total vendido, as sangrias, os suprimentos e a **diferença** do fechamento (vermelho é falta).
+3. Embaixo, para o turno escolhido:
+   - **Conferência:** esperado, contado e diferença por forma de pagamento. No turno aberto aparece só o esperado até agora.
+   - **Sangrias e suprimentos:** valor, motivo e quem lançou.
+   - **Vendas:** total e formas de pagamento de cada venda e, quando cancelada, quando, por quem e o motivo.
+4. **Imprimir fechamento** imprime o comprovante do turno fechado, com esperado e diferença.
+
+A coluna **Canc. após fechar** conta as vendas do turno canceladas depois do fechamento. O esperado gravado não muda nesse caso: confira se o dinheiro foi devolvido ao cliente.
+
 ## Cancelar uma venda
 
 Venda **não se exclui**: para desfazer uma venda existe o **cancelamento**. Na lista, clique na **lixeira** da linha (ou selecione e use o botão de cancelar). Escolha o motivo:
