@@ -374,11 +374,12 @@ O PDV é a tela de venda rápida do balcão, para usar com o leitor de código d
 - **Aviso** (por exemplo, *Produto não encontrado*): feche com **Esc** ou clicando em **OK**. O **Enter** não fecha, para o leitor de código de barras não passar por cima. Se ler um produto com o aviso aberto, a tela mostra *Leitura ignorada*: feche e passe o produto de novo.
 - **Pergunta:** **S** responde **Sim** e **Esc** (ou **N**) responde **Não**. O botão escuro é a resposta do **Enter**. Quando a pergunta apaga ou força alguma coisa (descartar a venda, vender sem estoque, fechar o turno), o Enter responde **Não**.
 - **Quantidade, troco e senha:** digite e confirme com **Enter**; **Esc** cancela. Um código de barras lido no lugar da quantidade ou do valor é recusado.
+- **Motivo do cancelamento** (**F11**, **F7**): escolha na lista com as setas e confirme com **Enter**, ou dê dois cliques; **Esc** desiste. Uma leitura de código de barras não escolhe nem confirma o motivo.
 - Recados como *Não há item para cancelar* aparecem numa faixa embaixo e somem sozinhos, sem parar o caixa.
 
 **Receber (F10).** Informe o valor em **Dinheiro (F2)**, **Pix (F3)** ou **Cartão (F4)**. Os botões *Exato* e de valores redondos preenchem o dinheiro com um clique. A faixa de baixo mostra o **troco** ou quanto **falta**. **F10** ou **Enter** conclui.
 
-**Venda concluída.** A tela mostra o troco em destaque e a situação da NFC-e. **Enter** abre a próxima venda.
+**Venda concluída.** A tela mostra o troco em destaque e a situação da NFC-e. **Enter** abre a próxima venda. Se você já passar no leitor o primeiro produto do próximo cliente com essa tela aberta, ela fecha e o produto entra na venda nova.
 
 **Cupom direto na impressora.** Em **Ctrl+I**, escolha a impressora térmica deste caixa. O cupom sai sozinho quando a NFC-e é autorizada, sem mostrar o DANFE, com o aviso *Imprimindo...* na tela. **Ctrl+R** reimprime o da última venda. Para ver o cupom na tela antes, marque **Mostrar o cupom (DANFE) na tela em vez de imprimir direto**.
 
