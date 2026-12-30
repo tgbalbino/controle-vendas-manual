@@ -76,10 +76,21 @@ Na aba **Produto(s)**, clique no **+** à esquerda da grade.
 ![Incluir produto na compra](img/111-entrada-item.png)
 
 1. Escolha o produto no botão **...**. A unidade e o último valor entram sozinhos.
-2. Informe a **Quantidade** e o **Valor UN** (preço de compra, o que está na nota).
+2. Informe a **Quantidade** e o **Valor UN** (preço de compra, o que está na nota). Se a compra vem em outra unidade (uma caixa), informe a quantidade e o valor **da caixa** e preencha a unidade e o fator (veja abaixo).
 3. Se houver desconto, use **%Desconto** ou **Valor Desc.**
 4. Se quiser registrar o código que o fornecedor usa para o produto, preencha **Cód. Fornecedor**. Para produto com prazo de validade, marque **Validade** e informe a data.
 5. Clique em **Salvar** para confirmar o item. A janela continua aberta para o próximo produto; ao terminar, clique em **Cancelar** para fechar.
+
+### Comprar em caixa e vender por unidade
+
+Na compra, o item tem a **UN estoque** (a da venda, não muda) e a **UN de compra** com o **Fator**: quantas unidades do estoque vêm em cada unidade comprada.
+
+Exemplo: 2 caixas com 10 unidades, a R$ 50,00 a caixa. Informe **Quantidade** 2, **Valor UN** 50,00, **UN de compra** CX e **Fator** 10. A tela mostra: entram **20 UN** no estoque, a **R$ 5,00** cada, e o total é R$ 100,00.
+
+- A próxima compra do mesmo produto e fornecedor já vem com a unidade e o fator usados.
+- Se a unidade de compra for diferente da de estoque e o fator ficar 1, o sistema pergunta se é isso mesmo.
+- Se a unidade do estoque não aceita fração (ex.: UN), a quantidade convertida precisa ser inteira.
+- Lotes, saldo e devolução usam sempre a quantidade na unidade de estoque.
 
 O **Vr. Total** é calculado (quantidade vezes valor, menos o desconto). A **quantidade precisa ser maior que zero**, e preço, desconto, frete e despesas não podem ser negativos.
 

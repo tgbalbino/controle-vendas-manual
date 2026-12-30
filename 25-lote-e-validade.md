@@ -18,6 +18,8 @@ No PDV, digite ou leia o número do lote ao incluir o produto controlado. A quan
 
 ## Consultar e bloquear
 
+No cadastro do produto, a aba **Estoque** mostra ao lado o **Saldo por lote**: número, fabricação, validade, quantidade e situação (Liberado, Bloqueado ou Vencido), do que vence primeiro para o que vence depois. Lotes sem saldo não aparecem. Abaixo fica a **Soma dos lotes**; ela deve ser igual à quantidade em estoque e, se não for, aparece em vermelho (nesse caso, rode a auditoria de estoque ou chame o suporte).
+
 Em **Estoque > Lotes**, filtre por produto, situação e validade. Marque **Com saldo** para ver os lotes disponíveis no estoque. Use **Bloquear** ou **Liberar** e informe o motivo. A correção de validade exige administrador e motivo.
 
 Selecione um lote e clique em **Rastrear** para consultar a origem e os movimentos. É possível salvar o texto ou imprimir. **Saldo**, **Movimentos** e **A vencer** abrem relatórios. O custo estimado usa o preço de compra do cadastro do produto.
