@@ -12,7 +12,7 @@ O saldo existente entra em **SALDO-INICIAL**, sem validade. Confira as prateleir
 
 Ao finalizar uma compra de produto controlado, informe número, validade e quantidade de cada lote. A soma deve ser igual à quantidade do item. O número do lote não diferencia maiúsculas de minúsculas, e o mesmo lote não pode aparecer em duas linhas do item. A fabricação é opcional. As datas podem ser digitadas ou escolhidas no calendário.
 
-O alto da janela mostra o produto, a quantidade do item, o que já foi informado nos lotes e quanto falta ou sobra; cada linha nova já vem com o que falta. Os botões no alto são **+** (adicionar lote), lixeira (remover), ✓ (confirmar) e X (cancelar). Se você cancelar, a compra continua pendente: os lotes dos itens já confirmados ficam gravados e a janela volta na próxima finalização.
+O alto da janela mostra o produto, a quantidade do item, o que já foi informado nos lotes e quanto falta ou sobra; cada linha nova já vem com o que falta e com a validade digitada no item da compra, que pode ser trocada. Os botões no alto são **+** (adicionar lote), lixeira (remover), ✓ (confirmar) e X (cancelar). Se você cancelar, a compra continua pendente: os lotes dos itens já confirmados ficam gravados e a janela volta na próxima finalização.
 
 Se a nota XML trouxer lotes completos, eles são aproveitados na entrada. Revise os itens pendentes antes de finalizar.
 
