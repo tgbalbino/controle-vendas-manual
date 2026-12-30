@@ -430,6 +430,18 @@ O administrador consulta os turnos sem ir ao caixa em **Operações > Saídas > 
 
 A coluna **Canc. após fechar** conta as vendas do turno canceladas depois do fechamento. O esperado gravado não muda nesse caso: confira se o dinheiro foi devolvido ao cliente.
 
+### Conferir cancelamentos e descontos do PDV
+
+O administrador consulta o que foi cancelado ou liberado no caixa em **Operações > Saídas > Cancelamentos e descontos (PDV)**.
+
+![Cancelamentos e descontos do PDV](img/pdv-cancelamentos-retaguarda.png)
+
+Escolha o **período**, o **caixa** e o **operador do caixa** e clique em **Consultar**. O rodapé soma a aba que está aberta.
+
+- **Itens cancelados:** itens retirados antes do recebimento, um a um (**Item**) ou porque a venda em andamento foi descartada (**Venda descartada**). Mostra o motivo, quem cancelou e como foi autorizado: pelo próprio **Administrador** ou com a **Senha de liberação**. O sistema não registra quem digitou a senha.
+- **Vendas canceladas:** vendas do PDV finalizadas e depois canceladas, com o motivo e quem cancelou. As canceladas depois do fechamento do turno (**Após fechar**) aparecem em vermelho.
+- **Descontos liberados:** descontos acima do máximo que passaram com motivo e senha. Descontos dentro do limite não aparecem.
+
 ## Cancelar uma venda
 
 Venda **não se exclui**: para desfazer uma venda existe o **cancelamento**. Na lista, clique na **lixeira** da linha (ou selecione e use o botão de cancelar). Escolha o motivo:

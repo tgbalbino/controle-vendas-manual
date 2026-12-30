@@ -56,6 +56,7 @@ Passo a passo curto das tarefas do dia a dia: [**Como fazer**](21-como-fazer.md)
 | Frente de caixa (PDV, caixa livre, atalhos do caixa) | [Frente de caixa](06-vendas.md#frente-de-caixa-pdv) |
 | Sangria, suprimento e fechamento do turno do PDV | [Fechar o caixa](06-vendas.md#fechar-o-caixa-turno) |
 | Conferir os turnos do caixa sem ir ao caixa | [Turnos pela retaguarda](06-vendas.md#conferir-os-turnos-pela-retaguarda) |
+| Ver o que foi cancelado ou liberado no PDV | [Cancelamentos e descontos](06-vendas.md#conferir-cancelamentos-e-descontos-do-pdv) |
 | Cancelar venda (excluir venda, apagar venda, desfazer, estornar venda) | [Cancelar uma venda](06-vendas.md#cancelar-uma-venda) |
 | Não consigo cancelar venda (cancelamento bloqueado) | [Quando o sistema não deixa cancelar](06-vendas.md#quando-o-sistema-não-deixa-cancelar) |
 | Alterar venda (corrigir venda, venda errada) | [Alterar ou corrigir](06-vendas.md#alterar-ou-corrigir-uma-venda) |
