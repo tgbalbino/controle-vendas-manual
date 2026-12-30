@@ -63,6 +63,8 @@ Informe data, valor, **Receita** ou **Despesa**, categoria, conta financeira e u
 
 Informe as datas e clique na **lupa**. O rodapé dos filtros mostra **Entradas, Saídas e Saldo** do período. Dá para filtrar por categoria, conta financeira e origem.
 
+Transferência entre contas (a sangria do PDV para o cofre ou o banco, por exemplo) aparece na lista, mas não soma em Entradas, Saídas nem Saldo.
+
 O saldo considera tudo o que está nos filtros, inclusive o que não é dinheiro vivo. Para conferir a gaveta, separe o que foi em dinheiro.
 
 ## Se o dinheiro não bater

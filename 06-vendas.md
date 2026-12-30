@@ -432,6 +432,25 @@ O administrador consulta os turnos sem ir ao caixa em **Operações > Saídas > 
 
 A coluna **Canc. após fechar** conta as vendas do turno canceladas depois do fechamento. O esperado gravado não muda nesse caso: confira se o dinheiro foi devolvido ao cliente.
 
+#### Conferência do gerente
+
+Depois do fechamento, o administrador confere o turno, explica sobra ou falta e diz para onde foi cada sangria.
+
+![Conferência do turno](img/pdv-conferencia-turno.png)
+
+1. Selecione o turno **fechado** e clique em **Conferir turno**.
+2. Havendo diferença, escreva a **justificativa** (obrigatória).
+3. Confira a **conta do caixa**: é a conta de onde saiu a sangria e onde entrou o suprimento. Quando a diferença de dinheiro vai ser lançada, escolha também a **categoria da falta** ou **da sobra**; na próxima conferência o sistema já sugere a mesma.
+4. Selecione cada linha e escolha o **destino** da sangria ou a **origem** do suprimento:
+   - **Transferir para** (ou **Veio de**) uma conta: cofre ou banco. É transferência: muda o saldo das duas contas e não conta como despesa.
+   - **Despesa** (só na sangria): o dinheiro foi gasto. Escolha a categoria.
+   - **Não lançar:** nada vai para o financeiro, por exemplo quando já foi lançado à mão.
+5. Clique em **Conferir** e confirme. **A conferência não pode ser alterada nem desfeita.**
+
+A falta de dinheiro vira uma saída na conta do caixa e a sobra, uma entrada. Para só registrar a justificativa, sem lançar, desmarque em **Configuração > Outras** a opção **Conferência do turno: lançar no financeiro a diferença de dinheiro**. Diferença de Pix e de cartão é sempre só justificada.
+
+A coluna **Conferido em** mostra os turnos já conferidos; o rodapé mostra quem conferiu e a justificativa. O fechamento do caixa não muda.
+
 ### Conferir cancelamentos e descontos do PDV
 
 O administrador consulta o que foi cancelado ou liberado no caixa em **Operações > Saídas > Cancelamentos e descontos (PDV)**.
