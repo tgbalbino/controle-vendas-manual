@@ -369,6 +369,13 @@ O PDV é a tela de venda rápida do balcão, para usar com o leitor de código d
 - À direita ficam o **total a pagar**, a quantidade de itens, o cliente (**F5**) e o CPF na nota (**F6**), e os botões **Receber (F10)**, **Em espera (F8)** e **Cancelar venda (F11)**.
 - O rodapé mostra os atalhos mais usados no momento; também dá para clicar neles. **F1** abre a lista de todos os atalhos.
 
+**Avisos e perguntas na tela.** No PDV eles aparecem grandes, no meio da tela, e funcionam assim:
+
+- **Aviso** (por exemplo, *Produto não encontrado*): feche com **Esc** ou clicando em **OK**. O **Enter** não fecha, para o leitor de código de barras não passar por cima. Se ler um produto com o aviso aberto, a tela mostra *Leitura ignorada*: feche e passe o produto de novo.
+- **Pergunta:** **S** responde **Sim** e **Esc** (ou **N**) responde **Não**. O botão escuro é a resposta do **Enter**. Quando a pergunta apaga ou força alguma coisa (descartar a venda, vender sem estoque, fechar o turno), o Enter responde **Não**.
+- **Quantidade, troco e senha:** digite e confirme com **Enter**; **Esc** cancela. Um código de barras lido no lugar da quantidade ou do valor é recusado.
+- Recados como *Não há item para cancelar* aparecem numa faixa embaixo e somem sozinhos, sem parar o caixa.
+
 **Receber (F10).** Informe o valor em **Dinheiro (F2)**, **Pix (F3)** ou **Cartão (F4)**. Os botões *Exato* e de valores redondos preenchem o dinheiro com um clique. A faixa de baixo mostra o **troco** ou quanto **falta**. **F10** ou **Enter** conclui.
 
 **Venda concluída.** A tela mostra o troco em destaque e a situação da NFC-e. **Enter** abre a próxima venda.
