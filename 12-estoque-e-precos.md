@@ -194,6 +194,12 @@ O rastro também mostra, com o próprio nome:
 - **Direto:** quando o saldo foi alterado sem documento, com a data, quem fez e de quanto para quanto. A linha fica em vermelho.
 - **Diferença de romaneio:** o que saiu na carga e não voltou nem foi vendido. Fica em vermelho até ser explicado no romaneio; depois continua na lista, com o motivo. Não lance uma baixa para essa falta: a carga já saiu do estoque.
 
+### Data de corte: histórico que veio de outro sistema
+
+Uma base trazida de outro sistema costuma ter documentos antigos sem movimento de estoque, e a conferência os acusaria todo dia. Na tela **Estoque > Auditoria de integridade**, o botão **Data de corte** permite informar uma data (em geral, o dia em que o sistema passou a ser usado). Os problemas em documentos anteriores a ela deixam de contar como divergência e aparecem só na linha **39**, como informativo. Deixe o campo em branco para voltar a contar tudo.
+
+A data não muda o estoque nem apaga documentos, e não vale para a conferência do saldo atual: saldo errado se acerta com uma **contagem**. O **Rastro do produto** continua mostrando o histórico inteiro.
+
 ### Quando a contagem não bate: a aba Pendências
 
 Antes de ajustar o estoque de um produto, abra o **Rastro do produto** e clique na aba **Pendências**. Ela lista os documentos ainda em andamento com o produto, e a coluna **Efeito no físico** diz para que lado cada um pode explicar a diferença:
