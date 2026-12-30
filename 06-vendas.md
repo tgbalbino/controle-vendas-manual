@@ -357,6 +357,8 @@ As NFC-e (cupom) do PDV também aparecem na lista de **Operações > NF-e**, com
 
 O PDV é a tela de venda rápida do balcão, para usar com o leitor de código de barras e o teclado.
 
+**Abrir o PDV.** Use o atalho **ControleVendas PDV** ou, no sistema, **Operações > Saídas > PDV (frente de caixa)**. O PDV é um programa à parte: ele abre na própria tela de login, e o sistema continua aberto atrás.
+
 **Abrir o caixa.** Sem turno aberto, **F12** abre o turno: informe o valor que está na gaveta para troco.
 
 **Caixa livre.** Sem venda em andamento, a tela mostra *Caixa livre* (com a logo da empresa, quando configurada). Passe o primeiro produto para começar.
