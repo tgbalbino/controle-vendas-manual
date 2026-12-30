@@ -243,7 +243,7 @@ A lista abre pedindo um filtro. Escolha o campo, a condição, o valor e clique 
 - **Últimos 30 dias** (ou **Ctrl+3**) filtra pela data de hoje e dos 29 dias anteriores, sem precisar informar datas, e já aplica. O filtro salvo se atualiza sozinho: ao reabrir a lista em outro dia, ela mostra os 30 dias até aquele dia. A lista de compras tem a mesma opção.
 - **Limpar** apaga os critérios.
 
-Botões da lista: nova venda, ver a venda selecionada, **copiar**, **cancelar**, imprimir, filtrar e sair. A coluna **Acerto** mostra só como a venda foi paga (Din, Pix, Cart, Chq, Dupl), sem valores; vendas abertas ficam em branco. Role a lista para a direita para ver observação, vendedor e usuário.
+Botões da lista: nova venda, ver a venda selecionada, **copiar**, **cancelar**, imprimir, filtrar e sair. A coluna **Acerto** mostra só como a venda foi paga (Din, Pix, Cart, Chq, Dupl), sem valores; vendas abertas ficam em branco. A venda feita no **PDV** aparece com o nome do caixa em **Caixa PDV** e o número em **Turno**; nas demais vendas essas colunas ficam em branco, e o operador está na coluna de usuário. Role a lista para a direita para ver observação, vendedor e usuário.
 
 ### Ver uma venda faturada
 

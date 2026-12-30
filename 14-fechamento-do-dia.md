@@ -26,7 +26,9 @@ Escolha o relatório à esquerda, informe o período (para o fechamento, a data 
 | Quanto foi em dinheiro, cartão, Pix e a prazo | **Vendas - Pagamento** |
 | O que mais saiu | **Vendas - Produto** |
 
-Dá para filtrar por vendedor e por cliente.
+Dá para filtrar por vendedor.
+
+Em **Origem da Venda** escolha **Todas**, **Sistema (sem o PDV)**, **Aplicativo** ou **PDV**. A **Listagem das Vendas** mostra o nome do caixa na coluna **Caixa PDV** das vendas feitas no PDV.
 
 ## Relatórios de contas a receber
 
