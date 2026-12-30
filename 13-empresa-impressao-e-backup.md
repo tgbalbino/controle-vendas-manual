@@ -69,4 +69,4 @@ Nada do que já foi feito se perde.
 
 - **Notas, pedidos, romaneios, ordens de serviço e boletos que já existem** continuam na consulta, para você acompanhar e encerrar. Só não se cria um novo.
 - **Frente de caixa:** se ficou um turno aberto, o caixa abre para fechar o turno, mas não vende.
-- **Cashback:** o saldo que o cliente já tem continua podendo ser usado. Não se gera saldo novo.
+- **Cashback:** o saldo que o cliente já tem continua podendo ser usado. Não se gera saldo novo. As vendas feitas nesse período não geram saldo, nem quando o módulo volta: o cashback vale para as vendas feitas depois que o sistema recebe a licença com o módulo de novo.
