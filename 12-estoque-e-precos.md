@@ -59,6 +59,8 @@ Tabelas de preço, promoção, preço por cidade e desconto máximo estão em [P
 | Lançamento financeiro avulso | Não muda |
 | Peça lançada em ordem de serviço | Não muda até a OS ser concluída. Com a [baixa pela OS](#peças-da-ordem-de-serviço) ligada, baixa na hora |
 
+**A mesma venda ou compra aberta em dois computadores.** Se em um deles ela for finalizada, cancelada ou excluída, o outro avisa ao salvar ou finalizar e não grava nada. Feche a tela e abra o documento de novo.
+
 ## Peças da ordem de serviço
 
 O passo a passo da OS (abrir, ativo do cliente, imprimir a entrada, concluir, garantia) está no [capítulo da Ordem de serviço](23-ordem-de-servico.md). Aqui fica a parte do estoque.
@@ -167,7 +169,15 @@ Se depois o saldo não bater com a prateleira, anote o produto e a quantidade co
 
 **Sobras e faltas de uma contagem.** Na aba **Listagem** da contagem, selecione uma contagem finalizada e clique em **Ver sobras e faltas da contagem selecionada...** (ou dê dois cliques na linha). A janela mostra o saldo que o sistema tinha, o contado, a sobra e a falta de cada produto. Desmarque **Mostrar somente itens com diferença** para ver todos, e use **Imprimir** para a lista em papel.
 
+**Finalizar não tem volta.** O sistema pede confirmação e a resposta já vem em **Não**: um **Enter** a mais não finaliza a contagem.
+
 **Contagem finalizada não se altera nem se apaga.** Se uma quantidade saiu errada, faça uma nova contagem. Se duas estações estiverem com a mesma contagem aberta e uma delas finalizar, a outra avisa e atualiza a tela na próxima ação.
+
+## Processar estoque (saldo diferente dos documentos)
+
+Em **Consultar preço e estoque**, a tecla **F2** lista os produtos cujo saldo é diferente da conta das entradas e saídas registradas. O botão **Processar estoque** regrava o saldo desses produtos por essa conta. Antes de gravar, o sistema mostra quantos produtos vão mudar e quantos ficarão negativos; a resposta já vem em **Não**.
+
+**Cuidado** quando o saldo veio de outro sistema ou foi acertado sem documento: esse valor se perde. Nesse caso, faça uma **contagem de estoque**.
 
 ## Por que o saldo de um produto está assim (administrador)
 
