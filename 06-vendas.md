@@ -63,7 +63,7 @@ Clique no **+** ao lado da lista de itens.
 3. Se houver desconto **neste produto**, informe o percentual ou o valor. O percentual pode aparecer com pequena diferença por causa do arredondamento de centavos.
 4. Clique em **Salvar**. A janela continua aberta para o próximo produto; para fechar, clique em **Cancelar** (os itens já salvos ficam).
 
-Ao lado da lista de itens ficam os botões **incluir**, **alterar**, **excluir**, **ver** o item e **sugestões** de produtos para o cliente.
+Ao lado da lista de itens ficam os botões **incluir**, **alterar**, **excluir**, **ver** o item e **sugestões** de produtos para o cliente. Ao alterar um item mudam a quantidade, o valor e o desconto, mas **não o produto**: para trocar, exclua o item e inclua o certo.
 
 #### Desconto no total e observação
 

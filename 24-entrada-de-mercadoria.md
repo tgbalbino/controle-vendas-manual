@@ -96,7 +96,7 @@ O **Vr. Total** é calculado (quantidade vezes valor, menos o desconto). A **qua
 
 ![Produtos da compra](img/112-entrada-itens.png)
 
-Use o lápis para alterar o produto selecionado, a lixeira para excluí-lo e o olho para só ver os dados.
+Use o lápis para alterar o produto selecionado, a lixeira para excluí-lo e o olho para só ver os dados. Na alteração mudam a quantidade, o valor, o desconto e os demais dados, mas **não o produto**: se o item foi lançado no produto errado, exclua e inclua o certo.
 
 ## Frete e outras despesas
 

@@ -175,7 +175,7 @@ Em **Estoque > Rastro do produto**, informe o código do produto e clique em **C
 
 Todo dia de madrugada o sistema confere o estoque de todos os produtos e também alguns cruzamentos entre venda e financeiro (por exemplo, venda cancelada que ainda tem parcela a receber em aberto). Se achar alguma divergência, o administrador vê um aviso no sino (e no Telegram, quando o alerta de estoque está ligado). Clicar no aviso abre **Estoque > Auditoria de integridade**, e o botão **Rastro do produto** dessa tela abre o produto da linha escolhida.
 
-A auditoria também aponta compra em que o item e a entrada no estoque não batem, romaneio cuja carga ou retorno ficou sem movimento e saldo alterado sem documento nos últimos 7 dias, mesmo que o valor tenha sido devolvido depois. Item de compra finalizada não se altera: para corrigir, use o estorno (dentro do prazo) ou a devolução.
+A auditoria também aponta compra em que o item e a entrada no estoque não batem, romaneio cuja carga ou retorno ficou sem movimento e saldo alterado sem documento nos últimos 7 dias, mesmo que o valor tenha sido devolvido depois. Aponta também compra cuja quantidade em estoque não bate com a quantidade comprada vezes o fator, e linha de estoque de um produto que não existe. Item de compra finalizada não se altera: para corrigir, use o estorno (dentro do prazo) ou a devolução.
 
 O rastro também mostra, com o próprio nome:
 
