@@ -143,6 +143,8 @@ Para emitir uma NF-e de **devolução ao fornecedor**, informe a chave de cada c
 - A **seta verde** ao lado de cada campo (ou `F1` com o cursor nele) preenche com o que falta.
 - A **lixeira** apaga a linha selecionada; **Limpar** (`F2`) apaga tudo.
 - Troco só existe para dinheiro.
+- **Sem moeda de 1 centavo:** o valor em dinheiro é arredondado **para baixo** pela menor moeda do caixa (**Administração > Configuração do sistema**, aba **Administrador**, campo *Menor moeda do caixa*; 0,05 por padrão, 0 desliga). Com 0,05, uma venda de 10,52 em dinheiro cobra 10,50: quem entrega 11,00 recebe 0,50. A diferença é gravada na venda ao finalizar. Pix, cartão, cheque e duplicata continuam exatos.
+- **Cliente deixou o troco:** quando o troco é menor que 1,00 e o cliente dispensa, marque essa opção. O valor fica registrado como dinheiro a mais no caixa.
 - Clique em **Confirmar** para guardar os acertos e depois no **✓** para salvar a venda.
 
 #### Venda a prazo (duplicata)
@@ -381,7 +383,7 @@ O PDV é a tela de venda rápida do balcão, para usar com o leitor de código d
 - **Motivo do cancelamento** (**F11**, **F7**): escolha na lista com as setas e confirme com **Enter**, ou dê dois cliques; **Esc** desiste. Uma leitura de código de barras não escolhe nem confirma o motivo.
 - Recados como *Não há item para cancelar* aparecem numa faixa embaixo e somem sozinhos, sem parar o caixa.
 
-**Receber (F10).** Informe o valor em **Dinheiro (F2)**, **Pix (F3)** ou **Cartão (F4)**. Os botões *Exato* e de valores redondos preenchem o dinheiro com um clique. A faixa de baixo mostra o **troco** ou quanto **falta**. **F10** ou **Enter** conclui.
+**Receber (F10).** Informe o valor em **Dinheiro (F2)**, **Pix (F3)** ou **Cartão (F4)**. Os botões *Exato* e de valores redondos preenchem o dinheiro com um clique. A faixa de baixo mostra o **troco** ou quanto **falta**. O dinheiro é arredondado pela menor moeda do caixa, e **F7** marca que o cliente deixou o troco (ver os acertos acima). **F10** ou **Enter** conclui.
 
 **Venda concluída.** A tela mostra o troco em destaque e a situação da NFC-e. **Enter** abre a próxima venda. Se você já passar no leitor o primeiro produto do próximo cliente com essa tela aberta, ela fecha e o produto entra na venda nova.
 
