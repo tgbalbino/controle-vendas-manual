@@ -463,6 +463,19 @@ Escolha o **período**, o **caixa** e o **operador do caixa** e clique em **Cons
 - **Vendas canceladas:** vendas do PDV finalizadas e depois canceladas, com o motivo e quem cancelou. As canceladas depois do fechamento do turno (**Após fechar**) aparecem em vermelho.
 - **Descontos liberados:** descontos acima do máximo que passaram com motivo e senha. Descontos dentro do limite não aparecem.
 
+### Resumo do dia do PDV
+
+Para fechar o dia da loja, o administrador abre **Operações > Saídas > Resumo do dia (PDV)**, escolhe o **dia** e clica em **Consultar**.
+
+![Resumo do dia do PDV](img/pdv-resumo-do-dia.png)
+
+- **Cartões:** total vendido, dinheiro (com as sangrias e suprimentos do dia), Pix e cartão, e a falta ou sobra dos turnos fechados no dia.
+- **Por caixa:** as mesmas contas caixa a caixa, com a linha **Total**. Venda cancelada não entra.
+- **Fluxo de caixa:** compara o que foi recebido nas vendas do dia com o que foi lançado no financeiro para elas. A diferença normal é **zero**; fora disso, confira em **Financeiro > Lançamentos Financeiros**. Também mostra os estornos de vendas do PDV canceladas no dia (mesmo que a venda seja de outro dia), a falta ou sobra lançada e as sangrias lançadas como despesa.
+- **Turnos do dia:** quais ainda estão **abertos** ou **falta conferir**. O rodapé avisa quantos são.
+
+Para conferir ou imprimir um turno, use **Turnos de caixa (PDV)**.
+
 ## Cancelar uma venda
 
 Venda **não se exclui**: para desfazer uma venda existe o **cancelamento**. Na lista, clique na **lixeira** da linha (ou selecione e use o botão de cancelar). Escolha o motivo:
