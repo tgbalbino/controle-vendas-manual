@@ -120,6 +120,8 @@ Na aba **Acertos**, clique no **+** e preencha a linha: **Forma de pagamento**, 
 
 Com a compra salva (**Pendente**), clique na **bandeira** (**Finalizar**, tecla `F5`) e confirme em **Sim**.
 
+Se o acerto em **Dinheiro** tiver centavos que não existem em moeda, a confirmação mostra quanto pagar, arredondado **para cima** (R$ 25,02 vira R$ 25,05). O acerto continua com o valor da compra e a saída do caixa registra o que foi pago. O mesmo vale para o dinheiro devolvido ao cliente na devolução de venda.
+
 ![Confirmar a finalização](img/115-entrada-finalizar.png)
 
 Aparece **Entrada finalizada com sucesso** e a situação passa para **Finalizada**. Daí em diante a compra **não pode mais ser alterada**: para corrigir, é preciso [estornar](#estornar-uma-compra).

@@ -144,6 +144,7 @@ Para emitir uma NF-e de **devolução ao fornecedor**, informe a chave de cada c
 - A **lixeira** apaga a linha selecionada; **Limpar** (`F2`) apaga tudo.
 - Troco só existe para dinheiro.
 - **Sem moeda de 1 centavo:** o valor em dinheiro é arredondado **para baixo** pela menor moeda do caixa (**Administração > Configuração do sistema**, aba **Administrador**, campo *Menor moeda do caixa*; 0,05 por padrão, 0 desliga). Com 0,05, uma venda de 10,52 em dinheiro cobra 10,50: quem entrega 11,00 recebe 0,50. A diferença é gravada na venda ao finalizar. Pix, cartão, cheque e duplicata continuam exatos.
+- **Cliente deixou o troco:** a venda não muda de valor; as moedas entram no financeiro num lançamento separado, *Troco deixado pelo cliente* (categoria configurável em *Padrões* do financeiro). Cancelar a venda estorna.
 - **Cliente deixou o troco:** quando o troco é menor que 1,00 e o cliente dispensa, marque essa opção. O valor fica registrado como dinheiro a mais no caixa.
 - Clique em **Confirmar** para guardar os acertos e depois no **✓** para salvar a venda.
 

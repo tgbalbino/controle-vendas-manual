@@ -32,6 +32,7 @@ Antes de confirmar, confira:
 - **Juros** das parcelas atrasadas;
 - **Rateio**: mostra o que será quitado e o que ficará parcial;
 - **Troco**: só existe para dinheiro.
+- **Falta de moeda**: se o dinheiro cobre tudo menos a fração que não existe em moeda (menor moeda do caixa, 0,05 por padrão), a parcela é quitada e a diferença fica como **arredondamento**. A tela mostra *A receber (arredondado em ...)* e o recibo traz a linha. Ex.: deve 10,52, cobra 10,50. Pagamento parcial, Pix, cartão e cheque não arredondam.
 
 Se o cliente pagar **menos** que o total marcado, o sistema quita o que der e deixa o resto em aberto (**parcial**).
 

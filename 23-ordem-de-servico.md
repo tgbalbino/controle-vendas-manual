@@ -141,6 +141,8 @@ Peça ao cliente que assine e preencha a data e a hora de próprio punho. Guarde
 Antes de concluir, **simule o acerto**, a forma de pagamento combinada:
 
 1. Com o **Valor a Pagar** correto, clique em **Simular acerto** e informe as formas de pagamento, como no [pagamento da venda](06-vendas.md#passo-4-acertos-pagamento). O total precisa ser **igual ao Valor a Pagar**. Uma simulação nova substitui a anterior.
+
+   Em **dinheiro** sem moeda para os centavos, o sistema cobra o valor arredondado **para baixo** (por exemplo, R$ 80,24 vira R$ 80,20; o aviso aparece na própria janela e **F1** já preenche o valor certo). Ao concluir, a diferença entra como desconto na venda da OS.
 2. Se você mudar serviços ou peças **depois** de simular, o sistema pede para simular de novo.
 3. Clique em **Finalizar OS** (a bandeira, `Ctrl+F`).
 

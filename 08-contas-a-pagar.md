@@ -37,6 +37,8 @@ Clique em **Salvar** e confirme. Escolha sempre a categoria certa: é o que faz 
 3. Confira a **data**, o **valor pago**, os **juros** e a **forma de pagamento**.
 4. Clique em **Confirmar**.
 
+> ℹ️ **Pagamento em dinheiro sem moeda para os centavos:** o sistema avisa quanto pagar, arredondado **para cima** (por exemplo, R$ 10,52 vira R$ 10,55). O título é quitado pelo valor dele e a saída do caixa registra o que foi pago. Vale também para o pagamento de vários títulos (um arredondamento sobre o total em dinheiro). A menor moeda é a da configuração do sistema.
+
 ## Pagar vários títulos de uma vez
 
 1. Clique no botão **Baixar vários títulos** (lista com marcas, ao lado do botão de sair). Abre a aba **Baixar títulos a pagar**.
