@@ -18,7 +18,7 @@ O **grupo** reúne as permissões. Crie os grupos antes dos usuários, por exemp
 
 ![Grupos de usuário](img/54-grupo-lista.png)
 
-Em **Administração > Grupos de Usuário**, clique em **Novo** (+), escreva a descrição, marque o que o grupo pode usar e clique no **✓**.
+Em **Administração > Grupos de Usuário**, clique em **Novo** (+), escreva a descrição, marque o que o grupo pode usar e clique no **✓**. No campo **Desconto máximo no PDV (%)** dá para limitar o desconto que o grupo concede na [frente de caixa](06-vendas.md#frente-de-caixa-pdv); vazio = sem limite.
 
 ![Cadastro do grupo](img/55-grupo-cadastro.png)
 

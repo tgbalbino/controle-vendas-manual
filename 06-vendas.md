@@ -391,6 +391,15 @@ O PDV é a tela de venda rápida do balcão, para usar com o leitor de código d
 
 **Se o PDV fechar no meio da venda.** O sistema guarda a venda a cada item. Ao tentar fechar com uma venda em andamento, ele pergunta antes (o padrão é **Não**). Se o programa fechar, travar ou o computador desligar, ao abrir o PDV de novo aparece a pergunta **Retomar essa venda?**, com a quantidade de itens, o valor e o horário. Respondendo **Sim**, os itens voltam com os preços, descontos, cliente e CPF. Respondendo **Não**, o sistema pede a confirmação e o **motivo**, como no **F11**; quem não é administrador também informa a senha de liberação. O descarte fica registrado. Sem o motivo ou a senha, a venda continua guardada e a pergunta volta. A venda só é oferecida no mesmo turno do caixa.
 
+**Desconto e limite do operador.** **F4** dá desconto no item ou no total. O grupo de usuário pode ter um **desconto máximo no PDV** (**Administração > Grupos de Usuário**, campo *Desconto máximo no PDV (%)*; vazio = sem limite). O limite vale para cada item e para a venda inteira. Acima dele o PDV pede a **senha de liberação**; sem ela o desconto não entra. Cancelar um item depois de dar desconto no total aumenta o percentual, e o PDV confere de novo ao receber. O administrador não tem limite. O desconto máximo do produto continua valendo à parte.
+
+**Terminais, consumidor e vendedor do caixa.** O administrador cadastra os caixas em **Terminais do PDV**. Além da série e da impressora, cada terminal pode ter:
+
+![Terminais do PDV](img/pdv-terminais.png)
+
+- **Consumidor padrão:** o cliente das vendas em que ninguém é identificado. Vazio, vale o consumidor geral.
+- **Vendedor:** usado só quando o usuário que entrou **não** tem vendedor vinculado. Com vínculo, a venda sai no vendedor do usuário. O perfil restrito continua obrigado a ter o próprio.
+
 ### Sangria e suprimento
 
 Com o caixa sem venda na tela, **Ctrl+S** registra dinheiro que sai da gaveta (**Sangria**) ou que entra nela (**Suprimento**), sem ser venda. Informe o valor e o motivo. Quem não é administrador também informa a senha de liberação. Lance sempre na hora: retirada sem lançamento aparece como falta no fechamento.
@@ -461,7 +470,7 @@ Escolha o **período**, o **caixa** e o **operador do caixa** e clique em **Cons
 
 - **Itens cancelados:** itens retirados antes do recebimento, um a um (**Item**) ou porque a venda em andamento foi descartada (**Venda descartada**). Mostra o motivo, quem cancelou e como foi autorizado: pelo próprio **Administrador** ou com a **Senha de liberação**. O sistema não registra quem digitou a senha.
 - **Vendas canceladas:** vendas do PDV finalizadas e depois canceladas, com o motivo e quem cancelou. As canceladas depois do fechamento do turno (**Após fechar**) aparecem em vermelho.
-- **Descontos liberados:** descontos acima do máximo que passaram com motivo e senha. Descontos dentro do limite não aparecem.
+- **Descontos liberados:** descontos acima do máximo do produto que passaram com motivo e senha, e descontos acima do limite do operador liberados com a senha. Descontos dentro dos limites não aparecem.
 
 ### Resumo do dia do PDV
 
