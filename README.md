@@ -109,6 +109,7 @@ Passo a passo curto das tarefas do dia a dia: [**Como fazer**](21-como-fazer.md)
 | Esqueci a senha (resetar senha) | [Resetar a senha](10-usuarios.md#5-esqueceu-a-senha) |
 | Vendedor lançar a própria venda no balcão (perfil restrito) | [Vendedor de balcão](10-usuarios.md#7-vendedor-de-balcão-perfil-restrito) |
 | Funcionário saiu da loja (desativar usuário) | [Desativar o usuário](10-usuarios.md#6-quando-alguém-sai-da-loja) |
+| Diferenças de caixa: centavos do arredondamento, troco deixado, sobra e falta | [Diferenças de caixa](14-fechamento-do-dia.md#diferenças-de-caixa) |
 | Fechar caixa, fechamento do dia | [Fechamento do dia](14-fechamento-do-dia.md#roteiro) |
 | Relatório de vendas, relatório de contas a receber | [Vendas](14-fechamento-do-dia.md#relatórios-de-vendas) ou [contas a receber](14-fechamento-do-dia.md#relatórios-de-contas-a-receber) |
 | Backup (cópia de segurança) | [Backup](13-empresa-impressao-e-backup.md#backup-cópia-de-segurança) |

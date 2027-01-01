@@ -67,6 +67,26 @@ Transferência entre contas (a sangria do PDV para o cofre ou o banco, por exemp
 
 O saldo considera tudo o que está nos filtros, inclusive o que não é dinheiro vivo. Para conferir a gaveta, separe o que foi em dinheiro.
 
+## Diferenças de caixa
+
+Para ver de onde vêm os centavos e as sobras ou faltas, o administrador abre **Financeiro > Diferenças de caixa**. A tela abre no mês corrente e só consulta: nada é alterado.
+
+![Diferenças de caixa](img/financeiro-diferencas-caixa.png)
+
+Escolha o período e, se quiser, o **tipo** e o **operador**. Valor **negativo** é dinheiro a menos para a loja; positivo é a mais.
+
+| Tipo | O que é |
+|---|---|
+| **Arredondamento** | Centavos que ficaram de fora por falta de moeda: na venda, no PDV, na ordem de serviço e no recebimento de parcela, o que a loja deixou de receber; na conta paga, na compra à vista e na devolução de venda, o que a loja pagou a mais. |
+| **Troco deixado** | Troco que o cliente dispensou. |
+| **Falta** ou **sobra de caixa** | Diferença no fechamento do turno do PDV, com a justificativa dada na conferência. |
+
+- Os quadros do alto somam o que está na lista, e o **Saldo do período** junta os três.
+- A aba **Por operador** mostra as mesmas somas de cada pessoa.
+- **Exportar para Excel** salva a aba que está aberta.
+
+Venda cancelada e recebimento, pagamento ou entrada estornados não aparecem.
+
 ## Se o dinheiro não bater
 
 1. Procure venda ainda **aberta** ou finalizada com a forma de pagamento errada.
